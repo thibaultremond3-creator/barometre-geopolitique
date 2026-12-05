@@ -41,8 +41,8 @@ def cell_for(price, horizon):
     return GRID.get((h, t)) if h and t else None
 
 
-def signal(price, adj, horizon, spread, alerte):
-    """Renvoie (score 0-100, sens, niveau, facteurs expliquant l'écart et le score)."""
+def signal_v2(price, adj, horizon, spread, alerte):
+    """Ancien indice (jusqu'au 5 déc. 2026), fondé sur la correction d'échéance. Conservé pour rejouer le simulateur."""
     gap = 100 * (adj - price)
     cell = cell_for(price, horizon)
     f = []
@@ -99,6 +99,63 @@ def signal(price, adj, horizon, spread, alerte):
     niveau = "Fort" if score >= 75 else "Modéré" if score >= 50 else "Faible" if score >= 25 else "Aucun"
     sens = None if abs(gap) < 0.5 else ("oui" if gap > 0 else "non")
     return score, sens, niveau, f, cell
+
+
+def niveau_de(score):
+    return "Fort" if score >= 75 else "Modéré" if score >= 50 else "Faible" if score >= 25 else "Aucun"
+
+
+def parse_emb(alerte):
+    """'emballement|j=2|saut=12.3|vol=2.8|media=3.1|exces=5.2' -> dict (ou None)."""
+    if not alerte or not alerte.startswith("emballement|"):
+        return None
+    return {k: float(v) for k, v in (x.split("=") for x in alerte.split("|")[1:])}
+
+
+def signal(price, adj, horizon, spread, emb=None, media=None):
+    """Indice actuel, recentré sur les EMBALLEMENTS : forte hausse récente + pic d'attention.
+    Sans emballement, la seule correction d'échéance ne peut pas dépasser 49 (signal faible)."""
+    med_txt = None
+    if media and media.get("ratio"):
+        med_txt = (f"Hier : {media['n']:,} {media['source']} sur « {media['sujet']} », soit {fr(media['ratio'])} fois la normale "
+                   f"des 7 jours précédents.").replace(",", " ", 1) if media["n"] >= 1000 else \
+                  f"Hier : {media['n']} {media['source']} sur « {media['sujet']} », soit {fr(media['ratio'])} fois la normale des 7 jours précédents."
+    if not emb:
+        score, sens, _, f, cell = signal_v2(price, adj, horizon, spread, "")
+        if score > 49:
+            score = 49
+            f.append({"s": "-", "t": "Pas d'emballement : indice plafonné",
+                      "d": "La correction d'échéance seule n'a pas fait ses preuves dans notre suivi. Sans hausse brutale "
+                           "accompagnée d'un pic d'attention, l'indice ne dépasse pas 49."})
+        if med_txt:
+            hot = media["z"] >= 2
+            f.append({"s": "=", "t": "Forte couverture, mais pas de bond de la cote" if hot else "Couverture médiatique normale",
+                      "d": med_txt + (" Le sujet est très suivi, sans que la cote ait bondi : rien à corriger." if hot else "")})
+        return score, sens, niveau_de(score), f, cell
+    cell = cell_for(price, horizon)
+    cost = 100 * spread / 2 if spread is not None else 1.5
+    net = max(0.0, emb["exces"] - cost)
+    score = min(60.0, net * 9)
+    vol_ok = emb.get("vol") is not None and emb["vol"] >= 2
+    med_ok = emb.get("media") is not None and emb["media"] >= 2
+    age = "aujourd'hui" if emb["j"] < 1 else f"il y a {round(emb['j'])} jour" + ("s" if round(emb["j"]) > 1 else "")
+    f = [{"s": "+", "t": f"Emballement : la cote a bondi de {sg(emb['saut'])} pts {age}",
+          "d": f"Sur 199 hausses de ce type déjà échues, l'événement s'est produit environ 7 pts moins souvent que la cote ne "
+               f"l'indiquait, et la cote est redescendue de 8,7 pts en une semaine. Nous retirons {fr(emb['exces'])} pts "
+               f"(au plus la moitié du bond, de moins en moins chaque jour)."}]
+    f.append({"s": "+" if vol_ok else "=", "t": "Pic de volume échangé" if vol_ok else "Volume échangé sans pic net",
+              "d": "Le volume du jour du bond était très au-dessus de la normale du marché." if vol_ok
+              else "Le volume n'a pas nettement dépassé la normale ce jour-là."})
+    f.append({"s": "+" if med_ok else "=", "t": "Pic médiatique confirmé" if med_ok else "Pas de pic médiatique mesuré",
+              "d": (med_txt or "Pas de mesure de couverture disponible pour ce sujet.")})
+    score += 20 if (vol_ok and med_ok) else 10
+    f.append({"s": "-" if cost >= 1.5 else "=", "t": f"Coût d'entrée : {fr(cost)} pt" + ("s" if cost >= 2 else ""),
+              "d": f"Demi-fourchette à payer pour entrer. Excès net restant : {fr(net)} pts."})
+    if spread is not None and spread > 0.06:
+        score = min(score, 30)
+        f.append({"s": "-", "t": "Marché peu liquide", "d": "Fourchette large : l'entrée et la sortie coûtent cher. Indice plafonné."})
+    score = int(round(max(0, min(100, score))))
+    return score, "non", niveau_de(score), f, cell
 
 
 def resolutions(ids):
@@ -165,7 +222,7 @@ def main():
         if not m.get("dans_domaine"):
             continue
         score, sens, niveau, facteurs, cell = signal(m["prix_marche"], m["probabilite_ajustee"], m["horizon_jours"],
-                                                     m["spread"], m["alerte"] or "")
+                                                     m["spread"], m.get("emb"), m.get("media"))
         marches.append({
             "id": m["id"], "q": m["question"], "ev": m["evenement"], "ech": m["echeance"], "h": round(m["horizon_jours"]),
             "vol": m["volume"], "prix": m["prix_marche"], "proba": m["probabilite_ajustee"],
@@ -173,7 +230,7 @@ def main():
             "spread": m["spread"], "score": score, "sens": sens, "niveau": niveau, "facteurs": facteurs,
             "comp": None if not cell else {"h": cell["horizon"], "t": cell["tranche"], "prix": cell["prix_moyen"],
                                            "reel": cell["frequence_reelle"], "n": cell["n_evenements"]},
-            "alerte": bool(m["alerte"]), "courbe": m["courbe"][-N_CURVE:]})
+            "alerte": bool(m.get("emb")), "emb": m.get("emb"), "media": m.get("media"), "courbe": m["courbe"][-N_CURVE:]})
     marches.sort(key=lambda x: (-x["score"], -x["vol"]))
 
     out = {"maj": live["genere_le"], "modele": live["modele"], "debut_suivi": runs[0][:10] if runs else None,

@@ -5,8 +5,10 @@ corrigées des biais mesurés sur l'historique. Le site public (dossier `docs/`)
 
 ## Fonctionnement
 Chaque jour, GitHub Actions (`.github/workflows/daily.yml`) :
-1. `predict_live.py` : relève les marchés géopolitiques actifs et calcule les probabilités ajustées ; ajoute une ligne
-   horodatée par marché à `data/journal.csv` ;
+1. `predict_live.py` : relève les marchés géopolitiques actifs, mesure la couverture médiatique de chaque événement
+   (`media.py` : articles de presse GDELT et pages vues Wikipédia, historisés dans `data/media.csv`), détecte les
+   emballements (bond de la cote + pic d'attention) et calcule les probabilités ajustées ; ajoute une ligne horodatée
+   par marché à `data/journal.csv` ;
 2. `score_journal.py` : compare, sur les marchés résolus, notre erreur à celle du marché (score de Brier) -> `out/live/score.json` ;
 3. `build_site_data.py` : calcule l'indice d'opportunité de chaque question (écart net du coût d'entrée, accord avec
    l'historique de `calibration_grid.json`, échéance, emballement médiatique) et prépare `docs/data.json`, lu par le site ;

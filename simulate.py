@@ -7,6 +7,8 @@ La simulation est REJOUÉE entièrement à chaque exécution, à partir de data/
 
 Règles :
   - capital de départ : 100 $ ; mise fixe de 10 $ par position, tant qu'il reste du cash ;
+  - l'indice est calculé avec les règles en vigueur à la date du relevé : jusqu'au 5 déc. 2026,
+    correction d'échéance ; ensuite, indice recentré sur les emballements médiatiques ;
   - ENTRÉE : au premier relevé du jour où l'indice atteint 50 (modéré ou fort), une seule
     position par événement ; on achète le Oui si notre estimation est au-dessus de la cote,
     le Non sinon, au prix de la cote + le coût d'entrée (1,5 pt, demi-fourchette par défaut) ;
@@ -22,10 +24,18 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-from build_site_data import signal
+from build_site_data import parse_emb, signal, signal_v2
 from predict_live import GAMMA, get
 
 CAPITAL, MISE, SEUIL, COUT = 100.0, 10.0, 50, 0.015
+
+
+def sig(r):
+    """(indice, sens) d'une ligne du journal, avec les règles en vigueur à sa date."""
+    px, adj, h = float(r["prix_marche"]), float(r["proba_ajustee"]), float(r["horizon_jours"])
+    if "+emb" in r["modele"]:      # depuis le 5 déc. 2026 : indice recentré sur les emballements
+        return signal(px, adj, h, None, parse_emb(r["alerte"]))[:2]
+    return signal_v2(px, adj, h, None, r["alerte"])[:2]
 
 
 def market_states(ids):
@@ -64,8 +74,7 @@ def main():
     cand = set()
     for d in days:
         for mid, r in snaps[d].items():
-            sc = signal(float(r["prix_marche"]), float(r["proba_ajustee"]), float(r["horizon_jours"]), None, r["alerte"])[0]
-            if sc >= SEUIL:
+            if sig(r)[0] >= SEUIL:
                 cand.add(mid)
     live, res = market_states(cand)
 
@@ -100,7 +109,7 @@ def main():
         sigs = []
         for mid, r in snap.items():
             px, adj = float(r["prix_marche"]), float(r["proba_ajustee"])
-            sc, sens, *_ = signal(px, adj, float(r["horizon_jours"]), None, r["alerte"])
+            sc, sens = sig(r)
             if sc >= SEUIL and sens:
                 sigs.append((sc, mid, r, px, adj, sens))
         held_events = {p["event"] for p in open_pos.values()} | {c["event"] for c in closed}

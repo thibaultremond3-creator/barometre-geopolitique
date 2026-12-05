@@ -1,0 +1,29 @@
+{
+ "marches_resolus": 21,
+ "evenements": 16,
+ "brier_marche": 0.11748,
+ "brier_modele": 0.11345,
+ "gain_pct": 3.43,
+ "ic95_gain_abs": [
+  -0.00308,
+  0.01863
+ ],
+ "par_mois_resolution": {
+  "2026-11": {
+   "marches": 2,
+   "gain_moyen": -0.00083
+  },
+  "2026-12": {
+   "marches": 17,
+   "gain_moyen": -0.00242
+  },
+  "2027-01": {
+   "marches": 1,
+   "gain_moyen": 0.04353
+  },
+  "2027-04": {
+   "marches": 1,
+   "gain_moyen": 0.08406
+  }
+ }
+}

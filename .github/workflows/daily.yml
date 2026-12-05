@@ -1,0 +1,42 @@
+name: Suivi quotidien
+
+on:
+  schedule:
+    - cron: "35 19 * * *"   # 20 h 35 à Paris (heure d'hiver)
+  workflow_dispatch: {}      # lancement manuel possible depuis l'onglet Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: suivi
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Prédictions du jour
+        run: |
+          python predict_live.py
+          cp out/live/predictions.csv "out/live/predictions_$(date -u +%Y-%m-%d).csv"
+          rm out/live/predictions.csv
+      - name: Bilan face au marché
+        run: python score_journal.py || true
+      - name: Données du site
+        run: |
+          python build_site_data.py
+          cp out/site/data.json docs/data.json
+      - name: Enregistrer
+        run: |
+          git config user.name "suivi-bot"
+          git config user.email "suivi-bot@users.noreply.github.com"
+          git add data/journal.csv out/live/*.csv out/live/score.json docs/data.json
+          git commit -m "Suivi du $(date -u +%Y-%m-%d)" || echo "Rien à enregistrer"
+          git push

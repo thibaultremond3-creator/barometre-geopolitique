@@ -76,12 +76,13 @@ footer{border-top:1px solid var(--rule);padding-block:20px;font-size:13px;color:
 <div class="wrap">
 <header class="top">
   <a class="brand" href="#accueil"><i></i>Baromètre géopolitique</a>
-  <nav class="nav"><a href="#accueil" data-v="home">Signaux</a><a href="#bilan" data-v="bilan">Bilan</a><a href="#methode" data-v="methode">Méthode</a></nav>
+  <nav class="nav"><a href="#accueil" data-v="home">Signaux</a><a href="#alertes" data-v="alertes">Alertes</a><a href="#bilan" data-v="bilan">Bilan</a><a href="#methode" data-v="methode">Méthode</a></nav>
 </header>
 
 <main id="v-home">
   <h1>Où la cote du marché s'écarte de notre estimation</h1>
   <p class="mute" id="lede" style="margin-top:10px">Chargement…</p>
+  <a class="note" id="al-ban" href="#alertes" hidden style="display:block;text-decoration:none;color:var(--ink);margin:14px 0 0"></a>
   <div class="kpis">
     <div><b class="num" id="k-n">—</b><span>questions suivies</span></div>
     <div><b class="num" id="k-fort">—</b><span>signaux forts ou modérés</span></div>
@@ -132,6 +133,15 @@ footer{border-top:1px solid var(--rule);padding-block:20px;font-size:13px;color:
     <div><h2>Les cas comparables</h2><div id="d-cmp"></div><h2 id="d-oth-t" hidden>Autres échéances</h2><div id="d-oth"></div></div>
   </div>
   <p class="note">L'indice résume des régularités passées, pas une certitude. Une cote peut être « décalée » parce que le marché sait quelque chose que l'historique ignore.</p>
+</main>
+
+<main id="v-alertes" hidden>
+  <h1>Alertes d'emballement</h1>
+  <p class="mute" id="al-lede" style="margin-top:10px">Chargement…</p>
+  <div class="kpis" id="al-k"></div>
+  <h2>Les 14 derniers jours</h2>
+  <div id="al-list"></div>
+  <p class="note">Une alerte signale une cote qui s'écarte brutalement de son niveau de la veille, avec un volume échangé inhabituel. « Dégonflé » mesure la part de l'écart déjà effacée depuis l'alerte. Le pari inverse (miser sur le retour au calme) est suivi à 24 heures, 3 jours et 7 jours : c'est expérimental, et ce n'est pas un conseil.</p>
 </main>
 
 <main id="v-bilan" hidden>
@@ -187,7 +197,8 @@ const dfr = (s) => { if (!s) return '—'; const [y, m, d] = s.slice(0, 10).spli
 const usd = (v) => v >= 1e6 ? (v / 1e6).toFixed(1).replace('.', ',') + ' M$' : Math.round(v / 1e3) + ' k$';
 const col = (m) => m.niveau === 'Fort' ? 'var(--acc)' : m.niveau === 'Modéré' ? 'var(--ink)' : 'var(--mute)';
 const sensTxt = (m) => m.sens === 'oui' ? 'le Oui paraît sous-coté' : m.sens === 'non' ? 'le Oui paraît surcoté' : 'pas de décalage';
-let D = null, cur = null;
+let D = null, cur = null, A = null;
+const hfr = (iso) => { const d = new Date(iso); return d.toLocaleDateString('fr-FR', {day: 'numeric', month: 'short'}) + ' à ' + d.toLocaleTimeString('fr-FR', {hour: '2-digit', minute: '2-digit'}); };
 const st = {q: '', niv: '', sort: 'score', n: 30};
 
 function tip(box, ev, html) {
@@ -234,6 +245,9 @@ function home() {
   $('k-gain').textContent = b.gain_pct == null ? '—' : sgn(b.gain_pct) + ' %'; $('k-res').textContent = b.marches_resolus ?? 0;
   $('lede').textContent = `Relevé du ${dfr(D.maj)}. ${forts} question${forts > 1 ? 's' : ''} sur ${D.marches.length} présente${forts > 1 ? 'nt' : ''} un signal modéré ou fort. Cliquez sur une question pour comprendre pourquoi sa cote est décalée, ou non.`;
   $('cards').innerHTML = D.marches.slice(0, 6).map((m) => `<a class="card" href="#m-${esc(m.id)}"><div class="q">${esc(m.q)}</div><div class="l"><span class="s num">${m.score}<small> /100</small></span><span class="pill ${esc(m.niveau)}">${esc(m.niveau)}</span></div><div class="mute" style="font-size:14px;margin-top:6px">Marché ${pct(m.prix)} → nous ${pct(m.proba)} · ${esc(sensTxt(m))}</div></a>`).join('');
+  const fresh = A ? A.alertes.filter((a) => Date.now() / 1000 - a.ts < 86400) : [];
+  $('al-ban').hidden = !fresh.length;
+  if (fresh.length) $('al-ban').textContent = `${fresh.length} alerte${fresh.length > 1 ? 's' : ''} d'emballement depuis 24 heures : ${fresh[0].q} (${fresh[0].sens} de ${String(Math.abs(fresh[0].saut_pts)).replace('.', ',')} pts)${fresh.length > 1 ? '…' : ''} Voir les alertes →`;
   rows(); drawMap();
 }
 
@@ -301,12 +315,24 @@ function bilan() {
   drawBil();
 }
 
+function alertes() {
+  if (!A) { $('al-lede').textContent = 'Aucune donnée d\'alerte pour le moment.'; return; }
+  $('al-lede').textContent = `${A.marches_surveilles} marchés surveillés toutes les heures. Dernier passage : ${hfr(A.maj)}.`;
+  const b = A.bilan, cell = (x, l) => `<div><b class="num ${x.moyenne_pts > 0 ? 'pos' : x.moyenne_pts < 0 ? 'neg' : ''}">${x.n ? sgn(x.moyenne_pts) + ' pts' : '—'}</b><span>pari inverse à ${l}${x.n ? ` (${x.n} alertes, ${Math.round(x.part_gagnante * 100)} % gagnantes)` : ' : pas encore de recul'}</span></div>`;
+  $('al-k').innerHTML = `<div><b class="num">${A.total}</b><span>alertes depuis le début</span></div>` + cell(b.h24, '24 h') + cell(b.h72, '3 jours') + cell(b.h168, '7 jours');
+  $('al-list').innerHTML = A.alertes.map((a) => {
+    const known = D && D.marches.some((m) => m.id === a.id), s = a.suivi || {};
+    const suiv = [['h24', '24 h'], ['h72', '3 j'], ['h168', '7 j']].filter(([k]) => s[k]).map(([k, l]) => `${l} : <span class="${s[k].gain_inverse_pts > 0 ? 'pos' : 'neg'}">${sgn(s[k].gain_inverse_pts)} pts</span>`).join(' · ');
+    return `<div class="fac" style="grid-template-columns:minmax(0,1fr)"><div style="display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between"><b>${known ? `<a href="#m-${esc(a.id)}">${esc(a.q)}</a>` : esc(a.q)}</b><span class="pill ${a.sens === 'hausse' ? 'Fort' : 'Modéré'}">${a.sens === 'hausse' ? 'Hausse' : 'Baisse'} de ${String(Math.abs(a.saut_pts)).replace('.', ',')} pts</span></div><p style="grid-column:1">${esc(hfr(a.date))} · cote passée de ${pct(a.base)} à ${pct(a.pic)} · volume ${String(a.vol_ratio).replace('.', ',')}× la normale${a.prix_actuel == null ? '' : ` · maintenant ${pct(a.prix_actuel)}` + (a.repli_pct == null ? '' : ` (${a.repli_pct > 0 ? 'dégonflé de ' + Math.min(a.repli_pct, 999) + ' %' : 'encore en progression'})`)}${suiv ? '<br>Pari inverse : ' + suiv : ''}</p></div>`;
+  }).join('') || '<p class="mute">Aucune alerte ces 14 derniers jours.</p>';
+}
+
 function route() {
   if (!D) return;
-  const h = location.hash.slice(1), v = h.startsWith('m-') ? 'detail' : h === 'bilan' || h === 'methode' ? h : 'home';
-  for (const k of ['home', 'detail', 'bilan', 'methode']) $('v-' + k).hidden = k !== v;
+  const h = location.hash.slice(1), v = h.startsWith('m-') ? 'detail' : h === 'bilan' || h === 'methode' || h === 'alertes' ? h : 'home';
+  for (const k of ['home', 'detail', 'bilan', 'methode', 'alertes']) $('v-' + k).hidden = k !== v;
   document.querySelectorAll('.nav a').forEach((a) => a.classList.toggle('on', a.dataset.v === v || (v === 'detail' && a.dataset.v === 'home')));
-  if (v === 'home') home(); else if (v === 'detail') detail(h.slice(2)); else if (v === 'bilan') bilan();
+  if (v === 'home') home(); else if (v === 'detail') detail(h.slice(2)); else if (v === 'bilan') bilan(); else if (v === 'alertes') alertes();
   if (v !== 'home') window.scrollTo(0, 0);
 }
 
@@ -318,6 +344,7 @@ window.addEventListener('hashchange', route);
 const roM = new ResizeObserver(drawMap); roM.observe($('s-map'));
 const roD = new ResizeObserver(drawDet); roD.observe($('s-det'));
 const roB = new ResizeObserver(drawBil); roB.observe($('s-bil'));
+fetch('alerts.json', {cache: 'no-store'}).then((r) => r.ok ? r.json() : null).then((a) => { A = a; if (D) route(); }).catch(() => {});
 fetch('data.json', {cache: 'no-store'}).then((r) => r.json()).then((d) => { D = d; $('ft').textContent = `relevé du ${dfr(d.maj)} · modèle ${d.modele}`; route(); })
   .catch(() => { $('lede').textContent = 'Impossible de charger les données pour le moment.'; });
 }

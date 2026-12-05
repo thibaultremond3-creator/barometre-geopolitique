@@ -1,0 +1,40 @@
+name: Alertes horaires
+
+on:
+  schedule:
+    - cron: "7 * * * *"      # toutes les heures
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: suivi
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Détection des emballements
+        run: python alerts.py
+      - name: Enregistrer
+        run: |
+          git config user.name "suivi-bot"
+          git config user.email "suivi-bot@users.noreply.github.com"
+          git add data/alerts.json docs/alerts.json
+          git commit -m "Alertes $(date -u +%Y-%m-%dT%H:%M)" || echo "Rien à enregistrer"
+          git pull --rebase
+          git push
+      - name: Notifier
+        if: hashFiles('out/new_alerts.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "$(cat out/new_alerts_title.txt)" --body-file out/new_alerts.md

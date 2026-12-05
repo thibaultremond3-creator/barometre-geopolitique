@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baromètre géopolitique</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : bulletin de prévisions, sobre et précis
+   IDEA un instrument de mesure : une grande échelle 0-100 % où chaque événement suivi est une aiguille
+   PICTURE l'échelle des probabilités actuelles, puis la courbe du bilan face au marché
+   COLOUR aluminium #e9eaec, encre noire, aiguille orange #ff4f00 ; nuit #141517
+   TYPE Geist 500 grand + Geist
+   LAYOUT titre-constat en haut, lecture chiffrée, échelle pleine largeur ; sur téléphone tout s'empile */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#0d0e10,#ecedef);--mute:light-dark(#5b5f66,#9aa0a8);--rule:light-dark(#c9cbcf,#33363b);--acc:#ff4f00;--ok:light-dark(#137a3e,#4cc77f);--bad:light-dark(#b3261e,#ff7a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-weight:500;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+p{margin:0 0 12px;max-width:68ch}
+.mute{color:var(--mute)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule)}
+.brand{font-weight:600;letter-spacing:-.01em}
+.brand i{display:inline-block;width:10px;height:10px;background:var(--acc);border-radius:50%;margin-right:8px;font-style:normal}
+.nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}
+.nav a:hover{color:var(--acc)}
+</style>
+<header class="top">
+  <div class="brand"><i></i>Baromètre géopolitique</div>
+  <nav class="nav"><a href="#echelle">Aujourd'hui</a><a href="#evenements">Événements</a><a href="#bilan">Bilan</a><a href="#resolus">Résolus</a><a href="#methode">Méthode</a></nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero h1{font-size:clamp(32px,4.4vw,52px)}
+.lede{font-size:17px;margin-top:14px}
+.read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;border-left:1px solid var(--rule);padding-left:24px}
+.read b{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:500;letter-spacing:-.02em;line-height:1.1}
+.read span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.read{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:16px}}
+</style>
+<section class="band" id="haut"><div class="wrap hero">
+  <div>
+    <h1 id="titre">Des probabilités sur l'actualité géopolitique, corrigées des biais connus des marchés</h1>
+    <p class="lede" id="constat">Chargement des dernières prévisions…</p>
+  </div>
+  <div class="read">
+    <div><b class="num" id="r-suivis">—</b><span>prévisions actives</span></div>
+    <div><b class="num" id="r-resolus">—</b><span>prévisions résolues</span></div>
+    <div><b class="num" id="r-gain">—</b><span>précision vs marché</span></div>
+    <div><b class="num" id="r-debut">—</b><span>début du suivi</span></div>
+  </div>
+</div></section>
+
+<style>
+.scale{background:var(--panel);border-block:1px solid var(--rule)}
+.fig{position:relative;height:clamp(300px,34vw,400px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Geist,system-ui,sans-serif;font-size:13px;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+svg .ax{fill:var(--mute);font-size:12px}
+.cap{font-size:14px;color:var(--mute);margin-top:10px}
+</style>
+<section class="band scale" id="echelle"><div class="wrap">
+  <h2>Où en sont les grandes questions aujourd'hui</h2>
+  <p class="mute">Chaque aiguille est notre probabilité ajustée pour l'échéance la plus proche de chaque événement suivi. Survolez ou touchez une aiguille pour le détail.</p>
+  <div class="fig" id="fig-echelle"><svg id="sv-echelle" role="img" aria-label="Échelle des probabilités ajustées des événements suivis"></svg></div>
+  <p class="cap" id="maj">—</p>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px}
+.ev{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:18px 18px 8px}
+.ev h3{font-size:18px;font-weight:500;margin:0 0 10px;letter-spacing:-.01em}
+.mk{display:grid;grid-template-columns:minmax(0,1fr) 92px 64px;gap:4px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--rule)}
+.mk .q{font-size:14px;line-height:1.35}
+.mk .d{font-size:13px;color:var(--mute)}
+.mk .p{font-size:22px;font-weight:500;text-align:right}
+.mk svg{width:92px;height:30px;display:block}
+.bar{grid-column:1/-1;height:4px;background:var(--rule);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink)}
+.flag{grid-column:1/-1;font-size:13px;color:var(--acc)}
+.en{font-size:13px;color:var(--mute);margin-top:12px}
+</style>
+<section class="band" id="evenements"><div class="wrap">
+  <h2>Les événements suivis</h2>
+  <p class="mute">Les douze événements géopolitiques les plus suivis. Pour chaque échéance : notre probabilité, sa barre, et son évolution sur les quatre derniers mois.</p>
+  <div class="grid" id="evs"></div>
+  <p class="en">Les intitulés des questions sont repris dans leur langue d'origine (anglais) pour rester exacts.</p>
+</div></section>
+
+<style>
+.bilan{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 40px;align-items:start}
+.bilan .fig{height:320px}
+.facts{border-top:1px solid var(--rule)}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.facts b{font-weight:500}
+.verdict{margin-top:16px;padding:14px 16px;border-left:3px solid var(--acc);background:var(--panel)}
+@media(max-width:760px){.bilan{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="bilan" style="background:var(--panel);border-block:1px solid var(--rule)"><div class="wrap">
+  <h2 id="bilan-titre">Le bilan face au marché</h2>
+  <p class="mute">Chaque prévision est enregistrée chaque jour avant que l'événement ne se produise. Une fois la question tranchée, on compare l'erreur de notre probabilité à celle de la cote du marché au même moment (score de Brier : plus bas, c'est mieux). La courbe montre l'avantage moyen à mesure que les résolutions s'accumulent.</p>
+  <div class="bilan">
+    <div class="fig" id="fig-bilan"><svg id="sv-bilan" role="img" aria-label="Avantage moyen du modèle sur le marché selon le nombre de prévisions résolues"></svg></div>
+    <div>
+      <div class="facts" id="facts"></div>
+      <div class="verdict" id="verdict">—</div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--mute)}
+td.r,th.r{text-align:right}
+.ok{color:var(--ok)}.ko{color:var(--bad)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}}
+</style>
+<section class="band" id="resolus"><div class="wrap">
+  <h2>Dernières questions tranchées</h2>
+  <p class="mute">Notre dernière probabilité avant la résolution, et ce qui s'est réellement passé. Une prévision est « juste » quand elle était au-dessus de 50 % pour un Oui, ou en dessous pour un Non.</p>
+  <div class="tw"><table class="stack"><thead><tr><th>Question</th><th>Tranchée le</th><th class="r">Notre probabilité</th><th>Issue</th><th>Verdict</th></tr></thead><tbody id="tb-res"></tbody></table></div>
+</div></section>
+
+<style>
+.obs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.obs b{display:block;font-size:clamp(30px,3.4vw,40px);font-weight:500;letter-spacing:-.02em;color:var(--acc)}
+.obs p{font-size:15px}
+</style>
+<section class="band" id="observations" style="border-top:1px solid var(--rule)"><div class="wrap">
+  <h2>Ce que l'historique nous a appris</h2>
+  <p class="mute">Étude de 2 390 marchés géopolitiques échus entre janvier 2024 et novembre 2026, sur les marchés qui avaient déjà au moins 10 000 $ échangés au moment de chaque cote.</p>
+  <div class="obs">
+    <div><b class="num">−7 pts</b><p>Après une forte hausse accompagnée d'un pic d'attention, l'événement se produit en moyenne 7 points moins souvent que la cote ne l'indique. L'emballement médiatique pousse les prix trop haut.</p></div>
+    <div><b class="num">−8,7 pts</b><p>Dans la semaine qui suit un tel emballement, la cote redescend en moyenne de 8,7 points, contre 1,8 point un jour ordinaire. Les baisses, elles, ne montrent pas cet effet.</p></div>
+    <div><b class="num">−4 pts</b><p>Sur l'ensemble des questions géopolitiques, le « Oui » est surévalué d'environ 4 points : les scénarios spectaculaires (frappes, invasions) attirent plus d'acheteurs qu'ils ne le méritent.</p></div>
+    <div><b class="num">≈ 0</b><p>À moins d'un mois de l'échéance, le marché est très bien calibré. Les écarts exploitables se trouvent sur les échéances plus lointaines, et restent à confirmer.</p></div>
+  </div>
+</div></section>
+
+<style>
+.meth{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 40px}
+.meth li{margin-bottom:8px}
+.meth ul{padding-left:18px;margin:0}
+footer{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="methode" style="background:var(--panel);border-top:1px solid var(--rule)"><div class="wrap">
+  <h2>Méthode et limites</h2>
+  <div class="meth">
+    <ul>
+      <li>Point de départ : les cotes publiques de marchés de prédiction, mises à jour chaque jour. Elles ne sont pas affichées ici, seule notre version corrigée l'est.</li>
+      <li>Correction : un modèle appris sur l'historique ajuste chaque probabilité selon son niveau et le temps restant avant l'échéance. On n'applique que la moitié de la correction, par prudence.</li>
+      <li>Sont suivies les questions géopolitiques avec au moins ~20 000 $ échangés, dont la probabilité est entre 3 et 97 %.</li>
+    </ul>
+    <ul>
+      <li>Biais corrigés dans l'historique : sélection sur le volume final, et censure des marchés pas encore échus.</li>
+      <li>Avec quelques dizaines de résolutions, le bilan n'est pas encore significatif : il faut plusieurs centaines de questions tranchées pour conclure.</li>
+      <li>Ce site est un projet d'analyse. Il ne propose aucun pari, aucun lien vers une plateforme de jeu, et ne constitue pas un conseil.</li>
+    </ul>
+  </div>
+</div></section>
+<footer class="band"><div class="wrap">Baromètre géopolitique · mis à jour automatiquement chaque jour · <span id="f-modele">—</span></div></footer>
+
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = (v) => (v * 100).toFixed(v < 0.1 || v > 0.9 ? 1 : 0).replace('.', ',') + ' %';
+const sgn = (v, d = 1) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d).replace('.', ',');
+const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+const dfr = (s) => { if (!s) return '—'; const [y, m, d] = s.slice(0, 10).split('-').map(Number); return `${d} ${MOIS[m - 1]} ${y}`; };
+let D = null;
+
+function drawEchelle() {
+  const s = $('sv-echelle'); if (!D) return;
+  const W = s.clientWidth, H = s.clientHeight, small = W < 520;
+  const pts = D.evenements.map((e) => ({t: e.titre, m: e.marches[0]})).filter((x) => x.m).sort((a, b) => a.m.proba - b.m.proba);
+  const L = 16, R = W - 16, y0 = H - 46, x = (p) => L + p * (R - L);
+  const rows = Math.max(1, Math.floor((y0 - 20) / 22));
+  let out = `<line x1="${L}" x2="${R}" y1="${y0}" y2="${y0}" stroke="var(--ink)" stroke-width="2"/>`;
+  for (let i = 0; i <= 100; i += 5) {
+    const big = i % 25 === 0, X = x(i / 100);
+    out += `<line x1="${X}" x2="${X}" y1="${y0}" y2="${y0 + (big ? 14 : 7)}" stroke="var(--ink)" stroke-width="${big ? 2 : 1}"/>`;
+    if (big && (!small || i % 50 === 0)) out += `<text class="ax" x="${X}" y="${y0 + 32}" text-anchor="middle">${i} %</text>`;
+  }
+  const used = [];
+  pts.forEach((p, i) => {
+    const X = x(p.m.proba), lab = small ? p.t.slice(0, 26) + (p.t.length > 26 ? '…' : '') : p.t;
+    const w = lab.length * 6.6 + 10, anchor = X > W * 0.6 ? 'end' : 'start';
+    const x1 = anchor === 'end' ? X - w : X, x2 = anchor === 'end' ? X : X + w;
+    let r = 0; while (used.some((u) => u.r === r && !(x2 < u.a || x1 > u.b)) && r < rows - 1) r++;
+    used.push({r, a: x1, b: x2});
+    const ty = y0 - 22 - r * 22;
+    out += `<g class="nd" data-i="${i}" style="cursor:pointer"><line x1="${X}" x2="${X}" y1="${y0}" y2="${ty + 4}" stroke="var(--acc)" stroke-width="1.5"/>` +
+      `<circle cx="${X}" cy="${y0}" r="5" fill="var(--acc)"/>` +
+      `<text x="${anchor === 'end' ? X - 6 : X + 6}" y="${ty}" text-anchor="${anchor}">${esc(lab)} <tspan font-weight="600">${pct(p.m.proba)}</tspan></text></g>`;
+  });
+  s.innerHTML = out;
+  s.querySelectorAll('.nd').forEach((g) => g.addEventListener('click', () => {
+    const p = pts[+g.dataset.i]; const el = document.getElementById('ev-' + p.m.id); if (el) el.scrollIntoView({behavior: 'smooth', block: 'center'});
+  }));
+}
+
+function spark(c) {
+  if (!c || c.length < 2) return '';
+  const w = 92, h = 30, xs = (i) => 2 + i * (w - 4) / (c.length - 1), ys = (v) => h - 3 - v * (h - 6);
+  const d = c.map((p, i) => `${i ? 'L' : 'M'}${xs(i).toFixed(1)},${ys(p[1]).toFixed(1)}`).join('');
+  const last = c[c.length - 1][1];
+  return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><line x1="0" x2="${w}" y1="${ys(0.5)}" y2="${ys(0.5)}" stroke="var(--rule)"/><path d="${d}" fill="none" stroke="var(--ink)" stroke-width="1.5"/><circle cx="${xs(c.length - 1)}" cy="${ys(last)}" r="2.5" fill="var(--acc)"/></svg>`;
+}
+
+function drawBilan() {
+  const s = $('sv-bilan'); if (!D) return;
+  const ev = (D.bilan && D.bilan.evolution) || [];
+  const W = s.clientWidth, H = s.clientHeight;
+  if (!ev.length) { s.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" class="ax">Aucune prévision résolue pour l'instant</text>`; return; }
+  const bm = D.bilan.brier_marche, m = {l: 48, r: 16, t: 16, b: 36};
+  const vals = ev.map((e) => 100 * e.gain_moyen / bm);
+  const lim = Math.max(5, Math.ceil(Math.max(...vals.map(Math.abs)) / 5) * 5);
+  const x = (i) => m.l + (ev.length === 1 ? 0.5 : i / (ev.length - 1)) * (W - m.l - m.r);
+  const y = (v) => m.t + (lim - v) / (2 * lim) * (H - m.t - m.b);
+  let out = '';
+  for (let v = -lim; v <= lim; v += lim / 2) out += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)" ${v === 0 ? 'stroke-width="2"' : ''}/><text class="ax" x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' : ''}${v} %</text>`;
+  const area = `M${x(0)},${y(0)}` + vals.map((v, i) => `L${x(i)},${y(v)}`).join('') + `L${x(vals.length - 1)},${y(0)}Z`;
+  out += `<path d="${area}" fill="var(--acc)" opacity=".15"/>`;
+  out += `<path d="${vals.map((v, i) => `${i ? 'L' : 'M'}${x(i)},${y(v)}`).join('')}" fill="none" stroke="var(--acc)" stroke-width="2.5"/>`;
+  const li = vals.length - 1;
+  out += `<circle cx="${x(li)}" cy="${y(vals[li])}" r="5" fill="var(--acc)"/><text x="${x(li) - 8}" y="${y(vals[li]) - 10}" text-anchor="end" font-weight="600">${sgn(vals[li])} %</text>`;
+  out += `<text class="ax" x="${m.l}" y="${H - 8}">1re résolution</text><text class="ax" x="${W - m.r}" y="${H - 8}" text-anchor="end">${ev.length} résolutions</text>`;
+  s.innerHTML = out;
+}
+
+function render() {
+  const b = D.bilan || {};
+  $('r-suivis').textContent = D.marches_suivis;
+  $('r-resolus').textContent = b.marches_resolus ?? 0;
+  $('r-gain').textContent = b.gain_pct == null ? '—' : sgn(b.gain_pct) + ' %';
+  $('r-debut').textContent = dfr(D.debut_suivi).replace(/ \d{4}$/, '');
+  const sig = b.ic95_gain_pct && b.ic95_gain_pct[0] > 0;
+  $('constat').textContent = b.marches_resolus
+    ? `${b.marches_resolus} prévisions déjà tranchées : nos probabilités font ${sgn(b.gain_pct)} % de précision par rapport à la cote du marché. ${sig ? 'L\'écart est statistiquement significatif.' : 'C\'est encourageant mais pas encore significatif : le verdict viendra avec plus de résolutions.'}`
+    : 'Le suivi vient de commencer : le bilan apparaîtra au fil des résolutions.';
+  $('maj').textContent = `Mis à jour le ${dfr(D.maj)} · ${D.marches_suivis} prévisions actives · ${D.executions} relevés quotidiens depuis le ${dfr(D.debut_suivi)}`;
+  $('f-modele').textContent = 'modèle ' + D.modele;
+
+  $('evs').innerHTML = D.evenements.map((e) => `<article class="ev"><h3>${esc(e.titre)}</h3>` + e.marches.map((m) =>
+    `<div class="mk" id="ev-${esc(m.id)}"><div><div class="q">${esc(m.question)}</div><div class="d">Échéance ${esc(dfr(m.echeance))}</div></div>${spark(m.courbe)}<div class="p num">${pct(m.proba)}</div>` +
+    `<div class="bar"><i style="width:${(m.proba * 100).toFixed(1)}%"></i></div>${m.alerte ? `<div class="flag">Emballement médiatique récent : prudence</div>` : ''}</div>`).join('') + `</article>`).join('');
+
+  $('bilan-titre').textContent = b.marches_resolus ? `Le bilan après ${b.marches_resolus} questions tranchées` : 'Le bilan face au marché';
+  $('facts').innerHTML = b.marches_resolus ? [
+    ['Questions tranchées', `${b.marches_resolus} (${b.evenements} événements)`],
+    ['Erreur moyenne du marché', String(b.brier_marche.toFixed(4)).replace('.', ',')],
+    ['Notre erreur moyenne', String(b.brier_modele.toFixed(4)).replace('.', ',')],
+    ['Gain de précision', `${sgn(b.gain_pct)} %`],
+    ['Marge d\'incertitude (95 %)', `${sgn(b.ic95_gain_pct[0])} à ${sgn(b.ic95_gain_pct[1])} %`]
+  ].map(([k, v]) => `<div><span>${esc(k)}</span><b class="num">${esc(v)}</b></div>`).join('') : '';
+  $('verdict').textContent = !b.marches_resolus ? 'Pas encore de question tranchée.'
+    : sig ? 'Verdict : sur cet échantillon, nos probabilités battent la cote du marché, et la marge d\'incertitude reste entièrement positive.'
+    : 'Verdict provisoire : la marge d\'incertitude inclut zéro. Impossible encore de dire si nous battons le marché ou si c\'est la chance.';
+
+  $('tb-res').innerHTML = (D.resolus || []).slice(0, 25).map((r) => {
+    const good = (r.issue === 'Oui') === (r.notre_proba > 0.5);
+    return `<tr><td data-l="Question">${esc(r.question)}</td><td data-l="Tranchée le" class="num">${esc(dfr(r.resolu_le))}</td><td data-l="Notre probabilité" class="r num">${pct(r.notre_proba)}</td><td data-l="Issue">${esc(r.issue)}</td><td data-l="Verdict" class="${good ? 'ok' : 'ko'}">${good ? 'Juste' : 'Manquée'}</td></tr>`;
+  }).join('') || '<tr><td colspan="5" class="mute">Aucune question tranchée pour l\'instant.</td></tr>';
+
+  drawEchelle(); drawBilan();
+}
+
+const roE = new ResizeObserver(drawEchelle); roE.observe($('sv-echelle'));
+const roB = new ResizeObserver(drawBilan); roB.observe($('sv-bilan'));
+fetch('data.json', {cache: 'no-store'}).then((r) => r.json()).then((d) => { D = d; render(); })
+  .catch(() => { $('constat').textContent = 'Impossible de charger les données pour le moment.'; });
+}
+</script>
+</body>
+</html>

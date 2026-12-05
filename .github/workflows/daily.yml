@@ -37,6 +37,6 @@ jobs:
         run: |
           git config user.name "suivi-bot"
           git config user.email "suivi-bot@users.noreply.github.com"
-          git add data/journal.csv out/live/*.csv out/live/score.json docs/data.json
+          git add data out/live/*.csv out/live/score.json docs/data.json
           git commit -m "Suivi du $(date -u +%Y-%m-%d)" || echo "Rien à enregistrer"
           git push

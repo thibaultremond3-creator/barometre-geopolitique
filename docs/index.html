@@ -7,174 +7,168 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE work : bulletin de prévisions, sobre et précis
-   IDEA un instrument de mesure : une grande échelle 0-100 % où chaque événement suivi est une aiguille
-   PICTURE l'échelle des probabilités actuelles, puis la courbe du bilan face au marché
-   COLOUR aluminium #e9eaec, encre noire, aiguille orange #ff4f00 ; nuit #141517
-   TYPE Geist 500 grand + Geist
-   LAYOUT titre-constat en haut, lecture chiffrée, échelle pleine largeur ; sur téléphone tout s'empile */
-:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#0d0e10,#ecedef);--mute:light-dark(#5b5f66,#9aa0a8);--rule:light-dark(#c9cbcf,#33363b);--acc:#ff4f00;--ok:light-dark(#137a3e,#4cc77f);--bad:light-dark(#b3261e,#ff7a6e)}
+/* VOICE work : tableau de signaux, aéré, lisible d'un coup d'œil
+   IDEA un instrument de mesure : chaque question a son écart et son indice, on clique pour ouvrir le cadran
+   PICTURE la carte des écarts (cote du marché en x, décalage en y), puis la fiche détaillée d'une question
+   COLOUR blanc / nuit #111214, encre, orange #ff4f00 pour ce qui compte
+   TYPE Geist 500 + Geist
+   LAYOUT vues séparées (signaux, fiche, bilan, méthode) au lieu d'une longue page */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111214);--panel:light-dark(#f4f4f5,#1a1c1f);--ink:light-dark(#0d0e10,#ecedef);--mute:light-dark(#62666d,#9aa0a8);--rule:light-dark(#e1e2e5,#2a2d32);--acc:#ff4f00;--ok:light-dark(#137a3e,#4cc77f);--bad:light-dark(#b3261e,#ff7a6e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-h1,h2{font-weight:500;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
-h2{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
-p{margin:0 0 12px;max-width:68ch}
-.mute{color:var(--mute)}
-.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(4vw,16px)}
+h1,h2,h3{font-weight:500;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,3.6vw,42px)}h2{font-size:22px;margin:44px 0 6px}
+p{margin:0 0 12px;max-width:66ch}a{color:inherit}
+.mute{color:var(--mute)}.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.top{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;padding-block:14px;border-bottom:1px solid var(--rule)}
+.brand{font-weight:600;text-decoration:none}.brand i{display:inline-block;width:9px;height:9px;background:var(--acc);border-radius:50%;margin-right:8px}
+.nav{display:flex;gap:4px}.nav a{text-decoration:none;font-size:15px;padding:8px 12px;border-radius:8px;color:var(--mute)}
+.nav a.on,.nav a:hover{color:var(--ink);background:var(--panel)}
+main{padding-block:32px 64px}main[hidden]{display:none}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:12px 28px;margin-top:22px}
+.kpis b{display:block;font-size:30px;font-weight:500;letter-spacing:-.02em;line-height:1.15}.kpis span{font-size:14px;color:var(--mute)}
+.fig{position:relative;height:300px;margin-top:8px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Geist,system-ui,sans-serif;font-size:12px;fill:var(--mute)}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:6px 10px;font-size:13px;box-shadow:0 4px 16px #0002;max-width:260px;z-index:3}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:14px}
+.card{display:block;text-decoration:none;border:1px solid var(--rule);border-radius:12px;padding:16px;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--ink);transform:translateY(-2px)}
+.card .q{font-size:15px;line-height:1.35;min-height:2.7em}
+.card .l{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:12px}
+.card .s{font-size:30px;font-weight:500;letter-spacing:-.02em}.card .s small{font-size:14px;color:var(--mute);font-weight:400}
+.pill{display:inline-block;font-size:13px;padding:2px 9px;border-radius:99px;border:1px solid var(--rule);white-space:nowrap}
+.pill.Fort{background:var(--acc);border-color:var(--acc);color:#fff}.pill.Modéré{border-color:var(--ink)}.pill.Aucun,.pill.Faible{color:var(--mute)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.tools input,.tools select{font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.tools input{flex:1 1 220px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 5em 5em 5em 96px;gap:4px 14px;align-items:center;padding:12px 8px;border-bottom:1px solid var(--rule);text-decoration:none;border-radius:8px}
+a.row:hover{background:var(--panel)}
+.row.hd{font-size:13px;color:var(--mute);padding-block:6px}.row .r{text-align:right}
+.row .q{font-size:15px;line-height:1.35}.row small{display:block;color:var(--mute);font-size:13px}
+.meter{display:flex;align-items:center;gap:8px;justify-content:flex-end}.meter i{flex:1;height:5px;border-radius:3px;background:var(--rule);overflow:hidden}.meter i b{display:block;height:100%;background:var(--ink)}.meter.Fort i b{background:var(--acc)}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
+button.more{font:inherit;margin-top:14px;padding:10px 16px;border-radius:8px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer;min-height:44px}
+.back{display:inline-block;text-decoration:none;color:var(--mute);font-size:15px;padding:8px 0}
+.dhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;margin-top:6px}
+.ring{display:flex;align-items:center;gap:14px}.ring svg{width:92px;height:92px}.ring b{font-size:17px;font-weight:500;display:block}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.trio div{border-top:2px solid var(--rule);padding-top:10px}.trio div.me{border-color:var(--acc)}
+.trio b{display:block;font-size:clamp(26px,4vw,38px);font-weight:500;letter-spacing:-.02em;line-height:1.1}.trio span{font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px 44px}
+.fac{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 10px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.fac i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:600;font-size:15px;background:var(--panel)}
+.fac i.p{background:var(--ok);color:var(--bg)}.fac i.m{background:var(--bad);color:var(--bg)}
+.fac b{font-weight:500}.fac p{grid-column:2;font-size:14px;color:var(--mute);margin:0}
+.cmp{margin-top:10px}.cmp div{display:grid;grid-template-columns:9em minmax(0,1fr) 4em;gap:10px;align-items:center;font-size:14px;padding:5px 0}
+.cmp i{height:10px;border-radius:5px;background:var(--rule);overflow:hidden}.cmp i b{display:block;height:100%;background:var(--mute)}.cmp .re i b{background:var(--acc)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--mute);margin-top:14px}
+.note{font-size:14px;color:var(--mute);border-left:3px solid var(--acc);padding:8px 14px;background:var(--panel);margin-top:28px;max-width:none}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:left}th{font-weight:500;color:var(--mute)}td.r,th.r{text-align:right}
+.obs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px;margin-top:14px}.obs b{display:block;font-size:30px;font-weight:500;color:var(--acc)}.obs p{font-size:14px}
+footer{border-top:1px solid var(--rule);padding-block:20px;font-size:13px;color:var(--mute)}
+@media(max-width:720px){.two,.dhead{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) 4.2em 76px}.row .h2{display:none}.row.hd .q{visibility:hidden}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-
-<style>
-.top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule)}
-.brand{font-weight:600;letter-spacing:-.01em}
-.brand i{display:inline-block;width:10px;height:10px;background:var(--acc);border-radius:50%;margin-right:8px;font-style:normal}
-.nav{display:flex;flex-wrap:wrap;gap:4px 18px}
-.nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}
-.nav a:hover{color:var(--acc)}
-</style>
+<div class="wrap">
 <header class="top">
-  <div class="brand"><i></i>Baromètre géopolitique</div>
-  <nav class="nav"><a href="#echelle">Aujourd'hui</a><a href="#evenements">Événements</a><a href="#bilan">Bilan</a><a href="#resolus">Résolus</a><a href="#methode">Méthode</a></nav>
+  <a class="brand" href="#accueil"><i></i>Baromètre géopolitique</a>
+  <nav class="nav"><a href="#accueil" data-v="home">Signaux</a><a href="#bilan" data-v="bilan">Bilan</a><a href="#methode" data-v="methode">Méthode</a></nav>
 </header>
 
-<style>
-.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;align-items:end}
-.hero h1{font-size:clamp(32px,4.4vw,52px)}
-.lede{font-size:17px;margin-top:14px}
-.read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;border-left:1px solid var(--rule);padding-left:24px}
-.read b{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:500;letter-spacing:-.02em;line-height:1.1}
-.read span{font-size:14px;color:var(--mute)}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.read{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:16px}}
-</style>
-<section class="band" id="haut"><div class="wrap hero">
-  <div>
-    <h1 id="titre">Des probabilités sur l'actualité géopolitique, corrigées des biais connus des marchés</h1>
-    <p class="lede" id="constat">Chargement des dernières prévisions…</p>
+<main id="v-home">
+  <h1>Où la cote du marché s'écarte de notre estimation</h1>
+  <p class="mute" id="lede" style="margin-top:10px">Chargement…</p>
+  <div class="kpis">
+    <div><b class="num" id="k-n">—</b><span>questions suivies</span></div>
+    <div><b class="num" id="k-fort">—</b><span>signaux forts ou modérés</span></div>
+    <div><b class="num" id="k-gain">—</b><span>précision vs marché</span></div>
+    <div><b class="num" id="k-res">—</b><span>questions tranchées</span></div>
   </div>
-  <div class="read">
-    <div><b class="num" id="r-suivis">—</b><span>prévisions actives</span></div>
-    <div><b class="num" id="r-resolus">—</b><span>prévisions résolues</span></div>
-    <div><b class="num" id="r-gain">—</b><span>précision vs marché</span></div>
-    <div><b class="num" id="r-debut">—</b><span>début du suivi</span></div>
+
+  <h2>La carte des écarts</h2>
+  <p class="mute">Chaque point est une question. À droite, les événements jugés probables par le marché ; en haut, ceux que nous estimons sous-cotés. Les points orange ont un indice fort. Cliquez sur un point pour ouvrir sa fiche.</p>
+  <div class="fig" id="f-map"><svg id="s-map" role="img" aria-label="Écart entre notre estimation et la cote du marché, pour chaque question"></svg></div>
+
+  <h2>Les meilleurs signaux du jour</h2>
+  <p class="mute">L'indice d'opportunité (0 à 100) dit si l'écart semble exploitable : taille de l'écart après coût d'entrée, accord avec l'historique, échéance, emballement médiatique.</p>
+  <div class="cards" id="cards"></div>
+
+  <h2>Toutes les questions</h2>
+  <div class="tools">
+    <input id="f-q" type="search" placeholder="Chercher : Iran, Ukraine, Taiwan…" aria-label="Chercher une question">
+    <select id="f-niv" aria-label="Niveau de signal"><option value="">Tous les signaux</option><option>Fort</option><option>Modéré</option><option>Faible</option><option>Aucun</option></select>
+    <select id="f-sort" aria-label="Tri"><option value="score">Tri : indice</option><option value="ecart">Tri : écart</option><option value="ech">Tri : échéance</option><option value="vol">Tri : volume</option></select>
   </div>
-</div></section>
+  <div class="row hd"><span class="q">Question</span><span class="r h2">Marché</span><span class="r h2">Nous</span><span class="r">Écart</span><span class="r">Indice</span></div>
+  <div id="rows"></div>
+  <button class="more" id="more" hidden>Afficher plus</button>
+  <p class="note">Indice expérimental. À ce jour, rien ne prouve que ces écarts battent le marché sur la durée : voir le <a href="#bilan">bilan</a>. Ce site n'est pas un conseil et ne propose aucun pari. Les intitulés restent en anglais, leur langue d'origine.</p>
+</main>
 
-<style>
-.scale{background:var(--panel);border-block:1px solid var(--rule)}
-.fig{position:relative;height:clamp(300px,34vw,400px)}
-.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-svg text{font-family:Geist,system-ui,sans-serif;font-size:13px;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
-svg .ax{fill:var(--mute);font-size:12px}
-.cap{font-size:14px;color:var(--mute);margin-top:10px}
-</style>
-<section class="band scale" id="echelle"><div class="wrap">
-  <h2>Où en sont les grandes questions aujourd'hui</h2>
-  <p class="mute">Chaque aiguille est notre probabilité ajustée pour l'échéance la plus proche de chaque événement suivi. Survolez ou touchez une aiguille pour le détail.</p>
-  <div class="fig" id="fig-echelle"><svg id="sv-echelle" role="img" aria-label="Échelle des probabilités ajustées des événements suivis"></svg></div>
-  <p class="cap" id="maj">—</p>
-</div></section>
-
-<style>
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:16px}
-.ev{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:18px 18px 8px}
-.ev h3{font-size:18px;font-weight:500;margin:0 0 10px;letter-spacing:-.01em}
-.mk{display:grid;grid-template-columns:minmax(0,1fr) 92px 64px;gap:4px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--rule)}
-.mk .q{font-size:14px;line-height:1.35}
-.mk .d{font-size:13px;color:var(--mute)}
-.mk .p{font-size:22px;font-weight:500;text-align:right}
-.mk svg{width:92px;height:30px;display:block}
-.bar{grid-column:1/-1;height:4px;background:var(--rule);border-radius:2px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--ink)}
-.flag{grid-column:1/-1;font-size:13px;color:var(--acc)}
-.en{font-size:13px;color:var(--mute);margin-top:12px}
-</style>
-<section class="band" id="evenements"><div class="wrap">
-  <h2>Les événements suivis</h2>
-  <p class="mute">Les douze événements géopolitiques les plus suivis. Pour chaque échéance : notre probabilité, sa barre, et son évolution sur les quatre derniers mois.</p>
-  <div class="grid" id="evs"></div>
-  <p class="en">Les intitulés des questions sont repris dans leur langue d'origine (anglais) pour rester exacts.</p>
-</div></section>
-
-<style>
-.bilan{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 40px;align-items:start}
-.bilan .fig{height:320px}
-.facts{border-top:1px solid var(--rule)}
-.facts div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}
-.facts b{font-weight:500}
-.verdict{margin-top:16px;padding:14px 16px;border-left:3px solid var(--acc);background:var(--panel)}
-@media(max-width:760px){.bilan{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="bilan" style="background:var(--panel);border-block:1px solid var(--rule)"><div class="wrap">
-  <h2 id="bilan-titre">Le bilan face au marché</h2>
-  <p class="mute">Chaque prévision est enregistrée chaque jour avant que l'événement ne se produise. Une fois la question tranchée, on compare l'erreur de notre probabilité à celle de la cote du marché au même moment (score de Brier : plus bas, c'est mieux). La courbe montre l'avantage moyen à mesure que les résolutions s'accumulent.</p>
-  <div class="bilan">
-    <div class="fig" id="fig-bilan"><svg id="sv-bilan" role="img" aria-label="Avantage moyen du modèle sur le marché selon le nombre de prévisions résolues"></svg></div>
-    <div>
-      <div class="facts" id="facts"></div>
-      <div class="verdict" id="verdict">—</div>
-    </div>
+<main id="v-detail" hidden>
+  <a class="back" href="#accueil">← Tous les signaux</a>
+  <div class="mute" id="d-ev" style="font-size:14px"></div>
+  <div class="dhead">
+    <h1 id="d-q"></h1>
+    <div class="ring"><svg viewBox="0 0 92 92" id="d-ring" aria-hidden="true"></svg><div><b id="d-niv"></b><span class="mute" id="d-sens" style="font-size:14px"></span></div></div>
   </div>
-</div></section>
+  <div class="trio">
+    <div><b class="num" id="d-prix"></b><span>cote du marché</span></div>
+    <div class="me"><b class="num" id="d-proba"></b><span>notre estimation</span></div>
+    <div><b class="num" id="d-ecart"></b><span>écart</span></div>
+  </div>
+  <div class="meta" id="d-meta"></div>
 
-<style>
-.tw{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
-th{font-weight:500;color:var(--mute)}
-td.r,th.r{text-align:right}
-.ok{color:var(--ok)}.ko{color:var(--bad)}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}}
-</style>
-<section class="band" id="resolus"><div class="wrap">
+  <h2>Évolution sur deux mois</h2>
+  <div class="fig" id="f-det" style="height:280px"><svg id="s-det" role="img" aria-label="Cote du marché et notre estimation dans le temps"></svg></div>
+
+  <div class="two">
+    <div><h2>Pourquoi cet écart, et cet indice ?</h2><div id="d-fac"></div></div>
+    <div><h2>Les cas comparables</h2><div id="d-cmp"></div><h2 id="d-oth-t" hidden>Autres échéances</h2><div id="d-oth"></div></div>
+  </div>
+  <p class="note">L'indice résume des régularités passées, pas une certitude. Une cote peut être « décalée » parce que le marché sait quelque chose que l'historique ignore.</p>
+</main>
+
+<main id="v-bilan" hidden>
+  <h1 id="b-t">Le bilan face au marché</h1>
+  <p class="mute" style="margin-top:10px">Chaque estimation est enregistrée chaque jour, avant l'issue. Une fois la question tranchée, on compare notre erreur à celle de la cote au même moment (score de Brier : plus bas, c'est mieux).</p>
+  <div class="kpis" id="b-k"></div>
+  <h2>Avantage moyen au fil des résolutions</h2>
+  <div class="fig" id="f-bil" style="height:260px"><svg id="s-bil" role="img" aria-label="Avantage moyen sur le marché selon le nombre de questions tranchées"></svg></div>
+  <p class="note" id="b-v"></p>
   <h2>Dernières questions tranchées</h2>
-  <p class="mute">Notre dernière probabilité avant la résolution, et ce qui s'est réellement passé. Une prévision est « juste » quand elle était au-dessus de 50 % pour un Oui, ou en dessous pour un Non.</p>
-  <div class="tw"><table class="stack"><thead><tr><th>Question</th><th>Tranchée le</th><th class="r">Notre probabilité</th><th>Issue</th><th>Verdict</th></tr></thead><tbody id="tb-res"></tbody></table></div>
-</div></section>
+  <div class="tw"><table><thead><tr><th>Question</th><th>Tranchée le</th><th class="r">Marché</th><th class="r">Nous</th><th>Issue</th></tr></thead><tbody id="b-r"></tbody></table></div>
+</main>
 
-<style>
-.obs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
-.obs b{display:block;font-size:clamp(30px,3.4vw,40px);font-weight:500;letter-spacing:-.02em;color:var(--acc)}
-.obs p{font-size:15px}
-</style>
-<section class="band" id="observations" style="border-top:1px solid var(--rule)"><div class="wrap">
+<main id="v-methode" hidden>
+  <h1>Comment lire l'indice d'opportunité</h1>
+  <p style="margin-top:12px">Nous partons des cotes publiques de marchés de prédiction, relevées chaque jour. Un modèle appris sur 2 390 marchés géopolitiques échus (janvier 2024 à novembre 2026) corrige chaque cote selon son niveau et le temps restant. Par prudence, seule la moitié de la correction est appliquée.</p>
+  <h2>Ce qui fait monter ou baisser l'indice</h2>
+  <div style="max-width:70ch">
+    <div class="fac"><i class="p">+</i><b>Un écart large après coût d'entrée</b><p>On retire la moitié de la fourchette achat/vente. Chaque point d'écart net vaut 6 points d'indice, jusqu'à 60.</p></div>
+    <div class="fac"><i class="p">+</i><b>Un historique qui confirme</b><p>Si les marchés comparables (même échéance, même niveau de cote) se sont trompés dans le même sens : +25, ou +10 quand il y a moins de 50 cas.</p></div>
+    <div class="fac"><i class="m">−</i><b>Un historique qui contredit</b><p>Si les cas comparables vont dans l'autre sens, l'indice est réduit de 60 %.</p></div>
+    <div class="fac"><i class="m">−</i><b>Une échéance à moins d'un mois</b><p>Le marché y est très bien calibré : indice divisé par deux.</p></div>
+    <div class="fac"><i class="m">−</i><b>Un emballement médiatique</b><p>Après une forte hausse avec pic de volume, la cote va en moyenne 7 points trop loin. Mauvais moment pour suivre la hausse.</p></div>
+  </div>
+  <p class="mute" style="margin-top:14px">Fort : 75 et plus. Modéré : 50 à 74. Faible : 25 à 49. Aucun : moins de 25.</p>
   <h2>Ce que l'historique nous a appris</h2>
-  <p class="mute">Étude de 2 390 marchés géopolitiques échus entre janvier 2024 et novembre 2026, sur les marchés qui avaient déjà au moins 10 000 $ échangés au moment de chaque cote.</p>
   <div class="obs">
-    <div><b class="num">−7 pts</b><p>Après une forte hausse accompagnée d'un pic d'attention, l'événement se produit en moyenne 7 points moins souvent que la cote ne l'indique. L'emballement médiatique pousse les prix trop haut.</p></div>
-    <div><b class="num">−8,7 pts</b><p>Dans la semaine qui suit un tel emballement, la cote redescend en moyenne de 8,7 points, contre 1,8 point un jour ordinaire. Les baisses, elles, ne montrent pas cet effet.</p></div>
-    <div><b class="num">−4 pts</b><p>Sur l'ensemble des questions géopolitiques, le « Oui » est surévalué d'environ 4 points : les scénarios spectaculaires (frappes, invasions) attirent plus d'acheteurs qu'ils ne le méritent.</p></div>
-    <div><b class="num">≈ 0</b><p>À moins d'un mois de l'échéance, le marché est très bien calibré. Les écarts exploitables se trouvent sur les échéances plus lointaines, et restent à confirmer.</p></div>
+    <div><b class="num">−7 pts</b><p>Après une hausse avec pic d'attention, l'événement se produit 7 points moins souvent que la cote ne l'indique.</p></div>
+    <div><b class="num">−8,7 pts</b><p>Dans la semaine qui suit, la cote redescend de 8,7 points en moyenne, contre 1,8 un jour ordinaire.</p></div>
+    <div><b class="num">−4 pts</b><p>En moyenne, le « Oui » des questions géopolitiques est surévalué d'environ 4 points.</p></div>
+    <div><b class="num">≈ 0</b><p>À moins d'un mois de l'échéance, le marché est presque parfaitement calibré.</p></div>
   </div>
-</div></section>
+  <h2>Limites</h2>
+  <p>Le modèle est simple et se trompe de sens sur les faibles cotes : l'indice le signale quand l'historique le contredit. Les cas comparables racontent souvent la même histoire (séries de dates sur un même conflit), donc leur nombre surestime la preuve. Le bilan n'est pas encore significatif. Rien ici n'est un conseil.</p>
+</main>
 
-<style>
-.meth{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 40px}
-.meth li{margin-bottom:8px}
-.meth ul{padding-left:18px;margin:0}
-footer{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
-</style>
-<section class="band" id="methode" style="background:var(--panel);border-top:1px solid var(--rule)"><div class="wrap">
-  <h2>Méthode et limites</h2>
-  <div class="meth">
-    <ul>
-      <li>Point de départ : les cotes publiques de marchés de prédiction, mises à jour chaque jour. Elles ne sont pas affichées ici, seule notre version corrigée l'est.</li>
-      <li>Correction : un modèle appris sur l'historique ajuste chaque probabilité selon son niveau et le temps restant avant l'échéance. On n'applique que la moitié de la correction, par prudence.</li>
-      <li>Sont suivies les questions géopolitiques avec au moins ~20 000 $ échangés, dont la probabilité est entre 3 et 97 %.</li>
-    </ul>
-    <ul>
-      <li>Biais corrigés dans l'historique : sélection sur le volume final, et censure des marchés pas encore échus.</li>
-      <li>Avec quelques dizaines de résolutions, le bilan n'est pas encore significatif : il faut plusieurs centaines de questions tranchées pour conclure.</li>
-      <li>Ce site est un projet d'analyse. Il ne propose aucun pari, aucun lien vers une plateforme de jeu, et ne constitue pas un conseil.</li>
-    </ul>
-  </div>
-</div></section>
-<footer class="band"><div class="wrap">Baromètre géopolitique · mis à jour automatiquement chaque jour · <span id="f-modele">—</span></div></footer>
+<footer>Baromètre géopolitique · mis à jour chaque jour · <span id="ft">—</span></footer>
+</div>
 
 <script>
 {
@@ -184,108 +178,142 @@ const pct = (v) => (v * 100).toFixed(v < 0.1 || v > 0.9 ? 1 : 0).replace('.', ',
 const sgn = (v, d = 1) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d).replace('.', ',');
 const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
 const dfr = (s) => { if (!s) return '—'; const [y, m, d] = s.slice(0, 10).split('-').map(Number); return `${d} ${MOIS[m - 1]} ${y}`; };
-let D = null;
+const usd = (v) => v >= 1e6 ? (v / 1e6).toFixed(1).replace('.', ',') + ' M$' : Math.round(v / 1e3) + ' k$';
+const col = (m) => m.niveau === 'Fort' ? 'var(--acc)' : m.niveau === 'Modéré' ? 'var(--ink)' : 'var(--mute)';
+const sensTxt = (m) => m.sens === 'oui' ? 'le Oui paraît sous-coté' : m.sens === 'non' ? 'le Oui paraît surcoté' : 'pas de décalage';
+let D = null, cur = null;
+const st = {q: '', niv: '', sort: 'score', n: 30};
 
-function drawEchelle() {
-  const s = $('sv-echelle'); if (!D) return;
-  const W = s.clientWidth, H = s.clientHeight, small = W < 520;
-  const pts = D.evenements.map((e) => ({t: e.titre, m: e.marches[0]})).filter((x) => x.m).sort((a, b) => a.m.proba - b.m.proba);
-  const L = 16, R = W - 16, y0 = H - 46, x = (p) => L + p * (R - L);
-  const rows = Math.max(1, Math.floor((y0 - 20) / 22));
-  let out = `<line x1="${L}" x2="${R}" y1="${y0}" y2="${y0}" stroke="var(--ink)" stroke-width="2"/>`;
-  for (let i = 0; i <= 100; i += 5) {
-    const big = i % 25 === 0, X = x(i / 100);
-    out += `<line x1="${X}" x2="${X}" y1="${y0}" y2="${y0 + (big ? 14 : 7)}" stroke="var(--ink)" stroke-width="${big ? 2 : 1}"/>`;
-    if (big && (!small || i % 50 === 0)) out += `<text class="ax" x="${X}" y="${y0 + 32}" text-anchor="middle">${i} %</text>`;
-  }
-  const used = [];
-  pts.forEach((p, i) => {
-    const X = x(p.m.proba), lab = small ? p.t.slice(0, 26) + (p.t.length > 26 ? '…' : '') : p.t;
-    const w = lab.length * 6.6 + 10, anchor = X > W * 0.6 ? 'end' : 'start';
-    const x1 = anchor === 'end' ? X - w : X, x2 = anchor === 'end' ? X : X + w;
-    let r = 0; while (used.some((u) => u.r === r && !(x2 < u.a || x1 > u.b)) && r < rows - 1) r++;
-    used.push({r, a: x1, b: x2});
-    const ty = y0 - 22 - r * 22;
-    out += `<g class="nd" data-i="${i}" style="cursor:pointer"><line x1="${X}" x2="${X}" y1="${y0}" y2="${ty + 4}" stroke="var(--acc)" stroke-width="1.5"/>` +
-      `<circle cx="${X}" cy="${y0}" r="5" fill="var(--acc)"/>` +
-      `<text x="${anchor === 'end' ? X - 6 : X + 6}" y="${ty}" text-anchor="${anchor}">${esc(lab)} <tspan font-weight="600">${pct(p.m.proba)}</tspan></text></g>`;
-  });
-  s.innerHTML = out;
-  s.querySelectorAll('.nd').forEach((g) => g.addEventListener('click', () => {
-    const p = pts[+g.dataset.i]; const el = document.getElementById('ev-' + p.m.id); if (el) el.scrollIntoView({behavior: 'smooth', block: 'center'});
-  }));
+function tip(box, ev, html) {
+  let t = box.querySelector('.tip');
+  if (!t) { t = document.createElement('div'); t.className = 'tip'; box.appendChild(t); }
+  if (!html) { t.hidden = true; return; }
+  t.innerHTML = html; t.hidden = false;
+  const r = box.getBoundingClientRect(); let x = ev.clientX - r.left + 12;
+  if (x + t.offsetWidth > box.clientWidth) x = ev.clientX - r.left - t.offsetWidth - 12;
+  t.style.left = Math.max(0, x) + 'px'; t.style.top = Math.max(0, ev.clientY - r.top - t.offsetHeight - 8) + 'px';
 }
 
-function spark(c) {
-  if (!c || c.length < 2) return '';
-  const w = 92, h = 30, xs = (i) => 2 + i * (w - 4) / (c.length - 1), ys = (v) => h - 3 - v * (h - 6);
-  const d = c.map((p, i) => `${i ? 'L' : 'M'}${xs(i).toFixed(1)},${ys(p[1]).toFixed(1)}`).join('');
-  const last = c[c.length - 1][1];
-  return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><line x1="0" x2="${w}" y1="${ys(0.5)}" y2="${ys(0.5)}" stroke="var(--rule)"/><path d="${d}" fill="none" stroke="var(--ink)" stroke-width="1.5"/><circle cx="${xs(c.length - 1)}" cy="${ys(last)}" r="2.5" fill="var(--acc)"/></svg>`;
+function drawMap() {
+  const s = $('s-map'); if (!D || $('v-home').hidden) return;
+  const W = s.clientWidth, H = s.clientHeight, m = {l: 44, r: 12, t: 12, b: 30};
+  const lim = Math.max(4, Math.ceil(Math.max(...D.marches.map((x) => Math.abs(x.ecart))) / 2) * 2);
+  const x = (p) => m.l + p * (W - m.l - m.r), y = (e) => m.t + (lim - e) / (2 * lim) * (H - m.t - m.b);
+  let o = '';
+  for (const e of [-lim, -lim / 2, 0, lim / 2, lim]) o += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(e)}" y2="${y(e)}" stroke="var(--rule)" ${e === 0 ? 'stroke-width="2"' : ''}/><text x="${m.l - 8}" y="${y(e) + 4}" text-anchor="end">${e > 0 ? '+' : ''}${e}</text>`;
+  for (const p of (W < 520 ? [0, .5, 1] : [0, .25, .5, .75, 1])) o += `<text x="${x(p)}" y="${H - 8}" text-anchor="${p === 0 ? 'start' : p === 1 ? 'end' : 'middle'}">cote ${p * 100} %</text>`;
+  const pts = [...D.marches].sort((a, b) => a.score - b.score);
+  o += pts.map((q) => `<circle data-id="${esc(q.id)}" cx="${x(q.prix).toFixed(1)}" cy="${y(q.ecart).toFixed(1)}" r="${(3 + q.score / 18).toFixed(1)}" fill="${col(q)}" fill-opacity="${q.niveau === 'Fort' ? .9 : q.niveau === 'Modéré' ? .55 : .3}" style="cursor:pointer"/>`).join('');
+  s.innerHTML = o;
+}
+$('s-map').addEventListener('click', (e) => { const id = e.target.dataset && e.target.dataset.id; if (id) location.hash = 'm-' + id; });
+$('s-map').addEventListener('pointermove', (e) => {
+  const id = e.target.dataset && e.target.dataset.id, q = id && D.marches.find((x) => x.id === id);
+  tip($('f-map'), e, q ? `<b>${esc(q.q)}</b><br>Marché ${pct(q.prix)} · nous ${pct(q.proba)}<br>Indice ${q.score} (${esc(q.niveau)})` : '');
+});
+$('s-map').addEventListener('pointerleave', (e) => tip($('f-map'), e, ''));
+
+function rows() {
+  const k = st.q.toLowerCase();
+  let L = D.marches.filter((m) => (!st.niv || m.niveau === st.niv) && (!k || (m.q + ' ' + m.ev).toLowerCase().includes(k)));
+  const by = {score: (a, b) => b.score - a.score || b.vol - a.vol, ecart: (a, b) => Math.abs(b.ecart) - Math.abs(a.ecart), ech: (a, b) => a.ech.localeCompare(b.ech), vol: (a, b) => b.vol - a.vol};
+  L = L.sort(by[st.sort]);
+  $('rows').innerHTML = L.slice(0, st.n).map((m) => `<a class="row" href="#m-${esc(m.id)}"><span class="q">${esc(m.q)}<small>Échéance ${esc(dfr(m.ech))}${m.alerte ? ' · emballement récent' : ''}</small></span><span class="r num h2">${pct(m.prix)}</span><span class="r num h2">${pct(m.proba)}</span><span class="r num ${m.ecart > 0 ? 'pos' : m.ecart < 0 ? 'neg' : ''}">${sgn(m.ecart)}</span><span class="meter ${esc(m.niveau)}"><i><b style="width:${m.score}%"></b></i><span class="num">${m.score}</span></span></a>`).join('') || '<p class="mute" style="padding:16px 8px">Aucune question ne correspond.</p>';
+  $('more').hidden = L.length <= st.n;
 }
 
-function drawBilan() {
-  const s = $('sv-bilan'); if (!D) return;
-  const ev = (D.bilan && D.bilan.evolution) || [];
-  const W = s.clientWidth, H = s.clientHeight;
-  if (!ev.length) { s.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" class="ax">Aucune prévision résolue pour l'instant</text>`; return; }
-  const bm = D.bilan.brier_marche, m = {l: 48, r: 16, t: 16, b: 36};
-  const vals = ev.map((e) => 100 * e.gain_moyen / bm);
-  const lim = Math.max(5, Math.ceil(Math.max(...vals.map(Math.abs)) / 5) * 5);
-  const x = (i) => m.l + (ev.length === 1 ? 0.5 : i / (ev.length - 1)) * (W - m.l - m.r);
-  const y = (v) => m.t + (lim - v) / (2 * lim) * (H - m.t - m.b);
-  let out = '';
-  for (let v = -lim; v <= lim; v += lim / 2) out += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)" ${v === 0 ? 'stroke-width="2"' : ''}/><text class="ax" x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' : ''}${v} %</text>`;
-  const area = `M${x(0)},${y(0)}` + vals.map((v, i) => `L${x(i)},${y(v)}`).join('') + `L${x(vals.length - 1)},${y(0)}Z`;
-  out += `<path d="${area}" fill="var(--acc)" opacity=".15"/>`;
-  out += `<path d="${vals.map((v, i) => `${i ? 'L' : 'M'}${x(i)},${y(v)}`).join('')}" fill="none" stroke="var(--acc)" stroke-width="2.5"/>`;
-  const li = vals.length - 1;
-  out += `<circle cx="${x(li)}" cy="${y(vals[li])}" r="5" fill="var(--acc)"/><text x="${x(li) - 8}" y="${y(vals[li]) - 10}" text-anchor="end" font-weight="600">${sgn(vals[li])} %</text>`;
-  out += `<text class="ax" x="${m.l}" y="${H - 8}">1re résolution</text><text class="ax" x="${W - m.r}" y="${H - 8}" text-anchor="end">${ev.length} résolutions</text>`;
-  s.innerHTML = out;
+function home() {
+  const b = D.bilan || {}, forts = D.marches.filter((m) => m.score >= 50).length;
+  $('k-n').textContent = D.marches.length; $('k-fort').textContent = forts;
+  $('k-gain').textContent = b.gain_pct == null ? '—' : sgn(b.gain_pct) + ' %'; $('k-res').textContent = b.marches_resolus ?? 0;
+  $('lede').textContent = `Relevé du ${dfr(D.maj)}. ${forts} question${forts > 1 ? 's' : ''} sur ${D.marches.length} présente${forts > 1 ? 'nt' : ''} un écart qui semble exploitable. Cliquez sur une question pour comprendre pourquoi sa cote est décalée, ou non.`;
+  $('cards').innerHTML = D.marches.slice(0, 6).map((m) => `<a class="card" href="#m-${esc(m.id)}"><div class="q">${esc(m.q)}</div><div class="l"><span class="s num">${m.score}<small> /100</small></span><span class="pill ${esc(m.niveau)}">${esc(m.niveau)}</span></div><div class="mute" style="font-size:14px;margin-top:6px">Marché ${pct(m.prix)} → nous ${pct(m.proba)} · ${esc(sensTxt(m))}</div></a>`).join('');
+  rows(); drawMap();
 }
 
-function render() {
-  const b = D.bilan || {};
-  $('r-suivis').textContent = D.marches_suivis;
-  $('r-resolus').textContent = b.marches_resolus ?? 0;
-  $('r-gain').textContent = b.gain_pct == null ? '—' : sgn(b.gain_pct) + ' %';
-  $('r-debut').textContent = dfr(D.debut_suivi).replace(/ \d{4}$/, '');
-  const sig = b.ic95_gain_pct && b.ic95_gain_pct[0] > 0;
-  $('constat').textContent = b.marches_resolus
-    ? `${b.marches_resolus} prévisions déjà tranchées : nos probabilités font ${sgn(b.gain_pct)} % de précision par rapport à la cote du marché. ${sig ? 'L\'écart est statistiquement significatif.' : 'C\'est encourageant mais pas encore significatif : le verdict viendra avec plus de résolutions.'}`
-    : 'Le suivi vient de commencer : le bilan apparaîtra au fil des résolutions.';
-  $('maj').textContent = `Mis à jour le ${dfr(D.maj)} · ${D.marches_suivis} prévisions actives · ${D.executions} relevés quotidiens depuis le ${dfr(D.debut_suivi)}`;
-  $('f-modele').textContent = 'modèle ' + D.modele;
-
-  $('evs').innerHTML = D.evenements.map((e) => `<article class="ev"><h3>${esc(e.titre)}</h3>` + e.marches.map((m) =>
-    `<div class="mk" id="ev-${esc(m.id)}"><div><div class="q">${esc(m.question)}</div><div class="d">Échéance ${esc(dfr(m.echeance))}</div></div>${spark(m.courbe)}<div class="p num">${pct(m.proba)}</div>` +
-    `<div class="bar"><i style="width:${(m.proba * 100).toFixed(1)}%"></i></div>${m.alerte ? `<div class="flag">Emballement médiatique récent : prudence</div>` : ''}</div>`).join('') + `</article>`).join('');
-
-  $('bilan-titre').textContent = b.marches_resolus ? `Le bilan après ${b.marches_resolus} questions tranchées` : 'Le bilan face au marché';
-  $('facts').innerHTML = b.marches_resolus ? [
-    ['Questions tranchées', `${b.marches_resolus} (${b.evenements} événements)`],
-    ['Erreur moyenne du marché', String(b.brier_marche.toFixed(4)).replace('.', ',')],
-    ['Notre erreur moyenne', String(b.brier_modele.toFixed(4)).replace('.', ',')],
-    ['Gain de précision', `${sgn(b.gain_pct)} %`],
-    ['Marge d\'incertitude (95 %)', `${sgn(b.ic95_gain_pct[0])} à ${sgn(b.ic95_gain_pct[1])} %`]
-  ].map(([k, v]) => `<div><span>${esc(k)}</span><b class="num">${esc(v)}</b></div>`).join('') : '';
-  $('verdict').textContent = !b.marches_resolus ? 'Pas encore de question tranchée.'
-    : sig ? 'Verdict : sur cet échantillon, nos probabilités battent la cote du marché, et la marge d\'incertitude reste entièrement positive.'
-    : 'Verdict provisoire : la marge d\'incertitude inclut zéro. Impossible encore de dire si nous battons le marché ou si c\'est la chance.';
-
-  $('tb-res').innerHTML = (D.resolus || []).slice(0, 25).map((r) => {
-    const good = (r.issue === 'Oui') === (r.notre_proba > 0.5);
-    return `<tr><td data-l="Question">${esc(r.question)}</td><td data-l="Tranchée le" class="num">${esc(dfr(r.resolu_le))}</td><td data-l="Notre probabilité" class="r num">${pct(r.notre_proba)}</td><td data-l="Issue">${esc(r.issue)}</td><td data-l="Verdict" class="${good ? 'ok' : 'ko'}">${good ? 'Juste' : 'Manquée'}</td></tr>`;
-  }).join('') || '<tr><td colspan="5" class="mute">Aucune question tranchée pour l\'instant.</td></tr>';
-
-  drawEchelle(); drawBilan();
+function drawDet() {
+  const s = $('s-det'); if (!cur || $('v-detail').hidden) return;
+  const c = cur.courbe, W = s.clientWidth, H = s.clientHeight, m = {l: 44, r: 62, t: 14, b: 26};
+  if (c.length < 2) { s.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">Historique trop court</text>`; return; }
+  const all = c.flatMap((p) => [p[1], p[2]]), lo = Math.max(0, Math.min(...all) - .05), hi = Math.min(1, Math.max(...all) + .05);
+  const x = (i) => m.l + i / (c.length - 1) * (W - m.l - m.r), y = (v) => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+  let o = '';
+  for (let i = 0; i <= 4; i++) { const v = lo + (hi - lo) * i / 4; o += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l - 8}" y="${y(v) + 4}" text-anchor="end">${Math.round(v * 100)} %</text>`; }
+  const path = (k) => c.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p[k]).toFixed(1)}`).join('');
+  const L = c.length - 1, close = Math.abs(y(c[L][1]) - y(c[L][2])) < 14, up = c[L][2] >= c[L][1];
+  o += `<path d="${path(1)}" fill="none" stroke="var(--mute)" stroke-width="1.5"/><path d="${path(2)}" fill="none" stroke="var(--acc)" stroke-width="2.5"/>`;
+  o += `<text x="${W - m.r + 6}" y="${y(c[L][2]) + 4 + (close ? (up ? -7 : 7) : 0)}" style="fill:var(--acc);font-weight:600">Nous</text><text x="${W - m.r + 6}" y="${y(c[L][1]) + 4 + (close ? (up ? 7 : -7) : 0)}">Marché</text>`;
+  o += `<text x="${m.l}" y="${H - 6}">${esc(dfr(c[0][0]))}</text><text x="${W - m.r}" y="${H - 6}" text-anchor="end">${esc(dfr(c[L][0]))}</text><line id="vx" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink)" stroke-dasharray="3 3" visibility="hidden"/>`;
+  s.innerHTML = o;
+  s.onpointermove = (e) => {
+    const r = s.getBoundingClientRect(), i = Math.max(0, Math.min(L, Math.round((e.clientX - r.left - m.l) / (W - m.l - m.r) * L)));
+    const v = s.querySelector('#vx'); v.setAttribute('x1', x(i)); v.setAttribute('x2', x(i)); v.setAttribute('visibility', 'visible');
+    tip($('f-det'), e, `${esc(dfr(c[i][0]))}<br>Marché ${pct(c[i][1])}<br><b>Nous ${pct(c[i][2])}</b>`);
+  };
+  s.onpointerleave = (e) => { s.querySelector('#vx').setAttribute('visibility', 'hidden'); tip($('f-det'), e, ''); };
 }
 
-const roE = new ResizeObserver(drawEchelle); roE.observe($('sv-echelle'));
-const roB = new ResizeObserver(drawBilan); roB.observe($('sv-bilan'));
-fetch('data.json', {cache: 'no-store'}).then((r) => r.json()).then((d) => { D = d; render(); })
-  .catch(() => { $('constat').textContent = 'Impossible de charger les données pour le moment.'; });
+function detail(id) {
+  const m = D.marches.find((x) => x.id === id);
+  if (!m) { location.hash = 'accueil'; return; }
+  cur = m;
+  $('d-ev').textContent = m.ev; $('d-q').textContent = m.q;
+  $('d-prix').textContent = pct(m.prix); $('d-proba').textContent = pct(m.proba);
+  $('d-ecart').textContent = sgn(m.ecart) + ' pts'; $('d-ecart').className = 'num ' + (m.ecart > 0 ? 'pos' : m.ecart < 0 ? 'neg' : '');
+  $('d-niv').textContent = `Indice ${m.niveau.toLowerCase()}`; $('d-sens').textContent = sensTxt(m);
+  const C = 2 * Math.PI * 38;
+  $('d-ring').innerHTML = `<circle cx="46" cy="46" r="38" fill="none" stroke="var(--rule)" stroke-width="7"/><circle cx="46" cy="46" r="38" fill="none" stroke="${col(m)}" stroke-width="7" stroke-linecap="round" stroke-dasharray="${(C * m.score / 100).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 46 46)"/><text x="46" y="54" text-anchor="middle" style="font-size:24px;font-weight:500;fill:var(--ink)">${m.score}</text>`;
+  $('d-meta').innerHTML = [`Échéance ${esc(dfr(m.ech))} (${m.h} j)`, `Volume ${esc(usd(m.vol))}`, m.spread == null ? 'Fourchette inconnue' : `Fourchette ${(m.spread * 100).toFixed(1).replace('.', ',')} pts`].map((t) => `<span>${t}</span>`).join('');
+  $('d-fac').innerHTML = m.facteurs.map((f) => `<div class="fac"><i class="${f.s === '+' ? 'p' : f.s === '-' ? 'm' : ''}">${f.s === '+' ? '+' : f.s === '-' ? '−' : '·'}</i><b>${esc(f.t)}</b><p>${esc(f.d)}</p></div>`).join('');
+  $('d-cmp').innerHTML = m.comp ? `<p class="mute" style="font-size:14px">${m.comp.n} événements passés, échéance ${esc(m.comp.h)}, cote ${esc(m.comp.t)}.</p><div class="cmp"><div><span>Cote moyenne</span><i><b style="width:${m.comp.prix * 100}%"></b></i><span class="num">${pct(m.comp.prix)}</span></div><div class="re"><span>Réalité</span><i><b style="width:${m.comp.reel * 100}%"></b></i><span class="num">${pct(m.comp.reel)}</span></div></div>` : '<p class="mute" style="font-size:14px">Pas assez de marchés échus à cette échéance pour comparer.</p>';
+  const oth = D.marches.filter((x) => x.ev === m.ev && x.id !== m.id).sort((a, b) => a.ech.localeCompare(b.ech)).slice(0, 8);
+  $('d-oth-t').hidden = !oth.length;
+  $('d-oth').innerHTML = oth.map((x) => `<a class="row" style="grid-template-columns:minmax(0,1fr) 4.2em 3em" href="#m-${esc(x.id)}"><span class="q">${esc(dfr(x.ech))}</span><span class="r num">${pct(x.proba)}</span><span class="r num mute">${x.score}</span></a>`).join('');
+  drawDet();
+}
+
+function drawBil() {
+  const s = $('s-bil'); if (!D || $('v-bilan').hidden) return;
+  const v = (D.bilan && D.bilan.evolution_pct) || [], W = s.clientWidth, H = s.clientHeight, m = {l: 48, r: 54, t: 14, b: 28};
+  if (!v.length) { s.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">Aucune question tranchée pour l'instant</text>`; return; }
+  const lim = Math.max(5, Math.ceil(Math.max(...v.map(Math.abs)) / 5) * 5);
+  const x = (i) => m.l + (v.length === 1 ? .5 : i / (v.length - 1)) * (W - m.l - m.r), y = (a) => m.t + (lim - a) / (2 * lim) * (H - m.t - m.b);
+  let o = '';
+  for (const a of [-lim, -lim / 2, 0, lim / 2, lim]) o += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(a)}" y2="${y(a)}" stroke="var(--rule)" ${a === 0 ? 'stroke-width="2"' : ''}/><text x="${m.l - 8}" y="${y(a) + 4}" text-anchor="end">${a > 0 ? '+' : ''}${a} %</text>`;
+  const L = v.length - 1;
+  o += `<path d="M${x(0)},${y(0)}${v.map((a, i) => `L${x(i)},${y(a)}`).join('')}L${x(L)},${y(0)}Z" fill="var(--acc)" opacity=".12"/><path d="${v.map((a, i) => `${i ? 'L' : 'M'}${x(i)},${y(a)}`).join('')}" fill="none" stroke="var(--acc)" stroke-width="2.5"/><circle cx="${x(L)}" cy="${y(v[L])}" r="5" fill="var(--acc)"/><text x="${x(L) + 8}" y="${y(v[L]) + 4}" style="fill:var(--ink);font-weight:600">${sgn(v[L])} %</text>`;
+  o += `<text x="${m.l}" y="${H - 6}">1re résolution</text><text x="${W - m.r}" y="${H - 6}" text-anchor="end">${v.length} résolutions</text>`;
+  s.innerHTML = o;
+}
+
+function bilan() {
+  const b = D.bilan || {}, sig = b.ic95_gain_pct && b.ic95_gain_pct[0] > 0;
+  $('b-t').textContent = b.marches_resolus ? `Le bilan après ${b.marches_resolus} questions tranchées` : 'Le bilan face au marché';
+  $('b-k').innerHTML = b.marches_resolus ? [[sgn(b.gain_pct) + ' %', 'précision vs marché'], [`${sgn(b.ic95_gain_pct[0])} à ${sgn(b.ic95_gain_pct[1])} %`, 'marge d\'incertitude (95 %)'], [String(b.brier_marche.toFixed(4)).replace('.', ','), 'erreur du marché'], [String(b.brier_modele.toFixed(4)).replace('.', ','), 'notre erreur']].map(([v, l]) => `<div><b class="num">${esc(v)}</b><span>${esc(l)}</span></div>`).join('') : '';
+  $('b-v').textContent = !b.marches_resolus ? 'Pas encore de question tranchée.' : sig ? 'Sur cet échantillon, nos estimations battent la cote du marché et la marge d\'incertitude reste entièrement positive.' : 'Verdict provisoire : la marge d\'incertitude inclut zéro. Impossible encore de dire si nous battons le marché ou si c\'est la chance. Il faudra plusieurs centaines de questions tranchées.';
+  $('b-r').innerHTML = (D.resolus || []).slice(0, 30).map((r) => `<tr><td>${esc(r.q)}</td><td class="num">${esc(dfr(r.le))}</td><td class="r num">${pct(r.prix)}</td><td class="r num">${pct(r.proba)}</td><td class="${r.issue === 'Oui' ? 'pos' : ''}">${esc(r.issue)}</td></tr>`).join('') || '<tr><td colspan="5" class="mute">Aucune pour l\'instant.</td></tr>';
+  drawBil();
+}
+
+function route() {
+  if (!D) return;
+  const h = location.hash.slice(1), v = h.startsWith('m-') ? 'detail' : h === 'bilan' || h === 'methode' ? h : 'home';
+  for (const k of ['home', 'detail', 'bilan', 'methode']) $('v-' + k).hidden = k !== v;
+  document.querySelectorAll('.nav a').forEach((a) => a.classList.toggle('on', a.dataset.v === v || (v === 'detail' && a.dataset.v === 'home')));
+  if (v === 'home') home(); else if (v === 'detail') detail(h.slice(2)); else if (v === 'bilan') bilan();
+  if (v !== 'home') window.scrollTo(0, 0);
+}
+
+$('f-q').addEventListener('input', (e) => { st.q = e.target.value; st.n = 30; rows(); });
+$('f-niv').addEventListener('change', (e) => { st.niv = e.target.value; st.n = 30; rows(); });
+$('f-sort').addEventListener('change', (e) => { st.sort = e.target.value; rows(); });
+$('more').addEventListener('click', () => { st.n += 40; rows(); });
+window.addEventListener('hashchange', route);
+const roM = new ResizeObserver(drawMap); roM.observe($('s-map'));
+const roD = new ResizeObserver(drawDet); roD.observe($('s-det'));
+const roB = new ResizeObserver(drawBil); roB.observe($('s-bil'));
+fetch('data.json', {cache: 'no-store'}).then((r) => r.json()).then((d) => { D = d; $('ft').textContent = `relevé du ${dfr(d.maj)} · modèle ${d.modele}`; route(); })
+  .catch(() => { $('lede').textContent = 'Impossible de charger les données pour le moment.'; });
 }
 </script>
 </body>

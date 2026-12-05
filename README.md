@@ -8,7 +8,8 @@ Chaque jour, GitHub Actions (`.github/workflows/daily.yml`) :
 1. `predict_live.py` : relève les marchés géopolitiques actifs et calcule les probabilités ajustées ; ajoute une ligne
    horodatée par marché à `data/journal.csv` ;
 2. `score_journal.py` : compare, sur les marchés résolus, notre erreur à celle du marché (score de Brier) -> `out/live/score.json` ;
-3. `build_site_data.py` : prépare `docs/data.json`, lu par le site ;
+3. `build_site_data.py` : calcule l'indice d'opportunité de chaque question (écart net du coût d'entrée, accord avec
+   l'historique de `calibration_grid.json`, échéance, emballement médiatique) et prépare `docs/data.json`, lu par le site ;
 4. enregistre le tout dans le dépôt.
 
 Lancement manuel : onglet **Actions** > « Suivi quotidien » > **Run workflow**.

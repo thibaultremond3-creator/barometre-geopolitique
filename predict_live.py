@@ -32,6 +32,8 @@ DATA = "https://data-api.polymarket.com/v2"
 S = requests.Session()
 S.headers.update({"Accept-Encoding": "gzip", "User-Agent": "calibration-research/0.2"})
 EPS = 1e-3
+JOURNAL_COLS = ["run_ts", "market_id", "event_id", "question", "end_date", "horizon_jours", "volume", "prix_marche",
+                "proba_ajustee", "ecart_pts", "dans_domaine", "attention_z", "alerte", "modele"]
 
 
 def get(url, params=None, retries=5):
@@ -97,7 +99,9 @@ def active_markets(tag, min_volume):
                     continue
                 out.append({"market_id": m["id"], "event_id": ev["id"], "event": ev.get("title"),
                             "question": m.get("question"), "condition_id": m.get("conditionId"),
-                            "yes_token": tokens[0], "end_date": m["endDate"], "volume": vol, "price": price})
+                            "yes_token": tokens[0], "end_date": m["endDate"], "volume": vol, "price": price,
+                            "spread": (float(ask) - float(bid)) if bid is not None and ask is not None
+                            and float(ask) > float(bid) else None})
         cursor = d.get("next_cursor")
         if not cursor or not d.get("events"):
             return out
@@ -173,8 +177,8 @@ def main():
         for h in hist:
             hz = (end - h["t"]) / 86400
             p = float(h["p"])
-            curve.append([datetime.fromtimestamp(h["t"], timezone.utc).strftime("%Y-%m-%d"),
-                          round(model.adjust(p, hz) if 0.03 < p < 0.97 and hz > 0 else p, 4)])
+            curve.append([datetime.fromtimestamp(h["t"], timezone.utc).strftime("%Y-%m-%d"), round(p, 3),
+                          round(model.adjust(p, hz) if 0.03 < p < 0.97 and hz > 0 else p, 3)])
 
         row = {"run_ts": run_ts, "market_id": m["market_id"], "event_id": m["event_id"], "question": m["question"],
                "end_date": m["end_date"], "horizon_jours": round(horizon, 1), "volume": round(m["volume"]),
@@ -185,7 +189,10 @@ def main():
         rows.append(row)
         site.append({"id": m["market_id"], "evenement": m["event"], "question": m["question"],
                      "echeance": m["end_date"][:10], "probabilite_ajustee": round(adj, 4),
-                     "alerte": flag, "courbe_ajustee": curve})
+                     "alerte": flag, "prix_marche": round(m["price"], 4),
+                     "spread": None if m["spread"] is None else round(m["spread"], 4),
+                     "horizon_jours": round(horizon, 1), "volume": round(m["volume"]),
+                     "event_id": m["event_id"], "dans_domaine": int(in_domain), "courbe": curve})
         if i % 25 == 0:
             print(f"  {i}/{len(mk)}")
 
@@ -202,7 +209,7 @@ def main():
     journal = Path("data/journal.csv")
     new = not journal.exists()
     with open(journal, "a", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        w = csv.DictWriter(f, fieldnames=JOURNAL_COLS, extrasaction="ignore")
         if new:
             w.writeheader()
         w.writerows(rows)

@@ -1,0 +1,40 @@
+{
+ "version": "v2.1-horizon-prudent",
+ "features": [
+  "lp",
+  "lp_h",
+  "h"
+ ],
+ "horizon_cap": 180,
+ "beta": [
+  -1.1161291818249706,
+  1.0736686350630111,
+  0.4844997977627825,
+  0.31351816406170036
+ ],
+ "mu": [
+  -1.5777588450941455,
+  -6.085670825043821,
+  3.8321552920558704
+ ],
+ "sd": [
+  1.4769522509085338,
+  5.932750968599189,
+  1.133025139177607
+ ],
+ "entraine_sur": {
+  "marches": 2390,
+  "evenements": 1341,
+  "jours": 56005,
+  "periode": [
+   "2024-01-15",
+   "2026-11-06"
+  ]
+ },
+ "seuil_volume_trades": 10000,
+ "ratio_volume_gamma_sur_trades": 2.127,
+ "seuil_volume_gamma": 21300.0,
+ "statut": "exp\u00e9rimental : aucun gain significatif hors \u00e9chantillon \u00e0 ce jour",
+ "shrink": 0.5,
+ "validation": "hors \u00e9chantillon, 3 coupures (janv., mars, avril 2026) : gain Brier +0.9 % \u00e0 +1.9 % avec shrink 0.5, non significatif"
+}

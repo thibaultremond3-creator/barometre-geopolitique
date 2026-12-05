@@ -85,6 +85,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px;font-size:13px;color:
   <div class="kpis">
     <div><b class="num" id="k-n">—</b><span>questions suivies</span></div>
     <div><b class="num" id="k-fort">—</b><span>signaux forts ou modérés</span></div>
+    <div><b class="num" id="k-emb">—</b><span>emballements en cours</span></div>
     <div><b class="num" id="k-gain">—</b><span>précision vs marché</span></div>
     <div><b class="num" id="k-res">—</b><span>questions tranchées</span></div>
   </div>
@@ -94,7 +95,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px;font-size:13px;color:
   <div class="fig" id="f-map"><svg id="s-map" role="img" aria-label="Écart entre notre estimation et la cote du marché, pour chaque question"></svg></div>
 
   <h2>Les meilleurs signaux du jour</h2>
-  <p class="mute">L'indice d'opportunité (0 à 100) dit si l'écart semble exploitable : taille de l'écart après coût d'entrée, accord avec l'historique, échéance, emballement médiatique.</p>
+  <p class="mute">L'indice d'opportunité (0 à 100) repère surtout les emballements : une cote qui bondit au moment où le sujet envahit l'actualité. Sans emballement, il reste faible.</p>
   <div class="cards" id="cards"></div>
 
   <h2>Toutes les questions</h2>
@@ -146,14 +147,19 @@ footer{border-top:1px solid var(--rule);padding-block:20px;font-size:13px;color:
 
 <main id="v-methode" hidden>
   <h1>Comment lire l'indice d'opportunité</h1>
-  <p style="margin-top:12px">Nous partons des cotes publiques de marchés de prédiction, relevées chaque jour. Un modèle appris sur 2 390 marchés géopolitiques échus (janvier 2024 à novembre 2026) corrige chaque cote selon son niveau et le temps restant. Par prudence, seule la moitié de la correction est appliquée.</p>
-  <h2>Ce qui fait monter ou baisser l'indice</h2>
+  <p style="margin-top:12px">L'indice cherche les <b>emballements</b> : une cote qui bondit en un jour, au moment où tout le monde en parle. Sur 199 cas passés, ces hausses sont allées environ 7 points trop loin, puis se sont dégonflées en une semaine.</p>
+  <h2>Comment un emballement est détecté</h2>
   <div style="max-width:70ch">
-    <div class="fac"><i class="p">+</i><b>Un écart large après coût d'entrée</b><p>On retire la moitié de la fourchette achat/vente. Chaque point d'écart net vaut 6 points d'indice, jusqu'à 60.</p></div>
-    <div class="fac"><i class="p">+</i><b>Un historique qui confirme</b><p>Si les marchés comparables (même échéance, même niveau de cote) se sont trompés dans le même sens : +25, ou +10 quand il y a moins de 50 cas.</p></div>
-    <div class="fac"><i class="m">−</i><b>Un historique qui contredit</b><p>Si les cas comparables vont dans l'autre sens, l'indice est réduit de 60 %.</p></div>
-    <div class="fac"><i class="m">−</i><b>Une échéance à moins d'un mois</b><p>Le marché y est très bien calibré : indice divisé par deux.</p></div>
-    <div class="fac"><i class="m">−</i><b>Un emballement médiatique</b><p>Après une forte hausse avec pic de volume, la cote va en moyenne 7 points trop loin. Mauvais moment pour suivre la hausse.</p></div>
+    <div class="fac"><i class="p">1</i><b>La cote bondit en un jour</b><p>Une hausse d'au moins 5 points, et d'environ 10 points autour de 50 %, dans les sept derniers jours, dont plus de la moitié tient encore.</p></div>
+    <div class="fac"><i class="p">2</i><b>Le même jour, l'attention explose</b><p>Au moins un pic parmi : volume échangé sur le marché, nombre d'articles de presse sur le sujet (GDELT), pages vues Wikipédia. Un pic = très au-dessus de la normale des sept jours précédents.</p></div>
+    <div class="fac"><i class="p">3</i><b>Notre estimation retire l'excès</b><p>Jusqu'à 7 points (au plus la moitié du bond), de moins en moins chaque jour pendant une semaine. Le « Oui » est alors jugé surcoté.</p></div>
+  </div>
+  <h2>Ce qui fixe la note</h2>
+  <div style="max-width:70ch">
+    <div class="fac"><i class="p">+</i><b>L'excès restant après coût d'entrée</b><p>9 points d'indice par point d'excès net, jusqu'à 60.</p></div>
+    <div class="fac"><i class="p">+</i><b>Les confirmations</b><p>+20 quand le pic de volume et le pic médiatique sont tous deux présents, +10 quand il n'y en a qu'un.</p></div>
+    <div class="fac"><i class="m">−</i><b>Sans emballement, pas de signal franc</b><p>La simple correction selon l'échéance n'a pas fait ses preuves dans notre suivi : elle ne peut pas dépasser 49.</p></div>
+    <div class="fac"><i class="m">−</i><b>Un marché peu liquide</b><p>Fourchette de plus de 6 points : indice plafonné à 30.</p></div>
   </div>
   <p class="mute" style="margin-top:14px">Fort : 75 et plus. Modéré : 50 à 74. Faible : 25 à 49. Aucun : moins de 25.</p>
   <h2>Ce que l'historique nous a appris</h2>
@@ -164,7 +170,7 @@ footer{border-top:1px solid var(--rule);padding-block:20px;font-size:13px;color:
     <div><b class="num">≈ 0</b><p>À moins d'un mois de l'échéance, le marché est presque parfaitement calibré.</p></div>
   </div>
   <h2>Limites</h2>
-  <p>Le modèle est simple et se trompe de sens sur les faibles cotes : l'indice le signale quand l'historique le contredit. Les cas comparables racontent souvent la même histoire (séries de dates sur un même conflit), donc leur nombre surestime la preuve. Le bilan n'est pas encore significatif. Rien ici n'est un conseil.</p>
+  <p>L'effet des emballements a été mesuré sur le passé avec les pics de volume ; la mesure par les articles de presse et Wikipédia démarre le 5 décembre 2026 et n'a pas encore d'historique. La règle n'a pas montré de gain sur les marchés les plus récents : elle reste à confirmer par le suivi. Les mots-clés et l'article Wikipédia associés à chaque sujet sont choisis automatiquement et peuvent être imprécis. Le bilan n'est pas encore significatif. Rien ici n'est un conseil.</p>
 </main>
 
 <footer>Baromètre géopolitique · mis à jour chaque jour · <span id="ft">—</span></footer>
@@ -218,15 +224,15 @@ function rows() {
   let L = D.marches.filter((m) => (!st.niv || m.niveau === st.niv) && (!k || (m.q + ' ' + m.ev).toLowerCase().includes(k)));
   const by = {score: (a, b) => b.score - a.score || b.vol - a.vol, ecart: (a, b) => Math.abs(b.ecart) - Math.abs(a.ecart), ech: (a, b) => a.ech.localeCompare(b.ech), vol: (a, b) => b.vol - a.vol};
   L = L.sort(by[st.sort]);
-  $('rows').innerHTML = L.slice(0, st.n).map((m) => `<a class="row" href="#m-${esc(m.id)}"><span class="q">${esc(m.q)}<small>Échéance ${esc(dfr(m.ech))}${m.alerte ? ' · emballement récent' : ''}</small></span><span class="r num h2">${pct(m.prix)}</span><span class="r num h2">${pct(m.proba)}</span><span class="r num ${m.ecart > 0 ? 'pos' : m.ecart < 0 ? 'neg' : ''}">${sgn(m.ecart)}</span><span class="meter ${esc(m.niveau)}"><i><b style="width:${m.score}%"></b></i><span class="num">${m.score}</span></span></a>`).join('') || '<p class="mute" style="padding:16px 8px">Aucune question ne correspond.</p>';
+  $('rows').innerHTML = L.slice(0, st.n).map((m) => `<a class="row" href="#m-${esc(m.id)}"><span class="q">${esc(m.q)}<small>Échéance ${esc(dfr(m.ech))}${m.alerte ? ' · <b style="color:var(--acc)">emballement</b>' : ''}</small></span><span class="r num h2">${pct(m.prix)}</span><span class="r num h2">${pct(m.proba)}</span><span class="r num ${m.ecart > 0 ? 'pos' : m.ecart < 0 ? 'neg' : ''}">${sgn(m.ecart)}</span><span class="meter ${esc(m.niveau)}"><i><b style="width:${m.score}%"></b></i><span class="num">${m.score}</span></span></a>`).join('') || '<p class="mute" style="padding:16px 8px">Aucune question ne correspond.</p>';
   $('more').hidden = L.length <= st.n;
 }
 
 function home() {
   const b = D.bilan || {}, forts = D.marches.filter((m) => m.score >= 50).length;
-  $('k-n').textContent = D.marches.length; $('k-fort').textContent = forts;
+  $('k-n').textContent = D.marches.length; $('k-fort').textContent = forts; $('k-emb').textContent = D.marches.filter((m) => m.alerte).length;
   $('k-gain').textContent = b.gain_pct == null ? '—' : sgn(b.gain_pct) + ' %'; $('k-res').textContent = b.marches_resolus ?? 0;
-  $('lede').textContent = `Relevé du ${dfr(D.maj)}. ${forts} question${forts > 1 ? 's' : ''} sur ${D.marches.length} présente${forts > 1 ? 'nt' : ''} un écart qui semble exploitable. Cliquez sur une question pour comprendre pourquoi sa cote est décalée, ou non.`;
+  $('lede').textContent = `Relevé du ${dfr(D.maj)}. ${forts} question${forts > 1 ? 's' : ''} sur ${D.marches.length} présente${forts > 1 ? 'nt' : ''} un signal modéré ou fort. Cliquez sur une question pour comprendre pourquoi sa cote est décalée, ou non.`;
   $('cards').innerHTML = D.marches.slice(0, 6).map((m) => `<a class="card" href="#m-${esc(m.id)}"><div class="q">${esc(m.q)}</div><div class="l"><span class="s num">${m.score}<small> /100</small></span><span class="pill ${esc(m.niveau)}">${esc(m.niveau)}</span></div><div class="mute" style="font-size:14px;margin-top:6px">Marché ${pct(m.prix)} → nous ${pct(m.proba)} · ${esc(sensTxt(m))}</div></a>`).join('');
   rows(); drawMap();
 }
@@ -263,7 +269,7 @@ function detail(id) {
   $('d-niv').textContent = `Indice ${m.niveau.toLowerCase()}`; $('d-sens').textContent = sensTxt(m);
   const C = 2 * Math.PI * 38;
   $('d-ring').innerHTML = `<circle cx="46" cy="46" r="38" fill="none" stroke="var(--rule)" stroke-width="7"/><circle cx="46" cy="46" r="38" fill="none" stroke="${col(m)}" stroke-width="7" stroke-linecap="round" stroke-dasharray="${(C * m.score / 100).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 46 46)"/><text x="46" y="54" text-anchor="middle" style="font-size:24px;font-weight:500;fill:var(--ink)">${m.score}</text>`;
-  $('d-meta').innerHTML = [`Échéance ${esc(dfr(m.ech))} (${m.h} j)`, `Volume ${esc(usd(m.vol))}`, m.spread == null ? 'Fourchette inconnue' : `Fourchette ${(m.spread * 100).toFixed(1).replace('.', ',')} pts`].map((t) => `<span>${t}</span>`).join('');
+  $('d-meta').innerHTML = [`Échéance ${esc(dfr(m.ech))} (${m.h} j)`, `Volume ${esc(usd(m.vol))}`, m.spread == null ? 'Fourchette inconnue' : `Fourchette ${(m.spread * 100).toFixed(1).replace('.', ',')} pts`, m.media && m.media.ratio ? `${esc(m.media.source[0].toUpperCase() + m.media.source.slice(1))} hier : ${String(m.media.ratio).replace('.', ',')}× la normale` : null].filter(Boolean).map((t) => `<span>${t}</span>`).join('');
   $('d-fac').innerHTML = m.facteurs.map((f) => `<div class="fac"><i class="${f.s === '+' ? 'p' : f.s === '-' ? 'm' : ''}">${f.s === '+' ? '+' : f.s === '-' ? '−' : '·'}</i><b>${esc(f.t)}</b><p>${esc(f.d)}</p></div>`).join('');
   $('d-cmp').innerHTML = m.comp ? `<p class="mute" style="font-size:14px">${m.comp.n} événements passés, échéance ${esc(m.comp.h)}, cote ${esc(m.comp.t)}.</p><div class="cmp"><div><span>Cote moyenne</span><i><b style="width:${m.comp.prix * 100}%"></b></i><span class="num">${pct(m.comp.prix)}</span></div><div class="re"><span>Réalité</span><i><b style="width:${m.comp.reel * 100}%"></b></i><span class="num">${pct(m.comp.reel)}</span></div></div>` : '<p class="mute" style="font-size:14px">Pas assez de marchés échus à cette échéance pour comparer.</p>';
   const oth = D.marches.filter((x) => x.ev === m.ev && x.id !== m.id).sort((a, b) => a.ech.localeCompare(b.ech)).slice(0, 8);

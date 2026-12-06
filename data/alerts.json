@@ -88,5 +88,41 @@
 "vol_ratio": 17.1,
 "vol_6h": 1899,
 "suivi": {}
+},
+{
+"id": "7503884",
+"event_id": "1486517",
+"q": "US x Iran effective ceasefire continues through December 3, 2026?",
+"ev": "US-Iran effective ceasefire continues through...?",
+"ts": 1796546555,
+"date": "2026-12-06T08:42:35+00:00",
+"echeance": "2026-12-04",
+"base": 0.9085,
+"pic": 0.967,
+"t_pic": 1796543430,
+"prix": 0.96,
+"sens": "hausse",
+"saut_pts": 5.8,
+"vol_ratio": 2.1,
+"vol_6h": 4825,
+"suivi": {}
+},
+{
+"id": "4867452",
+"event_id": "1066394",
+"q": "Next US-Iran senior diplomatic meeting by December 31, 2026?",
+"ev": "Next US-Iran senior diplomatic meeting by...?",
+"ts": 1796546555,
+"date": "2026-12-06T08:42:35+00:00",
+"echeance": "2026-12-31",
+"base": 0.105,
+"pic": 0.055,
+"t_pic": 1796544012,
+"prix": 0.055,
+"sens": "baisse",
+"saut_pts": -5.0,
+"vol_ratio": 3.7,
+"vol_6h": 1754,
+"suivi": {}
 }
 ]

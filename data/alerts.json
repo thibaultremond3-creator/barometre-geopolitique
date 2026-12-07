@@ -15,7 +15,12 @@
 "saut_pts": 17.0,
 "vol_ratio": 3.3,
 "vol_6h": 1549,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.335,
+"gain_inverse_pts": 37.0
+}
+}
 },
 {
 "id": "4713962",
@@ -33,7 +38,12 @@
 "saut_pts": 11.3,
 "vol_ratio": 2.8,
 "vol_6h": 23930,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.085,
+"gain_inverse_pts": 37.9
+}
+}
 },
 {
 "id": "5203112",
@@ -51,7 +61,12 @@
 "saut_pts": 8.0,
 "vol_ratio": 25.4,
 "vol_6h": 2412,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.185,
+"gain_inverse_pts": 0.5
+}
+}
 },
 {
 "id": "4867871",
@@ -69,7 +84,12 @@
 "saut_pts": 3.4,
 "vol_ratio": 18.0,
 "vol_6h": 1903,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.048,
+"gain_inverse_pts": 1.6
+}
+}
 },
 {
 "id": "665243",
@@ -87,7 +107,12 @@
 "saut_pts": 2.6,
 "vol_ratio": 17.1,
 "vol_6h": 1899,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.044,
+"gain_inverse_pts": 0.8
+}
+}
 },
 {
 "id": "7503884",
@@ -177,6 +202,114 @@
 "saut_pts": -5.5,
 "vol_ratio": 7.0,
 "vol_6h": 584,
+"suivi": {}
+},
+{
+"id": "4713962",
+"event_id": "1045598",
+"q": "Russia military action against an EU country by December 31, 2026?",
+"ev": "Russia military action against EU country by...?",
+"ts": 1796601846,
+"date": "2026-12-07T00:04:06+00:00",
+"echeance": "2027-01-01",
+"base": 0.4553,
+"pic": 0.0755,
+"t_pic": 1796597430,
+"prix": 0.0855,
+"sens": "baisse",
+"saut_pts": -38.0,
+"vol_ratio": 38.3,
+"vol_6h": 423011,
+"suivi": {}
+},
+{
+"id": "5203096",
+"event_id": "1045598",
+"q": "Russia military action against an EU country by December 31, 2027?",
+"ev": "Russia military action against EU country by...?",
+"ts": 1796601846,
+"date": "2026-12-07T00:04:06+00:00",
+"echeance": "2028-01-01",
+"base": 0.68,
+"pic": 0.31,
+"t_pic": 1796596808,
+"prix": 0.335,
+"sens": "baisse",
+"saut_pts": -37.0,
+"vol_ratio": 9.8,
+"vol_6h": 5474,
+"suivi": {}
+},
+{
+"id": "7472925",
+"event_id": "34051",
+"q": "Netanyahu out by December 13, 2026?",
+"ev": "Netanyahu out by...?",
+"ts": 1796601846,
+"date": "2026-12-07T00:04:06+00:00",
+"echeance": "2026-12-14",
+"base": 0.715,
+"pic": 0.86,
+"t_pic": 1796584854,
+"prix": 0.825,
+"sens": "hausse",
+"saut_pts": 14.5,
+"vol_ratio": 3.8,
+"vol_6h": 3125,
+"suivi": {}
+},
+{
+"id": "6404540",
+"event_id": "1280622",
+"q": "Will no Israeli government be formed after the 2026 Knesset election?",
+"ev": "Which coalition will form the next Israeli government?",
+"ts": 1796601846,
+"date": "2026-12-07T00:04:06+00:00",
+"echeance": "2028-01-01",
+"base": 0.1197,
+"pic": 0.0255,
+"t_pic": 1796579419,
+"prix": 0.0365,
+"sens": "baisse",
+"saut_pts": -9.4,
+"vol_ratio": 5.5,
+"vol_6h": 718,
+"suivi": {}
+},
+{
+"id": "3399468",
+"event_id": "711714",
+"q": "Israel x Iran ceasefire continues through December 31?",
+"ev": "Israel x Iran ceasefire continues through...?",
+"ts": 1796601846,
+"date": "2026-12-07T00:04:06+00:00",
+"echeance": "2026-12-31",
+"base": 0.765,
+"pic": 0.83,
+"t_pic": 1796594429,
+"prix": 0.82,
+"sens": "hausse",
+"saut_pts": 6.5,
+"vol_ratio": 2.3,
+"vol_6h": 31793,
+"suivi": {}
+},
+{
+"id": "1117222",
+"event_id": "143567",
+"q": "Miguel Díaz-Canel out as leader of Cuba by December 31?",
+"ev": "Miguel Díaz-Canel out as leader of Cuba by...?",
+"ts": 1796601846,
+"date": "2026-12-07T00:04:06+00:00",
+"echeance": "2027-01-01",
+"base": 0.042,
+"pic": 0.019,
+"t_pic": 1796601025,
+"prix": 0.019,
+"sens": "baisse",
+"saut_pts": -2.3,
+"vol_ratio": 40.9,
+"vol_6h": 2406,
 "suivi": {}
 }
 ]

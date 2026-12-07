@@ -130,7 +130,12 @@
 "saut_pts": 5.8,
 "vol_ratio": 2.1,
 "vol_6h": 4825,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.9715,
+"gain_inverse_pts": -1.2
+}
+}
 },
 {
 "id": "4867452",
@@ -148,7 +153,12 @@
 "saut_pts": -5.0,
 "vol_ratio": 3.7,
 "vol_6h": 1754,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.065,
+"gain_inverse_pts": 1.0
+}
+}
 },
 {
 "id": "7485809",
@@ -166,7 +176,12 @@
 "saut_pts": 9.0,
 "vol_ratio": 3.3,
 "vol_6h": 2877,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.885,
+"gain_inverse_pts": 0.0
+}
+}
 },
 {
 "id": "5238391",
@@ -184,7 +199,12 @@
 "saut_pts": 5.5,
 "vol_ratio": 5.3,
 "vol_6h": 573,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.055,
+"gain_inverse_pts": 4.5
+}
+}
 },
 {
 "id": "1076686",
@@ -202,7 +222,12 @@
 "saut_pts": -5.5,
 "vol_ratio": 7.0,
 "vol_6h": 584,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.0265,
+"gain_inverse_pts": -7.8
+}
+}
 },
 {
 "id": "4713962",
@@ -400,6 +425,96 @@
 "saut_pts": -2.2,
 "vol_ratio": 146.8,
 "vol_6h": 1005,
+"suivi": {}
+},
+{
+"id": "7472925",
+"event_id": "34051",
+"q": "Netanyahu out by December 13, 2026?",
+"ev": "Netanyahu out by...?",
+"ts": 1796679736,
+"date": "2026-12-07T21:42:16+00:00",
+"echeance": "2026-12-14",
+"base": 0.735,
+"pic": 0.6,
+"t_pic": 1796661014,
+"prix": 0.655,
+"sens": "baisse",
+"saut_pts": -13.5,
+"vol_ratio": 2.7,
+"vol_6h": 2926,
+"suivi": {}
+},
+{
+"id": "5104763",
+"event_id": "1100695",
+"q": "Will Putin and Zelenskyy not meet by December 31, 2027?",
+"ev": "Where will Putin and Zelenskyy meet next?",
+"ts": 1796679736,
+"date": "2026-12-07T21:42:16+00:00",
+"echeance": "2028-01-01",
+"base": 0.845,
+"pic": 0.775,
+"t_pic": 1796677214,
+"prix": 0.775,
+"sens": "baisse",
+"saut_pts": -7.0,
+"vol_ratio": 9.0,
+"vol_6h": 2051,
+"suivi": {}
+},
+{
+"id": "1090496",
+"event_id": "48930",
+"q": "NATO x Russia military clash by December 31, 2026?",
+"ev": "NATO x Russia military clash by...?",
+"ts": 1796679736,
+"date": "2026-12-07T21:42:16+00:00",
+"echeance": "2027-01-01",
+"base": 0.105,
+"pic": 0.065,
+"t_pic": 1796661608,
+"prix": 0.075,
+"sens": "baisse",
+"saut_pts": -4.0,
+"vol_ratio": 6.0,
+"vol_6h": 20463,
+"suivi": {}
+},
+{
+"id": "1105742",
+"event_id": "143443",
+"q": "Will Delcy Rodríguez be the leader of Venezuela end of 2026?",
+"ev": "Venezuela leader end of 2026?",
+"ts": 1796679736,
+"date": "2026-12-07T21:42:16+00:00",
+"echeance": "2027-01-01",
+"base": 0.05,
+"pic": 0.085,
+"t_pic": 1796672409,
+"prix": 0.085,
+"sens": "hausse",
+"saut_pts": 3.5,
+"vol_ratio": 3.3,
+"vol_6h": 9124,
+"suivi": {}
+},
+{
+"id": "665243",
+"event_id": "73070",
+"q": "NATO article 5 before 2027?",
+"ev": "NATO article 5 before 2027?",
+"ts": 1796679736,
+"date": "2026-12-07T21:42:16+00:00",
+"echeance": "2027-01-01",
+"base": 0.044,
+"pic": 0.026,
+"t_pic": 1796674810,
+"prix": 0.0265,
+"sens": "baisse",
+"saut_pts": -1.8,
+"vol_ratio": 8.3,
+"vol_6h": 1488,
 "suivi": {}
 }
 ]

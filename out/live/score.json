@@ -5,8 +5,8 @@
  "brier_modele": 0.12083,
  "gain_pct": 5.38,
  "ic95_gain_abs": [
-  -0.00239,
-  0.02032
+  -0.00219,
+  0.0199
  ],
  "par_mois_resolution": {
   "2026-11": {

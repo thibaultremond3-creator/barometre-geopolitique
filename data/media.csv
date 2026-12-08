@@ -80,3 +80,83 @@ date,event_id,source,requete,n,z,ratio
 20261204,147609,wiki,1981 Bahraini coup attempt,12,0.81,1.56
 20261204,225609,wiki,Timeline of the Russo-Ukrainian war (1 August – 31 December 2024),20,0.7,1.51
 20261205,73130,presse,"""United States"" Iran invade",0,-0.47,0.0
+20261207,73130,wiki,2026 Iran war,13823,0.04,1.01
+20261207,699735,wiki,2026 United States naval blockade of Iran,270,-0.37,0.84
+20261207,143443,wiki,2026 United States intervention in Venezuela,1898,0.23,1.09
+20261207,255195,wiki,Regime change efforts in the 2026 Iran war,103,0.37,1.14
+20261207,237598,wiki,Supreme Leader of Iran,624,-0.05,0.97
+20261207,711714,wiki,Twelve-Day War ceasefire,30,-0.16,0.86
+20261207,478472,wiki,Minsk agreements,300,-0.18,0.92
+20261207,143669,wiki,United States embargo against Cuba,458,-0.0,0.99
+20261207,34051,wiki,Benjamin Netanyahu,40921,1.81,2.91
+20261207,48930,wiki,Russo-Ukrainian war,7809,0.15,1.05
+20261207,281145,wiki,Taiwan,7906,-0.15,0.95
+20261207,330222,wiki,Pete Hegseth as Secretary of Defense,150,0.09,1.03
+20261207,73056,wiki,Peace negotiations in the Russo-Ukrainian war (2022–present),332,-0.58,0.77
+20261207,1045598,wiki,Russia–European Union relations,73,0.08,1.03
+20261207,310530,wiki,Iran nuclear deal,277,-0.39,0.8
+20261207,79926,wiki,2026 Iranian strikes on Israel,127,0.29,1.13
+20261207,34889,wiki,Hamas,3568,0.37,1.17
+20261207,634802,wiki,Economic impact of the 2026 Iran war,215,-0.59,0.66
+20261207,653446,wiki,Paramount leader,570,-0.07,0.95
+20261207,143633,wiki,Colombia–United States relations,33,-0.03,0.91
+20261207,841086,wiki,2025–2026 Iran–United States negotiations,167,-0.4,0.71
+20261207,31195,wiki,Vladimir Putin,9513,0.29,1.1
+20261207,794064,wiki,2026 Strait of Hormuz crisis,1047,-0.15,0.91
+20261207,1066394,wiki,Timeline of the 2026 Iran war,1357,-0.24,0.88
+20261207,141230,wiki,Prosecution of Nicolás Maduro and Cilia Flores,232,0.04,1.01
+20261207,131764,wiki,Chud (pejorative),1655,0.03,1.01
+20261207,96069,wiki,Pedro Sánchez,3605,-0.87,0.16
+20261207,435099,wiki,Benchmark (crude oil),23,0.04,1.0
+20261207,700748,wiki,People's Liberation Army,2004,0.18,1.07
+20261207,1320942,wiki,Marco Rubio,5140,-0.52,0.76
+20261207,745229,wiki,Civil conflict in the Philippines,88,-0.07,0.94
+20261207,1337182,wiki,2025–2026 Iran–United States negotiations,167,-0.4,0.71
+20261207,73330,wiki,2026 Iran war,13823,0.04,1.01
+20261207,330223,wiki,Taiwan,7906,-0.15,0.95
+20261207,1470179,wiki,General Secretary of the Chinese Communist Party,461,0.08,1.03
+20261207,486199,wiki,Peace negotiations in the Russo-Ukrainian war (2022–present),332,-0.58,0.77
+20261207,1030155,wiki,Israel,17632,1.4,1.81
+20261207,571194,wiki,2026 Israeli crossing of the Litani River,16,-0.29,0.87
+20261207,474389,wiki,Russia,10541,0.09,1.03
+20261207,1161680,wiki,Russia–United States relations,204,-0.12,0.91
+20261207,1043373,wiki,Houthi–Saudi conflict,727,-0.05,0.95
+20261207,79932,wiki,United States Armed Forces,2120,0.1,1.04
+20261207,216716,wiki,Pokrovsk offensive,318,-0.01,0.99
+20261207,798490,wiki,2026 Iran war,13823,0.04,1.01
+20261207,770175,wiki,2023 visit by Joe Biden to Ukraine,21,0.25,1.12
+20261207,548796,wiki,International recognition of Israel,780,1.34,1.86
+20261207,508281,wiki,Orikhiv,52,0.33,1.16
+20261207,73160,wiki,Abraham Accords,541,0.26,1.12
+20261207,634801,wiki,2026 Iran war,13823,0.04,1.01
+20261207,1486517,wiki,2026 Iran war ceasefire,153,-0.14,0.87
+20261207,1066485,wiki,Timeline of the 2026 Iran war,1357,-0.24,0.88
+20261207,726609,wiki,2026 internet blackout in Iran,60,0.21,1.09
+20261207,246821,wiki,Edi Rama,703,-0.52,0.67
+20261207,1000928,wiki,Battle of Aden (2015),31,-0.45,0.71
+20261207,73339,wiki,Gaza genocide,3916,0.53,1.27
+20261207,230885,wiki,Cuba–United States relations,244,0.48,1.24
+20261207,1360126,wiki,Peace negotiations in the Russo-Ukrainian war (2022–present),332,-0.58,0.77
+20261207,700842,wiki,China Electronics Technology Group Corporation,55,0.28,1.13
+20261207,73107,wiki,International recognition of Palestine,686,-0.03,0.99
+20261207,1038588,wiki,Perim,67,0.23,1.1
+20261207,1116384,wiki,Fall of the Assad regime,1395,0.79,1.33
+20261207,191825,wiki,Death sentence with reprieve,312,2.11,3.0
+20261207,1179256,wiki,2008 submarine cable disruption,29,2.02,4.61
+20261207,1383700,wiki,2026 Strait of Hormuz crisis,1047,-0.15,0.91
+20261207,1116383,wiki,Fall of the Assad regime,1395,0.79,1.33
+20261207,1230652,wiki,Siege of Taiz,258,-0.31,0.87
+20261207,79228,wiki,Russo-Ukrainian war,7809,0.15,1.05
+20261207,1178376,wiki,List of Nobel Peace Prize laureates,462,-0.34,0.73
+20261207,140970,wiki,2024 Venezuelan presidential election,370,-0.35,0.7
+20261207,73201,wiki,Gaza war,6859,1.06,1.63
+20261207,147609,wiki,1981 Bahraini coup attempt,10,0.47,1.3
+20261207,225609,wiki,Timeline of the Russo-Ukrainian war (1 August – 31 December 2024),23,0.5,1.32
+20261207,1107820,wiki,Ministry of Foreign Affairs (Israel),122,1.44,1.95
+20261207,629791,wiki,Islamabad Memorandum,298,0.28,1.11
+20261207,1107810,wiki,Ministry of Defense (Israel),191,1.43,2.14
+20261207,73871,wiki,Barron Trump,2795,-0.58,0.75
+20261207,680795,wiki,Druzhkivka,52,-0.11,0.89
+20261207,201493,wiki,Kharkiv Oblast campaign (2024–present),41,-0.26,0.89
+20261207,681382,wiki,Baraka (film),324,0.03,0.89
+20261207,386812,wiki,Hezbollah–Israel conflict (2023–present),412,0.18,1.08

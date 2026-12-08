@@ -19,6 +19,10 @@
 "h24": {
 "prix": 0.335,
 "gain_inverse_pts": 37.0
+},
+"h72": {
+"prix": 0.34,
+"gain_inverse_pts": 36.5
 }
 }
 },
@@ -42,6 +46,10 @@
 "h24": {
 "prix": 0.085,
 "gain_inverse_pts": 37.9
+},
+"h72": {
+"prix": 0.078,
+"gain_inverse_pts": 38.6
 }
 }
 },
@@ -65,6 +73,10 @@
 "h24": {
 "prix": 0.185,
 "gain_inverse_pts": 0.5
+},
+"h72": {
+"prix": 0.165,
+"gain_inverse_pts": 2.5
 }
 }
 },
@@ -88,6 +100,10 @@
 "h24": {
 "prix": 0.048,
 "gain_inverse_pts": 1.6
+},
+"h72": {
+"prix": 0.046,
+"gain_inverse_pts": 1.8
 }
 }
 },
@@ -111,6 +127,10 @@
 "h24": {
 "prix": 0.044,
 "gain_inverse_pts": 0.8
+},
+"h72": {
+"prix": 0.0245,
+"gain_inverse_pts": 2.7
 }
 }
 },
@@ -383,7 +403,12 @@
 "saut_pts": 32.0,
 "vol_ratio": 11.8,
 "vol_6h": 574,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.075,
+"gain_inverse_pts": 29.0
+}
+}
 },
 {
 "id": "1301552",
@@ -401,7 +426,12 @@
 "saut_pts": 7.0,
 "vol_ratio": 7.1,
 "vol_6h": 2160,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.085,
+"gain_inverse_pts": 3.0
+}
+}
 },
 {
 "id": "2676529",
@@ -419,7 +449,12 @@
 "saut_pts": 4.7,
 "vol_ratio": 60.4,
 "vol_6h": 801,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.0905,
+"gain_inverse_pts": 1.1
+}
+}
 },
 {
 "id": "1107878",
@@ -437,7 +472,12 @@
 "saut_pts": -2.2,
 "vol_ratio": 3.2,
 "vol_6h": 3476,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.0155,
+"gain_inverse_pts": -0.8
+}
+}
 },
 {
 "id": "3553889",
@@ -455,7 +495,12 @@
 "saut_pts": -2.2,
 "vol_ratio": 146.8,
 "vol_6h": 1005,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.017,
+"gain_inverse_pts": -1.3
+}
+}
 },
 {
 "id": "7472925",
@@ -599,6 +644,132 @@
 "saut_pts": -4.4,
 "vol_ratio": 8.1,
 "vol_6h": 798,
+"suivi": {}
+},
+{
+"id": "7472925",
+"event_id": "34051",
+"q": "Netanyahu out by December 13, 2026?",
+"ev": "Netanyahu out by...?",
+"ts": 1796760917,
+"date": "2026-12-08T20:15:17+00:00",
+"echeance": "2026-12-14",
+"base": 0.635,
+"pic": 0.83,
+"t_pic": 1796760912,
+"prix": 0.83,
+"sens": "hausse",
+"saut_pts": 19.5,
+"vol_ratio": 3.6,
+"vol_6h": 5349,
+"suivi": {}
+},
+{
+"id": "7472924",
+"event_id": "34051",
+"q": "Netanyahu out by December 20, 2026?",
+"ev": "Netanyahu out by...?",
+"ts": 1796760917,
+"date": "2026-12-08T20:15:17+00:00",
+"echeance": "2026-12-21",
+"base": 0.82,
+"pic": 0.93,
+"t_pic": 1796751612,
+"prix": 0.92,
+"sens": "hausse",
+"saut_pts": 11.0,
+"vol_ratio": 3.5,
+"vol_6h": 2581,
+"suivi": {}
+},
+{
+"id": "6424795",
+"event_id": "907008",
+"q": "Israel military action against Syria by December 31, 2026?",
+"ev": "Israel military action against Syria by...?",
+"ts": 1796760917,
+"date": "2026-12-08T20:15:17+00:00",
+"echeance": "2027-01-01",
+"base": 0.79,
+"pic": 0.61,
+"t_pic": 1796758823,
+"prix": 0.625,
+"sens": "baisse",
+"saut_pts": -18.0,
+"vol_ratio": 31.6,
+"vol_6h": 9154,
+"suivi": {}
+},
+{
+"id": "5151609",
+"event_id": "1107810",
+"q": "Will Avigdor Lieberman be the next Israeli Minister of Defense?",
+"ev": "Next Israeli Minister of Defense?",
+"ts": 1796760917,
+"date": "2026-12-08T20:15:17+00:00",
+"echeance": "2027-03-01",
+"base": 0.851,
+"pic": 0.9605,
+"t_pic": 1796751613,
+"prix": 0.9385,
+"sens": "hausse",
+"saut_pts": 11.0,
+"vol_ratio": 20.1,
+"vol_6h": 1183,
+"suivi": {}
+},
+{
+"id": "3212531",
+"event_id": "770175",
+"q": "Will Mark Rutte visit Ukraine by December 31, 2026?",
+"ev": "Who will visit Ukraine by December 31?",
+"ts": 1796760917,
+"date": "2026-12-08T20:15:17+00:00",
+"echeance": "2027-01-01",
+"base": 0.095,
+"pic": 0.045,
+"t_pic": 1796757619,
+"prix": 0.045,
+"sens": "baisse",
+"saut_pts": -5.0,
+"vol_ratio": 190.1,
+"vol_6h": 760,
+"suivi": {}
+},
+{
+"id": "7485809",
+"event_id": "711714",
+"q": "Israel x Iran ceasefire continues through December 25?",
+"ev": "Israel x Iran ceasefire continues through...?",
+"ts": 1796760917,
+"date": "2026-12-08T20:15:17+00:00",
+"echeance": "2026-12-26",
+"base": 0.885,
+"pic": 0.935,
+"t_pic": 1796748617,
+"prix": 0.925,
+"sens": "hausse",
+"saut_pts": 5.0,
+"vol_ratio": 5.5,
+"vol_6h": 7021,
+"suivi": {}
+},
+{
+"id": "2412367",
+"event_id": "548796",
+"q": "Will Venezuela recognize Israel by December 31?",
+"ev": "Which countries will recognize Israel by December 31?",
+"ts": 1796760917,
+"date": "2026-12-08T20:15:17+00:00",
+"echeance": "2027-01-01",
+"base": 0.045,
+"pic": 0.085,
+"t_pic": 1796759425,
+"prix": 0.085,
+"sens": "hausse",
+"saut_pts": 4.0,
+"vol_ratio": 17.9,
+"vol_6h": 594,
 "suivi": {}
 }
 ]

@@ -518,7 +518,12 @@
 "saut_pts": -13.5,
 "vol_ratio": 2.7,
 "vol_6h": 2926,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.915,
+"gain_inverse_pts": 26.0
+}
+}
 },
 {
 "id": "5104763",
@@ -536,7 +541,12 @@
 "saut_pts": -7.0,
 "vol_ratio": 9.0,
 "vol_6h": 2051,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.83,
+"gain_inverse_pts": 5.5
+}
+}
 },
 {
 "id": "1090496",
@@ -554,7 +564,12 @@
 "saut_pts": -4.0,
 "vol_ratio": 6.0,
 "vol_6h": 20463,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.07,
+"gain_inverse_pts": -0.5
+}
+}
 },
 {
 "id": "1105742",
@@ -572,7 +587,12 @@
 "saut_pts": 3.5,
 "vol_ratio": 3.3,
 "vol_6h": 9124,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.075,
+"gain_inverse_pts": 1.0
+}
+}
 },
 {
 "id": "665243",
@@ -590,7 +610,12 @@
 "saut_pts": -1.8,
 "vol_ratio": 8.3,
 "vol_6h": 1488,
-"suivi": {}
+"suivi": {
+"h24": {
+"prix": 0.0275,
+"gain_inverse_pts": 0.1
+}
+}
 },
 {
 "id": "6831496",

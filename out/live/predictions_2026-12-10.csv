@@ -1,0 +1,661 @@
+run_ts,market_id,event_id,question,end_date,horizon_jours,volume,prix_marche,proba_ajustee,ecart_pts,dans_domaine,attention_z,alerte,modele
+2026-12-10T08:33:19+00:00,7560183,330222,"Pete Hegseth out as Secretary of Defense by June 30, 2027?",2027-07-01T03:59:00Z,202.8,85476,0.505,0.6109,10.6,1,0.72,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3701688,478472,"Russia x Ukraine ceasefire agreement by June 30, 2027?",2027-07-01T03:59:00Z,202.8,256461,0.515,0.6206,10.6,1,-2.88,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7372129,1360126,"Russia x Ukraine energy ceasefire agreement by June 30, 2027?",2027-07-01T03:59:00Z,202.8,24079,0.45,0.5563,10.6,1,-0.17,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7371933,1464260,Will Zhang Guoqing be the next member of China’s Politburo Standing Committee?,2028-01-01T04:59:00Z,386.9,25513,0.45,0.5563,10.6,1,0.18,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5234653,216716,"Will Russia capture all of Kostyantynivka by June 30, 2027?",2027-07-01T03:59:00Z,202.8,125635,0.425,0.5305,10.5,1,0.42,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4338136,478472,"Russia x Ukraine ceasefire agreement by May 31, 2027?",2027-06-01T03:59:00Z,172.8,378513,0.465,0.5703,10.5,1,-0.7,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6992354,1373252,"Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?",2028-01-01T04:59:00Z,386.9,21367,0.425,0.5305,10.5,1,0.7,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4338138,478472,"Russia x Ukraine ceasefire agreement by July 31, 2027?",2027-08-01T03:59:00Z,233.8,25104,0.555,0.6582,10.3,1,-0.86,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4338141,478472,"Russia x Ukraine ceasefire agreement by August 31, 2027?",2027-09-01T03:59:00Z,264.8,26807,0.59,0.69,10.0,1,-0.46,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6638498,73056,"Ukraine signs peace deal with Russia by December 31, 2027?",2028-01-01T04:59:00Z,386.9,156419,0.325,0.4205,9.6,1,-0.88,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4338137,478472,"Russia x Ukraine ceasefire agreement by October 31, 2027?",2027-11-01T03:59:00Z,325.8,88030,0.635,0.7295,9.4,1,7.15,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5998480,486199,"Russia x Ukraine ceasefire by December 31, 2027?",2028-01-01T04:59:00Z,386.9,209479,0.315,0.4089,9.4,1,-0.21,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4338140,478472,"Russia x Ukraine ceasefire agreement by December 31, 2027?",2028-01-01T04:59:00Z,386.9,101022,0.645,0.7381,9.3,1,0.85,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7029327,1383700,"Strait of Hormuz traffic returns to normal by December 31, 2027?",2028-01-01T04:59:00Z,386.9,33719,0.31,0.4031,9.3,1,-0.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5203096,1045598,"Russia military action against an EU country by December 31, 2027?",2028-01-01T04:59:00Z,386.9,104176,0.3,0.3913,9.1,1,-0.8,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4906129,699735,"US announces end of Iranian blockade by March 31, 2027?",2027-04-01T03:59:00Z,111.8,1185356,0.375,0.4632,8.8,1,-0.65,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914117,700748,"Will CXMT be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,141901,0.285,0.3734,8.8,1,-0.27,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2915296,700842,"Will DeepSeek be added to the Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,49009,0.285,0.3734,8.8,1,-0.3,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1098288,141230,Will Nicolás Maduro be sentenced to no prison time?,2028-01-01T04:59:00Z,386.9,652046,0.69,0.7757,8.6,1,-0.27,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1098292,141230,Will Nicolás Maduro be sentenced to at least 60 years in prison?,2028-01-01T04:59:00Z,386.9,246700,0.27,0.3552,8.5,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4338135,478472,"Russia x Ukraine ceasefire agreement by April 30, 2027?",2027-05-01T03:59:00Z,141.8,149618,0.265,0.3435,7.8,1,-0.48,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5605528,508281,"Will Russia capture Orikhiv by June 30, 2027?",2027-07-01T03:59:00Z,202.8,55124,0.235,0.3118,7.7,1,0.56,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7155685,259355,"Cuban regime falls by December 31, 2027?",2028-01-01T04:59:00Z,386.9,49627,0.215,0.2864,7.1,1,0.79,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2038079,400888,Will Rebeca Grynspan be the next Secretary-General of the United Nations?,2027-07-01T03:59:00Z,202.8,45460,0.21,0.2799,7.0,1,-1.1,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2494668,580723,Will Pauline Hanson be Prime Minister of Australia after the next election?,2028-09-24T03:59:00Z,653.8,26451,0.21,0.2799,7.0,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2737233,255195,"Iran leadership change by June 30, 2027?",2027-07-01T03:59:00Z,202.8,693355,0.205,0.2735,6.8,1,-0.09,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7371935,1464260,Will Chen Min’er be the next member of China’s Politburo Standing Committee?,2028-01-01T04:59:00Z,386.9,26800,0.1925,0.2572,6.5,1,0.42,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7155711,699735,"US announces end of Iranian blockade by February 28, 2027?",2027-03-01T04:59:00Z,80.9,88934,0.255,0.3188,6.4,1,-0.62,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7371932,1464260,Will Li Shulei be the next member of China’s Politburo Standing Committee?,2028-01-01T04:59:00Z,386.9,23978,0.1865,0.2493,6.3,1,0.21,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3701687,478472,"Russia x Ukraine ceasefire agreement by March 31, 2027?",2027-04-01T03:59:00Z,111.8,458855,0.215,0.2772,6.2,1,-0.93,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914134,700748,"Will Hesai be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,76492,0.18,0.2408,6.1,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5194535,1116384,Will the Iranian regime fall before 2028?,2028-01-01T04:59:00Z,386.9,256686,0.18,0.2408,6.1,1,-1.21,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7488576,1486517,"US x Iran effective ceasefire continues through January 31, 2027?",2027-01-31T20:29:00Z,52.5,111656,0.285,0.3433,5.8,1,-0.24,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6280833,73113,"Ukraine agrees not to join NATO by December 31, 2027?",2028-01-01T04:59:00Z,386.9,65472,0.17,0.2275,5.7,1,-0.31,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5234654,216716,"Will Russia capture all of Kostyantynivka by March 31, 2027?",2027-04-01T03:59:00Z,111.8,327764,0.195,0.2522,5.7,1,0.57,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5730983,96069,"Pedro Sánchez out as PM of Spain by January 15, 2027?",2027-01-16T04:59:00Z,36.9,92905,0.37,0.426,5.6,1,-3.73,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5419411,1150959,"Zelenskyy out as Ukraine president by June 30, 2027?",2027-07-01T03:59:00Z,202.8,96569,0.165,0.2208,5.6,1,0.54,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5325719,386812,"Israel withdraws from Lebanon by December 31, 2027?",2028-01-01T04:59:00Z,386.9,143472,0.16,0.2141,5.4,1,-0.31,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7479388,96069,"Pedro Sánchez out as PM of Spain by January 22, 2027?",2027-01-23T04:59:00Z,43.9,27327,0.685,0.7376,5.3,1,-1.42,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5104763,1100695,"Will Putin and Zelenskyy not meet by December 31, 2027?",2028-01-01T04:59:00Z,386.9,137162,0.835,0.8881,5.3,1,0.17,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1097730,141075,Maduro guilty of all counts?,2028-01-01T04:59:00Z,386.9,134236,0.155,0.2074,5.2,1,-0.31,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5203112,166793,"Will Russia invade another country by December 31, 2027?",2028-01-01T04:59:00Z,386.9,146026,0.155,0.2074,5.2,1,0.68,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7029326,1383700,"Strait of Hormuz traffic returns to normal by June 30, 2027?",2027-07-01T03:59:00Z,202.8,67281,0.155,0.2074,5.2,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914111,700748,"Will YMTC be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,39125,0.15,0.2007,5.1,1,-0.27,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5994195,907195,"Will Russia capture Dobropillia by March 31, 2027?",2027-04-01T03:59:00Z,111.8,43423,0.165,0.2141,4.9,1,-0.85,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6723102,1320942,"Marco Rubio out as Secretary of State by March 31, 2027?",2027-04-01T03:59:00Z,111.8,326497,0.165,0.2141,4.9,1,-0.63,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2871642,688443,"Will Assimi Goïta be out as President of Mali by June 30, 2027?",2027-07-01T03:59:00Z,202.8,54536,0.14,0.1871,4.7,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2915297,700842,"Will ByteDance be added to the Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,68676,0.14,0.1871,4.7,1,-0.48,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6401312,1279913,"Major airlines suspend Ben Gurion flights by January 31, 2027?",2027-02-01T04:59:00Z,52.9,25464,0.205,0.2516,4.7,1,-1.18,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5605529,508281,"Will Russia capture Orikhiv by March 31, 2027?",2027-04-01T03:59:00Z,111.8,98866,0.155,0.2012,4.6,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914127,700748,"Will Tencent be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,48238,0.135,0.1803,4.5,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7404199,1470179,Will Xi Jinping be the next General Secretary of the Chinese Communist Party?,2028-01-01T04:59:00Z,386.9,464632,0.8685,0.9123,4.4,1,0.37,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4338144,478472,"Russia x Ukraine ceasefire agreement by February 28, 2027?",2027-03-01T04:59:00Z,80.9,87232,0.155,0.1971,4.2,1,0.55,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4663537,700842,"Will Moonshot AI be added to the Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,89057,0.125,0.1667,4.2,1,-0.32,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6424795,907008,"Israel military action against Syria by December 31, 2026?",2027-01-01T04:59:00Z,21.9,99042,0.465,0.5069,4.2,1,0.96,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7488575,1486517,"US x Iran effective ceasefire continues through December 31, 2026?",2026-12-31T20:29:00Z,21.5,80965,0.47,0.5113,4.1,1,0.02,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914102,700748,"Will Alibaba be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,103559,0.12,0.1598,4.0,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914128,700748,"Will CATL be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,129592,0.12,0.1598,4.0,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914143,700748,"Will Baidu be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,99051,0.12,0.1598,4.0,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7404200,1470179,Will Li Qiang be the next General Secretary of the Chinese Communist Party?,2028-01-01T04:59:00Z,386.9,460546,0.1195,0.1591,4.0,1,0.31,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5730984,96069,"Pedro Sánchez out as PM of Spain by January 31, 2027?",2027-02-01T04:59:00Z,52.9,110094,0.825,0.8627,3.8,1,-4.87,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7155713,699735,"US announces end of Iranian blockade by January 31, 2027?",2027-02-01T04:59:00Z,52.9,207588,0.16,0.198,3.8,1,1.26,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2915298,700842,"Will Xiaomi be added to the Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,79059,0.115,0.153,3.8,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5327983,680795,"Will Russia capture Oleksiievo-Druzhkivka by March 31, 2027?",2027-04-01T03:59:00Z,111.8,84278,0.125,0.1622,3.7,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7394719,1360126,"Russia x Ukraine energy ceasefire agreement by January 31, 2027?",2027-02-01T04:59:00Z,52.9,32915,0.155,0.192,3.7,1,0.93,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5458444,147609,"Iran coup attempt by December 31, 2027?",2028-01-01T04:59:00Z,386.9,180311,0.5,0.464,-3.6,1,-0.31,emballement|j=3.4|saut=17.0|vol=2.4|media=0.5|exces=3.6,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2038086,400888,Will Lana Nusseibeh be the next Secretary-General of the United Nations?,2026-12-31T00:00:00Z,20.6,24627,0.6,0.6357,3.6,1,-0.07,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5998481,486199,"Russia x Ukraine ceasefire by March 31, 2027?",2027-04-01T03:59:00Z,111.8,410279,0.115,0.149,3.4,1,-0.97,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5194534,1116383,"Will the Iranian regime fall by June 30, 2027?",2027-07-01T03:59:00Z,202.8,335479,0.105,0.1392,3.4,1,-0.61,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5620514,1178376,Will Sudan's Emergency Response Rooms win the Nobel Peace Prize in 2027?,2028-04-01T03:59:00Z,477.8,27577,0.105,0.1392,3.4,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2318183,508335,Will Russia capture all of Chasiv Yar by December 31?,2027-01-01T04:59:00Z,21.9,143714,0.21,0.2426,3.3,1,0.13,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6026026,744725,Will Russia capture Novyi Donbas by December 31?,2027-01-01T04:59:00Z,21.9,36291,0.21,0.2426,3.3,1,-0.74,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6658142,125790,"Ukraine peace referendum scheduled by June 30, 2027?",2027-07-01T03:59:00Z,202.8,54348,0.1,0.1323,3.2,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914110,700748,"Will DJI be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,35259,0.1,0.1323,3.2,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7390031,255195,"Iran leadership change by March 31, 2027?",2027-04-01T03:59:00Z,111.8,31531,0.105,0.1358,3.1,1,-1.12,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6438437,1161680,US imports Russian diesel by March 31?,2027-04-01T03:59:00Z,111.8,163973,0.105,0.1358,3.1,1,0.12,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4338143,478472,"Russia x Ukraine ceasefire agreement by January 31, 2027?",2027-02-01T04:59:00Z,52.9,370849,0.12,0.1492,2.9,1,-0.02,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2883733,692336,"Will the U.S. lift CAATSA sanctions on Turkey by December 31, 2026?",2027-01-01T04:59:00Z,21.9,41065,0.17,0.1986,2.9,1,0.4,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7370257,794064,"US-Iran Hormuz Agreement by January 31, 2027?",2027-02-01T04:59:00Z,52.9,44271,0.12,0.1492,2.9,1,-0.09,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5426238,435099,"Will Crude Oil reach a new all-time high by March 31, 2027?",2027-04-01T03:59:00Z,111.8,873872,0.095,0.1226,2.8,1,0.3,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7029325,1383700,"Strait of Hormuz traffic returns to normal by March 31, 2027?",2027-04-01T03:59:00Z,111.8,68433,0.095,0.1226,2.8,1,0.28,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2822017,31195,"Putin out as President of Russia by June 30, 2027?",2027-07-01T03:59:00Z,202.8,1017655,0.085,0.1116,2.7,1,1.57,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2374243,257559,Will Ukraine re-enter Obratne or Temyrivka by December 31?,2027-01-01T04:59:00Z,21.9,45002,0.155,0.1818,2.7,1,-0.9,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1633611,281145,"Will China invade Taiwan by December 31, 2027?",2028-01-01T04:59:00Z,386.9,4169874,0.085,0.1116,2.7,1,0.87,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6018065,1230652,Houthis capture Taiz city by December 31?,2027-01-01T04:59:00Z,21.9,224946,0.155,0.1818,2.7,1,0.19,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553894,841086,"Will Badr bin Hamad Al Busaidi attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,85640,0.146,0.1716,2.6,1,-0.3,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5426105,1152863,"Syrian troops enter Yemen by December 31, 2026?",2027-01-01T04:59:00Z,21.9,88652,0.145,0.1706,2.6,1,-1.26,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5620513,1178376,Will the International Criminal Court win the Nobel Peace Prize in 2027?,2028-04-01T03:59:00Z,477.8,21418,0.081,0.1061,2.5,1,-0.3,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2374258,225609,Will Ukraine re-enter Uspenivka by December 31?,2027-01-01T04:59:00Z,21.9,174758,0.1355,0.1599,2.4,1,-0.48,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3579164,48978,"Will Ukraine recapture Crimean territory by June 30, 2027?",2027-07-01T03:59:00Z,202.8,76712,0.075,0.0978,2.3,1,0.51,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5478425,1162367,"Modi out by June 30, 2027?",2027-07-01T03:59:00Z,202.8,56122,0.075,0.0978,2.3,1,-0.3,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5636168,1179552,"Will Russia enter Bilozerske by December 31, 2026?",2027-01-01T04:59:00Z,21.9,28776,0.115,0.1366,2.2,1,-0.48,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6401311,1279913,"Major airlines suspend Ben Gurion flights by December 31, 2026?",2027-01-01T04:59:00Z,21.9,38057,0.12,0.1423,2.2,1,-0.9,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6992295,1373238,"Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",2027-01-01T04:59:00Z,21.9,48082,0.12,0.1423,2.2,1,0.13,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7503886,1486517,"US x Iran effective ceasefire continues through December 22, 2026?",2026-12-23T04:59:00Z,12.9,26215,0.57,0.5915,2.2,1,-0.21,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6404541,1280622,Will another result occur for the next governing coalition of Israel?,2028-01-01T04:59:00Z,386.9,40611,0.945,0.965,2.0,1,0.71,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1098289,141230,Will Nicolás Maduro be sentenced to less than 20 years in prison?,2028-01-01T04:59:00Z,386.9,130015,0.064,0.0826,1.9,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2745549,652099,"Will Russia capture Kozacha Lopan by December 31, 2026?",2027-01-01T04:59:00Z,21.9,26386,0.095,0.1136,1.9,1,1.05,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914145,700748,"Will BYD be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,100266,0.065,0.084,1.9,1,-0.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3915301,918012,"Will the United States send warships through the Strait of Hormuz by December 31, 2026?",2027-01-01T04:59:00Z,21.9,34825,0.095,0.1136,1.9,1,0.74,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2747468,57088,Israel x Hamas Ceasefire Phase II by December 31?,2027-01-01T04:59:00Z,21.9,105210,0.091,0.109,1.8,1,-0.49,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678777,79932,Will the US strike 8 countries in 2026?,2027-01-01T04:59:00Z,21.9,331319,0.848,0.8656,1.8,1,-0.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3212530,770175,"Will Ursula von der Leyen visit Ukraine by December 31, 2026?",2027-01-01T04:59:00Z,21.9,104666,0.09,0.1078,1.8,1,-0.87,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4451523,1000928,"Houthis enter Aden by December 31, 2026?",2027-01-01T04:59:00Z,21.9,344817,0.09,0.1078,1.8,1,-0.36,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7182826,1427657,"Will the Iranian regime fall by March 31, 2027?",2027-04-01T03:59:00Z,111.8,101532,0.065,0.0827,1.8,1,-1.38,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7472925,34051,"Netanyahu out by December 13, 2026?",2026-12-14T04:59:00Z,3.9,149204,0.94,0.9227,-1.7,1,-0.37,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678778,79932,Will the US strike 9 countries in 2026?,2027-01-01T04:59:00Z,21.9,125985,0.24,0.223,-1.7,1,-0.28,emballement|j=3.4|saut=6.5|vol=7.2|media=0.4|exces=1.7,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2107989,73058,Will Russia capture all of Vovchansk by December 31?,2027-01-01T04:59:00Z,21.9,78375,0.08,0.0962,1.6,1,0.02,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1107307,143633,US strike on Colombia by December 31?,2027-01-01T04:59:00Z,21.9,1331594,0.078,0.0939,1.6,1,2.01,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2677115,201493,"Will Russia enter Khatnie by December 31, 2026?",2027-01-01T04:59:00Z,21.9,149811,0.079,0.095,1.6,1,-1.15,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2232192,474389,"Will Russia enter Druzkhivka by December 31, 2026?",2027-01-01T04:59:00Z,21.9,508838,0.08,0.0962,1.6,1,-0.4,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2676529,508270,"Will Russia capture Mala Tokmachka by December 31, 2026?",2027-01-01T04:59:00Z,21.9,95480,0.08,0.0962,1.6,1,1.42,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4487706,1007138,"Saudi troops fighting in Yemen by December 31, 2026?",2027-01-01T04:59:00Z,21.9,29815,0.08,0.0962,1.6,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4599796,1030155,"Israeli airspace closed by December 31, 2026?",2027-01-01T04:59:00Z,21.9,552985,0.08,0.0962,1.6,1,-0.32,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151609,1107810,Will Avigdor Lieberman be the next Israeli Minister of Defense?,2027-03-01T04:59:00Z,80.9,60109,0.9455,0.9617,1.6,1,0.42,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1301552,140970,"Venezuela election scheduled by December 31, 2026?",2027-01-01T04:59:00Z,21.9,194631,0.075,0.0904,1.5,1,0.53,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3128768,634802,Iran full airspace closure by December 31?,2027-01-01T04:59:00Z,21.9,1627706,0.075,0.0904,1.5,1,0.21,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2914146,700748,"Will Unitree be removed from Chinese Military Companies list by June 30, 2027?",2027-07-01T03:59:00Z,202.8,36113,0.055,0.0703,1.5,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3399472,726609,"Total Internet Blackout in Iran by December 31, 2026?",2026-12-31T23:59:00Z,21.6,365382,0.075,0.0903,1.5,1,1.08,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151685,1107820,Will Yair Lapid be the next Israeli Minister of Foreign Affairs?,2027-03-01T04:59:00Z,80.9,59747,0.95,0.9649,1.5,1,-0.11,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5620497,1178376,Will Yulia Navalnaya win the Nobel Peace Prize in 2027?,2028-04-01T03:59:00Z,477.8,24446,0.055,0.0703,1.5,1,-0.32,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5676703,1185922,Will the OpenAI spy be accused of working for Saudi Arabia by December 31?,2027-01-01T04:59:00Z,21.9,65374,0.075,0.0904,1.5,1,-0.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1439093,230885,US x Cuba military clash in 2026?,2027-01-01T04:59:00Z,21.9,309595,0.0675,0.0816,1.4,1,0.14,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1811265,330222,Pete Hegseth out as Secretary of Defense by December 31?,2027-01-01T04:59:00Z,21.9,3939696,0.065,0.0786,1.4,1,0.17,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412367,548796,Will Venezuela recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,403199,0.065,0.0786,1.4,1,0.68,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3047537,735614,US-Saudi nuclear deal enters into force in 2026?,2027-01-01T04:59:00Z,21.9,40978,0.068,0.0822,1.4,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5375148,798490,Iran-Oman Hormuz Agreement by December 31?,2027-01-01T04:59:00Z,21.9,440335,0.0685,0.0828,1.4,1,0.69,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553882,841086,"Will J.D. Vance attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,120436,0.0655,0.0792,1.4,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553887,841086,"Will Mohammad Bagher Ghalibaf attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,150535,0.07,0.0845,1.4,1,-0.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5191218,841086,"Will Jared Kushner attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,116725,0.07,0.0845,1.4,1,-0.31,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5191216,841086,"Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,268689,0.065,0.0786,1.4,1,1.21,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5191217,841086,"Will Abbas Araghchi attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,32764,0.07,0.0845,1.4,1,-0.48,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5191221,841086,"Will Mohammed bin Abdulrahman Al Thani attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,205067,0.07,0.0845,1.4,1,0.67,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4424733,996000,"Pakistan military action against Yemen by December 31, 2026?",2026-12-31T20:59:00Z,21.5,37666,0.07,0.0845,1.4,1,-0.65,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4487265,1007039,Will the Houthis enter Saudi Arabia by December 31?,2027-01-01T04:59:00Z,21.9,115711,0.065,0.0786,1.4,1,0.87,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4713962,1045598,"Russia military action against an EU country by December 31, 2026?",2027-01-01T04:59:00Z,21.9,2683323,0.068,0.0822,1.4,1,-1.25,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4867452,1066394,"Next US-Iran senior diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,1068772,0.065,0.0786,1.4,1,0.12,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5091134,1099776,Eritrea invades Ethiopia by December 31?,2027-01-01T04:59:00Z,21.9,65226,0.065,0.0786,1.4,1,-0.48,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5620495,1178376,Will Volodymyr Zelenskyy win the Nobel Peace Prize in 2027?,2028-04-01T03:59:00Z,477.8,27169,0.0505,0.0642,1.4,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1098291,141230,Will Nicolás Maduro be sentenced to between 40 and 60 years in prison?,2027-12-31T00:00:00Z,385.6,32694,0.0485,0.0614,1.3,1,-0.27,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3128886,699735,"US announces end of Iranian blockade by December 31, 2026?",2027-01-01T04:59:00Z,21.9,8153647,0.0615,0.0745,1.3,1,-0.09,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553896,841086,"Will Ishaq Dar attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,103649,0.061,0.0739,1.3,1,-0.28,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5620493,1178376,Will Donald Trump win the Nobel Peace Prize in 2027?,2028-04-01T03:59:00Z,477.8,69439,0.05,0.0635,1.3,1,1.97,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6403136,1280274,Will the next Israeli government hold fewer than 58 seats?,2028-01-01T04:59:00Z,386.9,50688,0.965,0.9781,1.3,1,1.72,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6617887,1305074,Belgium snap election called by December 31?,2027-01-01T04:59:00Z,21.9,44268,0.064,0.0775,1.3,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6947944,1360126,"Russia x Ukraine energy ceasefire agreement by December 31, 2026?",2026-12-31T21:59:00Z,21.6,285325,0.06,0.0727,1.3,1,-0.71,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7488574,1486517,"US x Iran effective ceasefire continues through December 15, 2026?",2026-12-15T20:29:00Z,5.5,188043,0.71,0.6971,-1.3,1,-0.6,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2749491,73212,Will North and South Korea engage in direct talks by December 31?,2027-01-01T04:59:00Z,21.9,39493,0.0565,0.0686,1.2,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105742,143443,Will Delcy Rodríguez be the leader of Venezuela end of 2026?,2027-01-01T04:59:00Z,21.9,3256564,0.055,0.0668,1.2,1,1.46,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6424800,681382,US reissues Iran oil sanction relief by December 31?,2027-01-01T04:59:00Z,21.9,149609,0.0535,0.065,1.2,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3121260,753547,"Another NATO Article 4 invocation by December 31, 2026?",2027-01-01T04:59:00Z,21.9,31626,0.0585,0.071,1.2,1,0.58,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4188006,959137,Iran blockade lifted before Iran-Oman Hormuz agreement?,2026-12-31T23:59:00Z,21.6,72826,0.055,0.0668,1.2,1,-0.64,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5238391,1043373,Saudi-Houthi ceasefire agreement announced by December 31?,2027-01-01T04:59:00Z,21.9,462937,0.055,0.0668,1.2,1,-0.69,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6026980,1231854,Israel x Iran ceasefire ends before Netanyahu out?,2027-07-01T03:59:00Z,202.8,27358,0.045,0.0567,1.2,1,-0.98,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7492179,1487278,"Kim Jong Un visits China by January 31, 2027?",2027-02-01T04:59:00Z,52.9,50076,0.0485,0.0601,1.2,1,-0.11,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6343893,31195,"Putin out as President of Russia by March 31, 2027?",2027-04-01T03:59:00Z,111.8,173217,0.045,0.0563,1.1,1,-0.59,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1090496,48930,"NATO x Russia military clash by December 31, 2026?",2027-01-01T04:59:00Z,21.9,4454004,0.052,0.0633,1.1,1,-0.47,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677356,59301,"Will India strike Pakistan by December 31, 2026?",2027-01-01T04:59:00Z,21.9,358145,0.052,0.0633,1.1,1,-0.47,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665485,73201,U.S. forces in Gaza before 2027?,2027-01-01T04:59:00Z,21.9,187103,0.05,0.0609,1.1,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666612,73871,Will Trump meet with Changpeng Zhao in 2026?,2027-01-01T04:59:00Z,21.9,56353,0.0485,0.0591,1.1,1,-0.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2125383,131623,"Will Russia capture all of Prymorske by December 31, 2026?",2027-01-01T04:59:00Z,21.9,125379,0.0505,0.0615,1.1,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1419324,225858,Will Ricardo Ruiz Velasco be arrested in 2026?,2027-01-01T04:59:00Z,21.9,64760,0.051,0.0621,1.1,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2749441,257075,US federally charges Cuba leader Miguel Diaz-Canel by December 31?,2027-01-01T04:59:00Z,21.9,40705,0.05,0.0609,1.1,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1797603,326841,Will any country expel an Israeli ambassador by December 31?,2027-01-01T04:59:00Z,21.9,56909,0.05,0.0609,1.1,1,-0.47,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1811266,330223,"Will China invade Taiwan by June 30, 2027?",2027-07-01T03:59:00Z,202.8,640907,0.043,0.054,1.1,1,-2.51,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5162761,704542,"Will there be Houthi military action against Israel by December 31, 2026?",2027-01-01T04:59:00Z,21.9,92647,0.05,0.0609,1.1,1,-0.46,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3399468,711714,Israel x Iran ceasefire continues through December 31?,2027-01-01T04:59:00Z,21.9,4778359,0.905,0.9162,1.1,1,-0.09,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553890,841086,"Will Majid Takht-Ravanchi attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,74204,0.05,0.0609,1.1,1,-0.46,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3890326,913127,"Will any country join the Mecca Agreement by December 31, 2026?",2027-01-01T04:59:00Z,21.9,39437,0.052,0.0633,1.1,1,-0.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5620511,1178376,Will UNRWA win the Nobel Peace Prize in 2027?,2028-04-01T03:59:00Z,477.8,24425,0.044,0.0553,1.1,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665427,73160,Will a new country join the Abraham Accords before 2027?,2027-01-01T04:59:00Z,21.9,391954,0.0455,0.0555,1.0,1,1.28,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1116062,145744,Will Trump endorse María Corina Machado for Venezuela president in 2026?,2027-01-01T04:59:00Z,21.9,126417,0.045,0.0549,1.0,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2487276,265531,"US x Cuba economic deal by December 31, 2026?",2027-01-01T04:59:00Z,21.9,36517,0.045,0.0549,1.0,1,-0.28,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2038078,400888,Will Rafael Grossi be the next Secretary-General of the United Nations?,2027-07-01T03:59:00Z,202.8,42943,0.0405,0.0506,1.0,1,1.79,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2243897,478472,"Russia x Ukraine ceasefire agreement by December 31, 2026?",2027-01-01T04:59:00Z,21.9,3923430,0.045,0.0549,1.0,1,0.08,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2824614,634801,Iran charges Hormuz fees by December 31?,2027-01-01T04:59:00Z,21.9,376954,0.043,0.0525,1.0,1,0.02,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4867871,1066485,"Will the next US-Iran senior diplomatic meeting take place in Qatar by December 31, 2026?",2027-01-01T04:59:00Z,21.9,77839,0.0465,0.0567,1.0,1,-5.76,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7003986,1376006,"Next Russia-Ukraine-EU Trilateral Diplomatic Meeting by December 31, 2026?",2027-01-01T04:59:00Z,21.9,74572,0.045,0.0549,1.0,1,-0.14,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2749311,73339,Foreign intervention in Gaza by December 31?,2027-01-01T04:59:00Z,21.9,327052,0.0405,0.0496,0.9,1,1.11,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2382807,81428,"U.S. Embassy in Damascus reopened by December 31, 2026?",2027-01-01T04:59:00Z,21.9,21770,0.0405,0.0496,0.9,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,693519,86333,"Ukraine agrees to limit size of armed forces by December 31, 2026?",2027-01-01T04:59:00Z,21.9,133465,0.042,0.0514,0.9,1,-0.31,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1131482,149904,Will a country leave BRICS in 2026?,2027-01-01T04:59:00Z,21.9,78189,0.041,0.0502,0.9,1,-0.3,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2373847,191960,Will Russia capture Kupiansk-Vuzlovyi by December 31?,2027-01-01T04:59:00Z,21.9,87373,0.0425,0.0519,0.9,1,0.64,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3091051,745229,China x Philippines military clash before 2027?,2027-01-01T04:59:00Z,21.9,781408,0.042,0.0514,0.9,1,1.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3092026,745446,"Will Ukraine re-enter Rodynske by December 31, 2026?",2027-01-01T04:59:00Z,21.9,27789,0.0415,0.0508,0.9,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553891,841086,"Will Kazem Gharibabadi attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,69015,0.0415,0.0507,0.9,1,1.82,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4867865,1066485,"Will no qualifying US-Iran senior diplomatic meeting take place by December 31, 2026?",2027-01-01T04:59:00Z,21.9,297049,0.925,0.9339,0.9,1,-1.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151716,1107820,"Will no next Israeli Minister of Foreign Affairs be appointed by February 28, 2027?",2027-03-01T04:59:00Z,80.9,89648,0.0365,0.0451,0.9,1,-1.18,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665224,73056,"Ukraine signs peace deal with Russia by December 31, 2026?",2027-01-01T04:59:00Z,21.9,3101948,0.034,0.0418,0.8,1,-4.98,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1076686,73191,Will Somaliland join the Abraham Accords before 2027?,2027-01-01T04:59:00Z,21.9,132528,0.0335,0.0412,0.8,1,-1.43,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666819,73951,"U.S. agrees to a new trade deal with ""Canada"" before 2027?",2027-01-01T04:59:00Z,21.9,25379,0.037,0.0454,0.8,1,-0.29,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1176221,73951,"U.S. agrees to a new trade deal with ""Taiwan"" before 2027?",2027-01-01T04:59:00Z,21.9,35867,0.034,0.0418,0.8,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,994859,81607,"Sudan civil war ceasefire by December 31, 2026?",2027-01-01T04:59:00Z,21.9,113324,0.0375,0.046,0.8,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1107582,143669,US strike on Cuba by December 31?,2027-01-01T04:59:00Z,21.9,5668571,0.0355,0.0436,0.8,1,0.18,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1114327,145253,"Delcy Rodríguez out as leader of Venezuela by December 31, 2026?",2027-01-01T04:59:00Z,21.9,205931,0.037,0.0454,0.8,1,-0.49,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1346523,200591,Will Trump try to acquire part of Alberta?,2027-01-01T04:59:00Z,21.9,34833,0.0375,0.046,0.8,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2373974,201492,"Will Russia enter Pokrovskoe by December 31, 2026?",2027-01-01T04:59:00Z,21.9,31634,0.0365,0.0448,0.8,1,-0.31,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1419327,225858,Will Juan Carlos Valencia Gonzalez be arrested in 2026?,2027-01-01T04:59:00Z,21.9,60851,0.0335,0.0412,0.8,1,-0.28,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2373341,531910,"Will Russia capture Kupiansk by December 31, 2026?",2027-01-01T04:59:00Z,21.9,70184,0.0345,0.0424,0.8,1,0.91,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553881,841086,"Will Marco Rubio attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,69712,0.033,0.0405,0.8,1,-0.67,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4188115,959154,Will any aircraft land or take off at Kyiv Boryspil Airport by December 31?,2026-12-31T23:59:00Z,21.6,24240,0.0345,0.0424,0.8,1,1.71,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151671,1107811,"Will no next Israeli Minister of Finance be appointed by February 28, 2027?",2027-03-01T04:59:00Z,80.9,76826,0.034,0.0419,0.8,1,0.47,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6326134,1268577,"Will Melania Trump meet with Putin by December 31, 2026?",2027-01-01T04:59:00Z,21.9,27934,0.037,0.0454,0.8,1,-1.2,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6723101,1320942,"Marco Rubio out as Secretary of State by December 31, 2026?",2027-01-01T04:59:00Z,21.9,474338,0.034,0.0418,0.8,1,1.26,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6831497,1337182,US x Iran Effective Ceasefire by December 31?,2026-12-31T20:29:00Z,21.5,793077,0.931,0.939,0.8,1,1.07,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7029324,1383700,"Strait of Hormuz traffic returns to normal by January 31, 2027?",2027-02-01T04:59:00Z,52.9,75031,0.0355,0.0437,0.8,1,0.22,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666611,73871,Will Trump meet with Aleksandr Lukashenko in 2026?,2027-01-01T04:59:00Z,21.9,46264,0.031,0.0381,0.7,1,-0.48,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,802374,96069,"Pedro Sánchez out as PM of Spain by December 31, 2026?",2027-01-01T04:59:00Z,21.9,684709,0.0305,0.0375,0.7,1,-1.17,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,921660,103613,"Nguesso out as President of the Republic of the Congo by December 31, 2026?",2027-01-01T04:59:00Z,21.9,23048,0.032,0.0393,0.7,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1918981,125790,Ukraine peace referendum scheduled by December 31?,2027-01-01T04:59:00Z,21.9,45233,0.0315,0.0387,0.7,1,-0.49,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1117256,145968,Mahmoud Abbas out as Palestinian President by December 31?,2027-01-01T04:59:00Z,21.9,59334,0.031,0.0381,0.7,1,-0.47,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1131477,149899,Will BRICS add a new member in 2026?,2027-01-01T04:59:00Z,21.9,39066,0.0315,0.0387,0.7,1,-0.27,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1286160,191825,Zhang Youxia sentenced to prison before 2027?,2027-01-01T04:59:00Z,21.9,252154,0.0315,0.0387,0.7,1,0.83,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2758321,279977,"Will Israel launch a ground operation in Iran by December 31, 2026?",2027-01-01T04:59:00Z,21.9,63677,0.0325,0.0399,0.7,1,-0.67,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6367369,711714,Israel x Iran ceasefire continues through December 15?,2026-12-16T04:59:00Z,5.9,2312487,0.9675,0.96,-0.7,1,-0.05,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553898,841086,"Will Nick Stewart attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,62883,0.0325,0.0399,0.7,1,0.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4743423,1051045,Will Saudi airspace be closed by December 31?,2027-01-01T04:59:00Z,21.9,342659,0.032,0.0393,0.7,1,-0.48,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6438436,1161680,US imports Russian diesel by January 31?,2027-02-01T04:59:00Z,52.9,339505,0.0305,0.0374,0.7,1,0.8,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5634653,1179256,Will Iran sabotage undersea internet cables by December 31?,2027-01-01T04:59:00Z,21.9,251880,0.0305,0.0375,0.7,1,0.89,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666596,73871,Will Trump meet with Mohammed bin Salman in 2026?,2027-01-01T04:59:00Z,21.9,95415,0.9485,0.9546,0.6,1,-3.45,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105744,143443,Will Nicolás Maduro be the leader of Venezuela end of 2026?,2027-01-01T04:59:00Z,21.9,5139794,0.9465,0.9528,0.6,1,1.99,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678747,79926,Will Israel strike 4 countries in 2026?,2027-01-01T04:59:00Z,21.9,1544586,0.956,0.9612,0.5,1,0.7,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7485809,711714,Israel x Iran ceasefire continues through December 25?,2026-12-26T04:59:00Z,15.9,88060,0.925,0.9297,0.5,1,-0.65,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1060714,131764,Nothing Ever Happens: 2026,2027-01-01T04:59:00Z,21.9,982511,0.9655,0.9695,0.4,1,0.83,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7485804,711714,Israel x Iran ceasefire continues through December 18?,2026-12-19T04:59:00Z,8.9,90666,0.95,0.9461,-0.4,1,-2.12,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7374009,1373158,"Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",2026-12-16T04:59:00Z,5.9,40817,0.445,0.4482,0.3,1,1.0,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677404,17526,"China x India military clash by December 31, 2026?",2027-01-01T04:59:00Z,21.9,242415,0.0245,0.0245,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2749382,17549,"NATO/EU troops fighting in Ukraine by December 31, 2026?",2027-01-01T04:59:00Z,21.9,161736,0.0295,0.0295,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1323364,17858,"Ukraine recognizes Russian sovereignty over its territory by December 31, 2026?",2027-01-01T04:59:00Z,21.9,110494,0.015,0.015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2261102,18558,"Ukraine election called by December 31, 2026?",2027-01-01T04:59:00Z,21.9,116977,0.018,0.018,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1807912,18571,"Will any country leave NATO by December 31, 2026?",2027-01-01T04:59:00Z,21.9,431635,0.0105,0.0105,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677358,18576,"Ukraine election held by December 31, 2026?",2027-01-01T04:59:00Z,21.9,248805,0.0175,0.0175,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1124834,25410,"US x Russia military clash by December 31, 2026?",2027-01-01T04:59:00Z,21.9,1090648,0.009,0.009,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2749367,25413,"Will Russia invade a NATO country by December 31, 2026?",2027-01-01T04:59:00Z,21.9,606619,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677273,25815,"Israel and Syria normalize relations by December 31, 2026?",2027-01-01T04:59:00Z,21.9,708848,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1007579,25827,"Will Russia capture Sumy by March 31, 2027?",2027-04-01T03:59:00Z,111.8,478840,0.0175,0.0175,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,559651,30828,Xi Jinping out before 2027?,2027-01-01T04:59:00Z,21.9,18495534,0.0045,0.0045,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,560317,31195,"Putin out as President of Russia by December 31, 2026?",2027-01-01T04:59:00Z,21.9,29610904,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1397270,33647,"Will Russia capture Lyman by December 31, 2026?",2027-01-01T04:59:00Z,21.9,629033,0.016,0.016,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1939065,33685,Will Israel annex any territory by December 31?,2027-01-01T04:59:00Z,21.9,99265,0.02,0.02,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,567621,34044,Will China invade Taiwan by end of 2026?,2027-01-01T04:59:00Z,21.9,48525523,0.006,0.006,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,567688,34051,Netanyahu out by end of 2026?,2027-01-01T04:59:00Z,21.9,3896255,0.977,0.977,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6254929,34051,"Netanyahu out by March 31, 2027?",2027-04-01T03:59:00Z,111.8,129810,0.984,0.984,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6254930,34051,"Netanyahu out by June 30, 2027?",2027-07-01T03:59:00Z,202.8,345968,0.981,0.981,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7472924,34051,"Netanyahu out by December 20, 2026?",2026-12-21T04:59:00Z,10.9,69064,0.973,0.973,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,567689,34052,Zelenskyy out as Ukraine president by end of 2026?,2027-01-01T04:59:00Z,21.9,4217087,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,567690,34053,"Erdoğan out by December 31, 2026?",2027-01-01T04:59:00Z,21.9,678767,0.007,0.007,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2747434,34889,Will Hamas agree to disarm by December 31?,2027-01-01T04:59:00Z,21.9,1871685,0.03,0.03,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1107737,42365,"Will the U.S. invade Venezuela by December 31, 2026?",2027-01-01T04:59:00Z,21.9,305409,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2374271,48978,"Will Ukraine recapture Crimean territory by December 31, 2026?",2027-01-01T04:59:00Z,21.9,3905056,0.012,0.012,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1642010,61890,Will Israel launch a major ground offensive in Gaza by December 31?,2027-01-01T04:59:00Z,21.9,155963,0.019,0.019,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,663583,72347,Will the Iranian regime fall before 2027?,2027-01-01T04:59:00Z,21.9,32565465,0.01,0.01,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2373817,72352,Will Russia capture all of Kupiansk by December 31?,2027-01-01T04:59:00Z,21.9,151073,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665218,73050,Israel and Saudi Arabia normalize relations before 2027?,2027-01-01T04:59:00Z,21.9,475183,0.0265,0.0265,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1323083,73059,Will Hezbollah disarm by December 31?,2027-01-01T04:59:00Z,21.9,2094122,0.0165,0.0165,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665243,73070,NATO article 5 before 2027?,2027-01-01T04:59:00Z,21.9,333541,0.0225,0.0225,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665246,73073,Yoon out of custody before 2027?,2027-01-01T04:59:00Z,21.9,281256,0.0185,0.0185,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665258,73078,Will China unban Bitcoin by 2027?,2027-01-01T04:59:00Z,21.9,1147159,0.0095,0.0095,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2002700,73079,Will Donald Trump visit Lebanon in 2026?,2027-01-01T04:59:00Z,21.9,32942,0.0095,0.0095,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665260,73079,Will Donald Trump visit Israel in 2026?,2027-01-01T04:59:00Z,21.9,40249,0.0185,0.0185,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665264,73079,Will Donald Trump visit Japan in 2026?,2027-01-01T04:59:00Z,21.9,31718,0.026,0.026,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665265,73079,Will Donald Trump visit Germany in 2026?,2027-01-01T04:59:00Z,21.9,25051,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665270,73079,Will Donald Trump visit Taiwan in 2026?,2027-01-01T04:59:00Z,21.9,90813,0.008,0.008,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665272,73079,Will Donald Trump visit Italy in 2026?,2027-01-01T04:59:00Z,21.9,31720,0.0235,0.0235,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1175411,73079,Will Donald Trump visit North Korea in 2026?,2027-01-01T04:59:00Z,21.9,73876,0.0095,0.0095,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665317,73105,Will Trump sell 1-100 Gold Cards in 2026?,2026-12-31T23:59:00Z,21.6,22974,0.9835,0.9835,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665318,73105,Will Trump sell 101-1k Gold Cards in 2026?,2026-12-31T23:59:00Z,21.6,42982,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665322,73105,Will Trump sell 10k-25k Gold Cards in 2026?,2026-12-31T23:59:00Z,21.6,120001,0.0025,0.0025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665324,73105,Will Trump sell over 100k Gold Cards in 2026?,2026-12-31T23:59:00Z,21.6,28707,0.002,0.002,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665326,73107,Will the US recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,33000,0.008,0.008,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665327,73107,Will Italy recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,33534,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665328,73107,Will The Netherlands recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,67263,0.017,0.017,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665329,73107,Will Japan recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,53036,0.017,0.017,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665330,73107,Will Germany recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,131270,0.0295,0.0295,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665331,73107,Will Belgium recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,84122,0.016,0.016,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665332,73107,Will Finland recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,40339,0.022,0.022,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665333,73107,Will Austria recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,173699,0.024,0.024,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665334,73107,Will Greece recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,47290,0.0235,0.0235,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665335,73107,Will New Zealand recognize Palestine before 2027?,2027-01-01T04:59:00Z,21.9,126517,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665353,73113,"Ukraine agrees not to join NATO by December 31, 2026?",2027-01-01T04:59:00Z,21.9,202042,0.0175,0.0175,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665373,73129,"U.S. recognizes Russian sovereignty over Crimea by December 31, 2026?",2027-01-01T04:59:00Z,21.9,82475,0.007,0.007,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665374,73130,Will the U.S. invade Iran before 2027?,2027-01-01T04:59:00Z,21.9,83331113,0.028,0.028,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665410,73146,"Will Ukraine agree to give up the rest of Donbas by December 31, 2026?",2027-01-01T04:59:00Z,21.9,162257,0.0205,0.0205,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665414,73147,Israel and Lebanon normalize relations before 2027?,2027-01-01T04:59:00Z,21.9,255884,0.0035,0.0035,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665419,73152,Milei out as President of Argentina before 2027?,2027-01-01T04:59:00Z,21.9,174505,0.0045,0.0045,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2676288,73182,Will Russia capture Sloviansk by December 31?,2027-01-01T04:59:00Z,21.9,131964,0.015,0.015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665459,73183,Will North Korea invade South Korea before 2027?,2027-01-01T04:59:00Z,21.9,498181,0.007,0.007,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665464,73185,"Kim Jong Un out as Supreme Leader of North Korea by December 31, 2026?",2027-01-01T04:59:00Z,21.9,883022,0.008,0.008,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2371882,73191,Will Turkey join the Abraham Accords before 2027?,2027-01-01T04:59:00Z,21.9,491301,0.018,0.018,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665470,73191,Will Oman join the Abraham Accords before 2027?,2027-01-01T04:59:00Z,21.9,191641,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665471,73191,Will Kuwait join the Abraham Accords before 2027?,2027-01-01T04:59:00Z,21.9,100041,0.0135,0.0135,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665472,73191,Will Syria join the Abraham Accords before 2027?,2027-01-01T04:59:00Z,21.9,171543,0.0245,0.0245,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665473,73191,Will Lebanon join the Abraham Accords before 2027?,2027-01-01T04:59:00Z,21.9,100928,0.0105,0.0105,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665474,73191,Will Saudi Arabia join the Abraham Accords before 2027?,2027-01-01T04:59:00Z,21.9,497233,0.0165,0.0165,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665475,73191,Will Azerbaijan join the Abraham Accords before 2027?,2027-01-01T04:59:00Z,21.9,204522,0.0095,0.0095,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665480,73196,Will US withdraw from NATO before 2027?,2027-01-01T04:59:00Z,21.9,1390058,0.013,0.013,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665484,73200,Israel x Turkey military clash before 2027?,2027-01-01T04:59:00Z,21.9,632400,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665495,73211,Ukraine joins NATO before 2027?,2027-01-01T04:59:00Z,21.9,1273776,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665514,73224,"Nord Stream pipeline turned on by December 31, 2026?",2027-01-01T04:59:00Z,21.9,166805,0.0195,0.0195,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665515,73225,Will Israel annex West Bank territory before 2027?,2027-01-01T04:59:00Z,21.9,93652,0.024,0.024,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665521,73227,Iran nuclear test before 2027?,2027-01-01T04:59:00Z,21.9,332733,0.0095,0.0095,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665727,73330,Will Iran withdraw from the NPT before 2027?,2027-01-01T04:59:00Z,21.9,695093,0.0285,0.0285,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,665738,73341,"Ahmed al-Sharaa out as leader of Syria by December 31, 2026?",2027-01-01T04:59:00Z,21.9,73767,0.0285,0.0285,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666585,73866,Will Trump deport 700-800k people?,2027-03-01T04:59:00Z,80.9,42567,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666593,73871,Will Trump meet with Kim Jong Un in 2026?,2027-01-01T04:59:00Z,21.9,469703,0.0105,0.0105,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666599,73871,Will Trump meet with Lai Ching-te in 2026?,2027-01-01T04:59:00Z,21.9,45994,0.012,0.012,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666603,73871,Will Trump meet with Jair Bolsonaro in 2026?,2027-01-01T04:59:00Z,21.9,84534,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666604,73871,Will Trump meet with Yoon Suk Yeol in 2026?,2027-01-01T04:59:00Z,21.9,107951,0.0045,0.0045,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666606,73871,Will Trump meet with iShowSpeed in 2026?,2027-01-01T04:59:00Z,21.9,35308,0.008,0.008,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666610,73871,Will Trump meet with Pope Leo XIV in 2026?,2027-01-01T04:59:00Z,21.9,40773,0.0165,0.0165,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,688427,73871,Will Trump meet with Nick Fuentes in 2026?,2027-01-01T04:59:00Z,21.9,97368,0.016,0.016,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1795597,73921,Will the U.S. test a nuclear weapon by December 31 2026?,2027-01-01T04:59:00Z,21.9,90824,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1796381,73923,Will Russia test a nuclear weapon by December 31 2026?,2027-01-01T04:59:00Z,21.9,146364,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666818,73951,"U.S. agrees to a new trade deal with ""India"" before 2027?",2027-01-01T04:59:00Z,21.9,82731,0.0245,0.0245,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666823,73951,"U.S. agrees to a new trade deal with ""Argentina"" before 2027?",2027-01-01T04:59:00Z,21.9,23281,0.007,0.007,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666827,73951,"U.S. agrees to a new trade deal with ""South Korea"" before 2027?",2027-01-01T04:59:00Z,21.9,62096,0.0055,0.0055,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666829,73951,"U.S. agrees to a new trade deal with ""Pakistan"" before 2027?",2027-01-01T04:59:00Z,21.9,106496,0.0045,0.0045,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,666861,73969,Trump out as President before 2027?,2027-01-01T04:59:00Z,21.9,16412141,0.0065,0.0065,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667076,74056,Will Zelenskyy and Putin meet next in Turkey before 2027?,2027-01-01T04:59:00Z,21.9,368058,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667077,74056,Will Zelenskyy and Putin meet next in Russia before 2027?,2027-01-01T04:59:00Z,21.9,348013,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667078,74056,Will Zelenskyy and Putin meet next in Italy / Vatican before 2027?,2027-01-01T04:59:00Z,21.9,174125,0.002,0.002,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667079,74056,Will Zelenskyy and Putin meet next in Ukraine before 2027?,2027-01-01T04:59:00Z,21.9,273041,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667080,74056,Will Zelenskyy and Putin meet next in China before 2027?,2027-01-01T04:59:00Z,21.9,212256,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667081,74056,Will Zelenskyy and Putin meet next in Qatar / UAE before 2027?,2027-01-01T04:59:00Z,21.9,584654,0.0025,0.0025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667082,74056,Will Zelenskyy and Putin meet next in Saudi Arabia before 2027?,2027-01-01T04:59:00Z,21.9,255101,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667083,74056,Will Zelenskyy and Putin meet next in US before 2027?,2027-01-01T04:59:00Z,21.9,630851,0.0045,0.0045,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667084,74056,Will Zelenskyy and Putin meet next in Hungary before 2027?,2027-01-01T04:59:00Z,21.9,165833,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667085,74056,Will Zelenskyy  and Putin meet next in Belarus before 2027?,2027-01-01T04:59:00Z,21.9,424472,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667086,74056,Will Zelenskyy and Putin not meet before 2027?,2027-01-01T04:59:00Z,21.9,611785,0.992,0.992,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667088,74056,Will Zelenskyy and Putin meet next in Switzerland before 2027?,2027-01-01T04:59:00Z,21.9,301979,0.002,0.002,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667089,74056,Will Zelenskyy and Putin meet next in India before 2027?,2027-01-01T04:59:00Z,21.9,277462,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,667091,74056,Will Zelenskyy and Putin meet next in Kazakhstan before 2027?,2027-01-01T04:59:00Z,21.9,194829,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668328,74788,Will Umaro Sissoco Embaló win the 2025 Guinea-Bissau presidential election?,2025-11-24T04:59:00Z,-381.1,95737,0.041,0.041,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668333,74788,Will Fernando Dias da Costa win the 2025 Guinea-Bissau presidential election?,2025-11-24T04:59:00Z,-381.1,62403,0.011,0.011,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668336,74788,Will Siga Batista win the 2025 Guinea-Bissau presidential election?,2025-11-24T04:59:00Z,-381.1,27736,0.0205,0.0205,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668337,74788,Will José Mário Vaz win the 2025 Guinea-Bissau presidential election?,2025-11-24T04:59:00Z,-381.1,23210,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668339,74788,Will Gabriel Fernando Indi win the 2025 Guinea-Bissau presidential election?,2025-11-24T04:59:00Z,-381.1,21694,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668681,74940,Will FREPASNA win the most seats in the 2025 Guinea-Bissau National People’s Assembly election?,2025-11-24T04:59:00Z,-381.1,27352,0.024,0.024,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668682,74940,Will PS win the most seats in the 2025 Guinea-Bissau National People’s Assembly election?,2025-11-24T04:59:00Z,-381.1,26876,0.0325,0.0325,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668683,74940,Will PT win the most seats in the 2025 Guinea-Bissau National People’s Assembly election?,2025-11-24T04:59:00Z,-381.1,23540,0.0325,0.0325,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668684,74940,Will MUNDO-GB  win the most seats in the 2025 Guinea-Bissau National People’s Assembly election?,2025-11-24T04:59:00Z,-381.1,23176,0.0025,0.0025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,668685,74940,Will Platforma Reupblicana “Nô Kumpu Guiné” win the most seats in the 2025 Guinea-Bissau National People’s Assembly election?,2025-11-24T04:59:00Z,-381.1,49882,0.034,0.034,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677315,79192,"Israel and Indonesia normalize relations by December 31, 2026?",2027-01-01T04:59:00Z,21.9,538493,0.0165,0.0165,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677367,79214,China coup attempt before 2027?,2027-01-01T04:59:00Z,21.9,172475,0.0095,0.0095,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677375,79215,Will Russia rejoin the G7 before 2027?,2027-01-01T04:59:00Z,21.9,56212,0.0085,0.0085,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677394,79221,"Modi out by December 31, 2026?",2027-01-01T04:59:00Z,21.9,553207,0.006,0.006,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677396,79222,Iran Nuke before 2027?,2027-01-01T04:59:00Z,21.9,1674915,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677403,79228,"US recognizes Russian sovereignty over Ukraine by December 31, 2026?",2027-01-01T04:59:00Z,21.9,194513,0.0215,0.0215,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,677407,79230,China x Taiwan military clash before 2027?,2027-01-01T04:59:00Z,21.9,3611279,0.016,0.016,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678748,79926,Will Israel strike 5 countries in 2026?,2027-01-01T04:59:00Z,21.9,555136,0.0295,0.0295,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678749,79926,Will Israel strike 6 countries in 2026?,2027-01-01T04:59:00Z,21.9,654422,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678750,79926,Will Israel strike 7 countries in 2026?,2027-01-01T04:59:00Z,21.9,622082,0.004,0.004,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678751,79926,Will Israel strike 8 countries in 2026?,2027-01-01T04:59:00Z,21.9,533929,0.004,0.004,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678752,79926,Will Israel strike 9 countries in 2026?,2027-01-01T04:59:00Z,21.9,241318,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678753,79926,Will Israel strike 10 countries in 2026?,2027-01-01T04:59:00Z,21.9,405443,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678754,79926,Will Israel strike 11 countries in 2026?,2027-01-01T04:59:00Z,21.9,145449,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678755,79926,Will Israel strike 12 countries in 2026?,2027-01-01T04:59:00Z,21.9,240553,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678756,79926,Will Israel strike 13 countries in 2026?,2027-01-01T04:59:00Z,21.9,359016,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678757,79926,Will Israel strike 14 countries in 2026?,2027-01-01T04:59:00Z,21.9,195777,0.002,0.002,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678758,79926,Will Israel strike 15 or more countries in 2026?,2027-01-01T04:59:00Z,21.9,207807,0.003,0.003,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678779,79932,Will the US strike 10 countries in 2026?,2027-01-01T04:59:00Z,21.9,35713,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678780,79932,Will the US strike 11 countries in 2026?,2027-01-01T04:59:00Z,21.9,31917,0.0035,0.0035,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678781,79932,Will the US strike 12 countries in 2026?,2027-01-01T04:59:00Z,21.9,51571,0.0045,0.0045,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678782,79932,Will the US strike 13 countries in 2026?,2027-01-01T04:59:00Z,21.9,105659,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678783,79932,Will the US strike 14 countries in 2026?,2027-01-01T04:59:00Z,21.9,155413,0.002,0.002,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678784,79932,Will the US strike 15 or more countries in 2026?,2027-01-01T04:59:00Z,21.9,133789,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,678825,79953,Will a US ally get a nuke before 2027?,2027-01-01T04:59:00Z,21.9,216525,0.013,0.013,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,681144,80824,Will Ukraine agree to cede territory to Russia before 2027?,2027-01-01T04:59:00Z,21.9,852495,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,681313,80885,US takes Panama Canal before 2027?,2027-01-01T04:59:00Z,21.9,203140,0.0085,0.0085,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682705,81557,Will Benjamin Netanyahu be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,40625664,0.0185,0.0185,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682706,81557,Will Naftali Bennett be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,7108774,0.003,0.003,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682707,81557,Will Yair Lapid be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,2292603,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682708,81557,Will Gadi Eizenkot be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,15042883,0.977,0.977,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682709,81557,Will Benny Gantz be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,2635748,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682710,81557,Will Avigdor Lieberman be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,7172058,0.005,0.005,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682711,81557,Will Yossi Cohen be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,4789998,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682712,81557,Will Yair Golan be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,3249841,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682713,81557,Will Itamar Ben Gvir be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,2361234,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682714,81557,Will Gideon Sa’ar be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,2774279,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682715,81557,Will Yariv Levin be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,2149444,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682716,81557,Will Moshe Feiglin be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,2659150,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682717,81557,Will Ayelet Shaked be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,2144654,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682718,81557,Will Yoaz Hendel be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,1819583,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682719,81557,Will Israel Katz be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,1988028,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682720,81557,Will Nir Barkat be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,1972821,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682721,81557,Will Amir Ohana be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,3501605,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682722,81557,Will Gilad Erdan be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,897224,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682723,81557,Will Ofer Winter be the next Prime Minister of Israel?,2026-10-28T03:59:00Z,-43.2,698046,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682724,81557,Will Aviv Kohavi be the next Prime Minister of Israel?,2026-10-27T23:59:00Z,-43.4,231412,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682725,81557,Will Daniel Hagari be the next Prime Minister of Israel?,2026-10-27T23:59:00Z,-43.4,175532,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,682726,81557,Will Eli Cohen be the next Prime Minister of Israel?,2026-10-27T23:59:00Z,-43.4,278963,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,687642,83798,China x Japan military clash before 2027?,2027-01-01T04:59:00Z,21.9,1565876,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,694027,86472,Russia x Ukraine Peace Combo,2027-01-01T04:59:00Z,21.9,696784,0.0055,0.0055,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1301527,89468,Will Zelenskyy talk to Putin by December 31?,2027-01-01T04:59:00Z,21.9,282093,0.017,0.017,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,814612,96786,Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?,2026-11-29T04:59:00Z,-11.1,888502,0.952,0.952,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,814613,96786,Will the Democratic Progressive Party (DPP) win the most head of local government elections in the 2026 Taiwan local elections?,2026-11-29T04:59:00Z,-11.1,710389,0.0475,0.0475,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,814614,96786,Will the Taiwan People’s Party (TPP) win the most head of local government elections in the 2026 Taiwan local elections?,2026-11-29T04:59:00Z,-11.1,89046,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,891408,99600,EU dissolves before 2027?,2027-01-01T04:59:00Z,21.9,199304,0.0065,0.0065,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,891579,99601,Any country withdraws from EU before 2027?,2027-01-01T04:59:00Z,21.9,192574,0.0055,0.0055,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,921661,103614,"Tshisekedi out as President of the DRC by December 31, 2026?",2027-01-01T04:59:00Z,21.9,21736,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,950123,106938,"Trump, Putin, and Zelensky seen together before 2027?",2027-01-01T04:59:00Z,21.9,113642,0.0185,0.0185,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,950145,106940,"Trump, Putin, and Zelensky meet together before 2027?",2027-01-01T04:59:00Z,21.9,76892,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2749485,117601,Greece x Turkey military engagement by December 31?,2027-01-01T04:59:00Z,21.9,62063,0.021,0.021,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1124829,129474,EU/NATO country announces peacekeeping force in Ukraine by December 31?,2027-01-01T04:59:00Z,21.9,66852,0.015,0.015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2439087,129818,"European country agrees to give Ukraine security guarantee by December 31, 2026?",2027-01-01T04:59:00Z,21.9,101929,0.0135,0.0135,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2676310,131195,"Ukraine coup attempt by December 31, 2026?",2027-01-01T04:59:00Z,21.9,163992,0.02,0.02,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1059730,131563,"Ukraine peace referendum passed by December 31, 2026?",2027-01-01T04:59:00Z,21.9,81021,0.01,0.01,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2676528,131611,"Will Russia capture all of Stepnohirsk by December 31, 2026?",2027-01-01T04:59:00Z,21.9,30959,0.021,0.021,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1394086,139507,Will Reza Pahlavi enter Iran by December 31?,2027-01-01T04:59:00Z,21.9,2925366,0.01,0.01,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2246417,139550,"Will Russia capture all of Donetsk Oblast by December 31, 2026?",2027-01-01T04:59:00Z,21.9,232053,0.0105,0.0105,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1097263,140724,"Nicolás Maduro released from custody by December 31, 2026?",2027-01-01T04:59:00Z,21.9,359150,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1097262,140725,"Cilia Flores released from custody by December 31, 2026?",2027-01-01T04:59:00Z,21.9,355925,0.03,0.03,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1098290,141230,Will Nicolás Maduro be sentenced to between 20 and 40 years in prison?,2027-12-31T00:00:00Z,385.6,66381,0.02,0.02,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1100291,141617,Will Venezuela become 51st state?,2027-01-01T04:59:00Z,21.9,406300,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105740,143443,Will Edmundo González be the leader of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,1739641,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105741,143443,Will María Corina Machado be the leader of Venezuela end of 2026?,2027-01-01T04:59:00Z,21.9,1884149,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105743,143443,Will Diosdado Cabello Rondón be the leader of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,2170300,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105745,143443,Will Dinorah Figuera be the leader of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,3111844,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105746,143443,Will Donald Trump be the leader of Venezuela end of 2026?,2027-01-01T04:59:00Z,21.9,1152787,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105747,143443,Will Vladimir Padrino López be the leader of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,891329,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105748,143443,Will Marco Rubio be the leader of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,1841484,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105749,143443,Will Jorge Rodríguez be the leader of Venezuela end of 2026?,2027-01-01T04:59:00Z,21.9,1302926,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105750,143443,Will Pete Hegseth be the leader of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,9776215,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105751,143443,Will Evan Pettus be the leader of Venezuela end of 2026?,2027-01-01T04:59:00Z,21.9,5680641,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105752,143443,Will Frank Donovan be the leader of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,26007900,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105753,143443,Will Dan Caine be the leader of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,4154269,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105754,143443,Will Richard Grenell be the leader of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,32814965,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1105755,143443,Will there be no head of state of Venezuela end of 2026?,2026-12-31T00:00:00Z,20.6,2057000,0.0025,0.0025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1117222,143567,Miguel Díaz-Canel out as leader of Cuba by December 31?,2027-01-01T04:59:00Z,21.9,869151,0.016,0.016,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1107381,143642,US strike on Mexico by December 31?,2027-01-01T04:59:00Z,21.9,796657,0.01,0.01,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1107878,143691,Will the U.S. invade Cuba in 2026?,2027-01-01T04:59:00Z,21.9,3916719,0.018,0.018,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1108137,143723,Will the U.S. invade a Latin American country in 2026?,2027-01-01T04:59:00Z,21.9,303282,0.0215,0.0215,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1115288,145523,US recognizes Reza Pahlavi as leader of Iran in 2026?,2027-01-01T04:59:00Z,21.9,705831,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1115301,145536,Will the U.S. invade Greenland in 2026?,2027-01-01T04:59:00Z,21.9,1489028,0.0095,0.0095,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1115638,145610,Will the US capture another world leader in 2026?,2027-01-01T04:59:00Z,21.9,94517,0.01,0.01,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1116581,145864,Will the U.S. invade Colombia in 2026?,2027-01-01T04:59:00Z,21.9,158015,0.0105,0.0105,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1116981,145925,Will the U.S. invade Mexico in 2026?,2027-01-01T04:59:00Z,21.9,268573,0.007,0.007,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1122051,147048,Will US annex any territory in 2026?,2027-01-01T04:59:00Z,21.9,158804,0.026,0.026,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2747387,147609,"Iran coup attempt by December 31, 2026?",2027-01-01T04:59:00Z,21.9,242151,0.016,0.016,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1795911,147773,Will Trump visit Greenland by December 31?,2027-01-01T04:59:00Z,21.9,104216,0.0295,0.0295,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1124797,147877,NATO dissolves before 2027?,2027-01-01T04:59:00Z,21.9,129179,0.0165,0.0165,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1126504,148292,Will the US acquire part of Greenland in 2026?,2027-01-01T04:59:00Z,21.9,11120405,0.0105,0.0105,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1131161,149803,"Lai Ching-te out as President of Taiwan by December 31, 2026?",2027-01-01T04:59:00Z,21.9,112430,0.0055,0.0055,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1138909,151749,Masoud Pezeshkian out by December 31?,2027-01-01T04:59:00Z,21.9,254857,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1170144,160366,"Will the US officially declare war on Iran by December 31, 2026?",2027-01-01T04:59:00Z,21.9,1019165,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1170831,160520,Will Greenland vote for independence in 2026?,2027-01-01T04:59:00Z,21.9,52710,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1171825,160712,"Taiwanese Premier Cho Jung-tai out by December 31, 2026?",2027-01-01T04:59:00Z,21.9,21713,0.0295,0.0295,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1179940,162592,US x China Military clash before 2027?,2027-01-01T04:59:00Z,21.9,240061,0.011,0.011,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1183503,164027,US x Denmark Military clash before 2027?,2027-01-01T04:59:00Z,21.9,81772,0.018,0.018,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1183736,164114,"Kadyrov out as Head of the Chechen Republic by December 31, 2026?",2027-01-01T04:59:00Z,21.9,86845,0.015,0.015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1184343,164250,Will NATO countries clash with each other before 2027?,2027-01-01T04:59:00Z,21.9,67708,0.0085,0.0085,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1194695,166793,Will Russia invade another country in 2026?,2027-01-01T04:59:00Z,21.9,888793,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1198966,168384,Von der Leyen out as European Commission President in 2026?,2027-01-01T04:59:00Z,21.9,45541,0.0225,0.0225,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2677096,191885,"Will Russia capture Havrylivka by December 31, 2026?",2027-01-01T04:59:00Z,21.9,30710,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1294693,192820,Will Xi Jinping purge Cai Qi in 2026?,2027-01-01T04:59:00Z,21.9,72141,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1294697,192820,Will Xi Jinping purge Ding Xuexiang in 2026?,2027-01-01T04:59:00Z,21.9,31116,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1294698,192820,Will Xi Jinping purge Li Xi in 2026?,2027-01-01T04:59:00Z,21.9,36991,0.0165,0.0165,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1294699,192820,Will Xi Jinping purge Zhang Shengmin in 2026?,2027-01-01T04:59:00Z,21.9,36354,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1294700,192820,Will Xi Jinping purge Dong Jun in 2026?,2027-01-01T04:59:00Z,21.9,55967,0.0205,0.0205,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1301533,193914,U.S. recognizes Machado as leader of Venezuela by December 31?,2027-01-01T04:59:00Z,21.9,203594,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2373818,194051,"Will Russia capture all of Ternuvate by December 31, 2026?",2027-01-01T04:59:00Z,21.9,35962,0.0295,0.0295,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2677097,198771,Will Russia capture all of Drobysheve by December 31?,2027-01-01T04:59:00Z,21.9,98680,0.0285,0.0285,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1345724,200480,Will Alberta join the US? ,2027-01-01T04:59:00Z,21.9,2200556,0.004,0.004,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1397281,216716,"Will Russia capture all of Kostyantynivka by December 31, 2026?",2027-01-01T04:59:00Z,21.9,1209745,0.023,0.023,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1397291,216725,"Will Russia capture all of Lyman by December 31, 2026?",2027-01-01T04:59:00Z,21.9,299260,0.0195,0.0195,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1419332,225858,Will Juan Reyes Mejía González be arrested in 2026?,2027-01-01T04:59:00Z,21.9,40190,0.0215,0.0215,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469734,237598,Will there be no Head of State in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,1238690,0.0135,0.0135,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469735,237598,Will Muhammad Mirbaqiri be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,515003,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469736,237598,Will Sadegh Larijani be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,632292,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469737,237598,Will Mojtaba Khamenei be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,7445033,0.9705,0.9705,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469738,237598,Will Hassan Khomeini be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,1488235,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469739,237598,Will Reza Pahlavi be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,771958,0.0055,0.0055,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469740,237598,Will Hassan Shariatmadari be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,3187197,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469741,237598,Will Maryam Rajavi be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,920199,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469742,237598,Will Massoud Rajavi be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,442332,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469743,237598,Will Seyed Hossein Mousavian be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,3724699,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469744,237598,Will Reza Pirzadeh be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,193358,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469745,237598,Will Navid Shomali be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,268773,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469746,237598,Will Mustafa Hijri be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,245702,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469747,237598,Will Ali Motahari be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,876356,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469748,237598,Will Gholam-Ali Haddad-Adel be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,477026,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469749,237598,Will Mostafa Pourmohammadi be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,3404837,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469750,237598,Will Sadegh Mahsouli be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,281829,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469751,237598,Will Masoud Pezeshkian be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,1084578,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469752,237598,Will Saeed Jalili be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,439013,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469753,237598,Will Hassan Rouhani be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,980282,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469754,237598,Will Mahmoud Ahmadinejad be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,1144846,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469755,237598,Will Mohammad Khatami be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,5246164,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469758,237598,Will Alireza Arafi be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,2390690,0.0085,0.0085,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469760,237598,Will Abbas Araghchi be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,871436,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469761,237598,Will Ahmad Vahidi be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,825678,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469762,237598,Will Mohsen Araki be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,342457,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469763,237598,Will Nasir Hosseini be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,306802,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469764,237598,Will Ahmad Hosseini Khorasani be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,340119,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469765,237598,Will Ali Asghar Hejazi be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,399238,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1469766,237598,Will Mohammad-Bagher Ghalibaf be head of state in Iran end of 2026?,2027-01-01T04:59:00Z,21.9,964953,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1472548,238279,Will Reza Pahlavi lead Iran in 2026?,2027-01-01T04:59:00Z,21.9,11955026,0.0065,0.0065,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1477848,239804,Will the US reopen its embassy in Iran in 2026?,2027-01-01T04:59:00Z,21.9,167570,0.0105,0.0105,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1896800,246193,"Hamad bin Isa Al Khalifa out as leader of Bahrain by December 31, 2026?",2027-01-01T04:59:00Z,21.9,116188,0.03,0.03,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1503873,246821,Edi Rama out as Albania PM in 2026?,2027-01-01T04:59:00Z,21.9,348380,0.028,0.028,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1508916,248268,Will Israel reopen its embassy in Iran in 2026?,2027-01-01T04:59:00Z,21.9,200152,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1535973,255195,"Iran leadership change by December 31, 2026?",2027-01-01T04:59:00Z,21.9,7035172,0.027,0.027,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2771185,257462,Mojtaba Khamenei seen in public by December 31?,2027-01-01T04:59:00Z,21.9,946952,0.025,0.025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1553591,259355,"Cuban regime falls by December 31, 2026?",2027-01-01T04:59:00Z,21.9,1901632,0.0255,0.0255,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2749366,259462,Will Trump talk to Mojtaba Khamenei by December 31?,2027-01-01T04:59:00Z,21.9,128168,0.0175,0.0175,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1568406,263304,US military draft authorized in 2026?,2027-01-01T04:59:00Z,21.9,568505,0.008,0.008,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3215073,267102,Kharg Island no longer under Iranian control by December 31?,2027-01-01T04:59:00Z,21.9,1940743,0.01,0.01,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2853074,276527,Bab el-Mandeb Strait effectively closed by December 31?,2027-01-01T04:59:00Z,21.9,2442456,0.027,0.027,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1633103,281040,Will Iran legalize gay marriage?,2027-01-01T04:59:00Z,21.9,90230,0.007,0.007,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1651336,286493,Joseph Aoun out as President of Lebanon by December 31?,2027-01-01T04:59:00Z,21.9,34777,0.026,0.026,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2677132,300534,Will Russia capture Serhiivka by December 31?,2027-01-01T04:59:00Z,21.9,47026,0.0205,0.0205,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1709755,304701,"Will Mohammed bin Salman cease to be the de facto leader of Saudi Arabia by December 31, 2026?",2027-01-01T04:59:00Z,21.9,464531,0.012,0.012,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1731346,310530,"Iran agrees to surrender enriched uranium stockpile by December 31, 2026?",2027-01-01T04:59:00Z,21.9,2686362,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1796138,326475, Iran agrees to end enrichment of uranium by December 31?,2027-01-01T04:59:00Z,21.9,2263084,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,1797426,326822,Will any country expel a U.S. ambassador by December 31?,2027-01-01T04:59:00Z,21.9,34048,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2006983,329654,US obtains Iranian enriched uranium by December 31?,2027-01-01T04:59:00Z,21.9,2780084,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2374237,354517,Will Ukraine re-enter Myrnohrad by December 31?,2027-01-01T04:59:00Z,21.9,122858,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2641019,386812,"Israel withdraws from Lebanon by December 31, 2026?",2027-01-01T04:59:00Z,21.9,291253,0.01,0.01,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2038080,400888,Will Macky Sall be the next Secretary-General of the United Nations?,2027-07-01T03:59:00Z,202.8,131951,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2105920,427650,UAE x Saudi Arabia sever diplomatic relations in 2026?,2026-12-31T19:59:00Z,21.5,131379,0.025,0.025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2105921,427651,UAE x Qatar sever diplomatic relations in 2026?,2026-12-31T19:59:00Z,21.5,372451,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2105977,427694,Will another country leave OPEC in 2026?,2026-12-31T19:59:00Z,21.5,227523,0.0215,0.0215,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2106193,427746,Will UAE leave the Gulf Cooperation Council  in 2026?,2026-12-31T19:59:00Z,21.5,103282,0.019,0.019,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2106368,427800,OPEC dissolves in 2026?,2027-01-01T04:59:00Z,21.9,43084,0.0165,0.0165,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2747379,431776,U.S. evacuates Beirut Embassy by December 31?,2027-01-01T04:59:00Z,21.9,29951,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2749488,431801,Will Trump visit North Korea by December 31?,2027-01-01T04:59:00Z,21.9,143080,0.007,0.007,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2125426,434672,"Will Russia capture Prymorske by December 31, 2026?",2027-01-01T04:59:00Z,21.9,61347,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2126461,435099,Will Crude Oil reach a new all-time high by December 31?,2027-01-01T04:59:00Z,21.9,3569852,0.0095,0.0095,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2126490,435121,KRG declares independence from Iraq by December 31?,2027-01-01T04:59:00Z,21.9,274654,0.013,0.013,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2176270,455875,Strait of Hormuz traffic returns to normal by December 31?,2027-01-01T04:59:00Z,21.9,18829965,0.009,0.009,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2232190,474389,"Will Russia enter Sloviansk by December 31, 2026?",2027-01-01T04:59:00Z,21.9,211763,0.012,0.012,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2232191,474389,"Will Russia enter Sumy by December 31, 2026?",2027-01-01T04:59:00Z,21.9,94231,0.007,0.007,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2232194,474389,"Will Russia enter Kramatorsk by December 31, 2026?",2027-01-01T04:59:00Z,21.9,325241,0.025,0.025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2232195,474389,"Will Russia enter Kharkiv by December 31, 2026?",2027-01-01T04:59:00Z,21.9,131039,0.012,0.012,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2232196,474389,"Will Russia enter Kherson by December 31, 2026?",2027-01-01T04:59:00Z,21.9,24995,0.0085,0.0085,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2232197,474389,"Will Russia enter Zaporizhia by December 31, 2026?",2027-01-01T04:59:00Z,21.9,235884,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2262329,485543,Russia coup attempt in 2026?,2027-01-01T04:59:00Z,21.9,158286,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2264328,486199,"Russia x Ukraine ceasefire by December 31, 2026?",2027-01-01T04:59:00Z,21.9,2306579,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2365130,496260,Ex-Cuba leader Raul Castro in US custody by December 31?,2027-01-01T04:59:00Z,21.9,35311,0.0055,0.0055,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2318107,508281,"Will Russia capture Orikhiv by December 31, 2026?",2027-01-01T04:59:00Z,21.9,253861,0.024,0.024,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2318140,508311,"Will Russia capture Borova by December 31, 2026?",2027-01-01T04:59:00Z,21.9,54933,0.0045,0.0045,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2373388,531934,"U.S. agrees to give Ukraine security guarantee by December 31, 2026?",2027-01-01T04:59:00Z,21.9,65395,0.024,0.024,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2382819,536282,"Will China blockade Taiwan by December 31, 2026??",2027-01-01T04:59:00Z,21.9,560376,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412359,548796,Will North Korea recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,27380,0.0105,0.0105,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412361,548796,Will Saudi Arabia recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,94192,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412362,548796,Will Lebanon recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,139817,0.017,0.017,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412363,548796,Will Afghanistan recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,47691,0.0065,0.0065,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412365,548796,Will Pakistan recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,31289,0.026,0.026,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412366,548796,Will Syria recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,25290,0.0135,0.0135,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412368,548796,Will Tunisia recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,28775,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412369,548796,Will Kuwait recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,45606,0.016,0.016,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412370,548796,Will Qatar recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,55791,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412371,548796,Will Indonesia recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,33151,0.0035,0.0035,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2412374,548796,Will Iran recognize Israel by December 31?,2027-01-01T04:59:00Z,21.9,29668,0.013,0.013,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2429575,555963,Trump meets with Mojtaba Khamenei by December 31?,2027-01-01T04:59:00Z,21.9,65819,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2639520,571194,Will Israeli forces withdraw from beyond the Litani River by December 31,2027-01-01T04:59:00Z,21.9,536423,0.025,0.025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2696747,620025,"US-Iran Final Nuclear Deal by December 31, 2026?",2027-01-01T04:59:00Z,21.9,5029701,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2647846,624592,UNSC Resolution Endorsing Final U.S.-Iran Deal by December 31?,2027-01-01T04:59:00Z,21.9,381389,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2749365,628275,"IAEA visits Isfahan, Fordow, or Natanz nuclear site by December 31?",2027-01-01T04:59:00Z,21.9,199270,0.022,0.022,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2663602,629791,Will a 1+ Year Enrichment Moratorium be in a US-Iran deal in 2026?,2027-01-01T04:59:00Z,21.9,226936,0.0235,0.0235,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2663603,629791,Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal in 2026?,2027-01-01T04:59:00Z,21.9,425590,0.0135,0.0135,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2668004,629791,Will a ≤5% Uranium Enrichment Cap (1+ Year) be in a US-Iran deal in 2026?,2027-01-01T04:59:00Z,21.9,331288,0.022,0.022,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2668005,629791,Will Iran Reconstruction Funding be in a US-Iran deal in 2026?,2027-01-01T04:59:00Z,21.9,384485,0.024,0.024,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2668006,629791,Will Dilution of Iranian Uranium be in a US-Iran deal in 2026?,2027-01-01T04:59:00Z,21.9,362958,0.0225,0.0225,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2668007,629791,Will a US-Iran deal in 2026 include Surrender of Iranian Enriched Uranium?,2027-01-01T04:59:00Z,21.9,168682,0.0175,0.0175,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7393476,634802,"Iran full airspace closure by December 15, 2026?",2026-12-16T04:59:00Z,5.9,201223,0.0295,0.0295,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750298,653446,Will Emmanuel Macron be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,169821,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750299,653446,Will Recep Tayyip Erdoğan be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,149101,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750300,653446,Will Kim Jong Un be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,212132,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750301,653446,Will Xi Jinping be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,181408,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750302,653446,Will Benjamin Netanyahu be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,957123,0.974,0.974,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750303,653446,Will Anthony Albanese be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,163586,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750304,653446,Will Gavin Newsom be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,151771,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750305,653446,Will Javier Milei be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,117447,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750306,653446,Will Donald Trump be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,154756,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750307,653446,Will Volodymyr Zelenskyy be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,171781,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750308,653446,Will Vladimir Putin be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,139787,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750309,653446,Will Luiz Inácio Lula da Silva be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,150667,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750310,653446,Will Sébastien Lecornu be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,156362,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750311,653446,Will Sanae Takaichi be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,157010,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750312,653446,Will Mahmoud Abbas be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,182637,0.003,0.003,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750313,653446,Will Friedrich Merz be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,198414,0.0035,0.0035,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750314,653446,Will Pedro Sánchez be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,223433,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750315,653446,Will Claudia Sheinbaum be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,153488,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750316,653446,Will Miguel Díaz-Canel be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,169850,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750317,653446,Will Delcy Rodríguez be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,118590,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750318,653446,Will Ahmed al-Sharaa be the next leader out before 2027?,2027-01-01T04:59:00Z,21.9,132186,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2750319,653446,Will no listed leader be out before 2027?,2027-01-01T04:59:00Z,21.9,609012,0.0175,0.0175,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2846149,680795,"Will Russia capture Oleksiievo-Druzhkivka by December 31, 2026?",2027-01-01T04:59:00Z,21.9,67098,0.0215,0.0215,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2849423,681406,Will Strait of Hormuz traffic return to normal in December?,2027-02-01T04:59:00Z,52.9,38689,0.011,0.011,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2849424,681406,Will Strait of Hormuz traffic not return to normal in 2026?,2027-02-01T04:59:00Z,52.9,487331,0.9835,0.9835,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2865997,686224,"Mohammed Ghalibaf out as Speaker of Iran Parliament by December 31, 2026?",2027-01-01T04:59:00Z,21.9,37509,0.0255,0.0255,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2866014,686239,"Abbas Araghchi out as Minister of Foreign Affairs of Iran by December 31, 2026?",2027-01-01T04:59:00Z,21.9,48899,0.0265,0.0265,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2907324,699298,"US charges Hormuz fees by December 31, 2026?",2027-01-01T04:59:00Z,21.9,145310,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6907990,699735,"US announces end of Iranian blockade by December 15, 2026?",2026-12-16T04:59:00Z,5.9,531256,0.0085,0.0085,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,2922429,703025,"Will Turkey rejoin the F-35 program by December 31, 2026?",2027-01-01T04:59:00Z,21.9,35324,0.028,0.028,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7485810,711714,Israel x Iran ceasefire continues through December 11?,2026-12-12T04:59:00Z,1.9,293018,0.989,0.989,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7687067,711714,Israel x Iran ceasefire continues through December 13?,2026-12-14T04:59:00Z,3.9,38635,0.9825,0.9825,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3902374,723762,Will a European country take military action on Iran by December 31?,2026-12-31T22:59:00Z,21.6,30119,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3085137,744027,Will Wildberries announce bankruptcy before 2027?,2027-01-01T04:59:00Z,21.9,196936,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3212531,770175,"Will Mark Rutte visit Ukraine by December 31, 2026?",2027-01-01T04:59:00Z,21.9,154950,0.027,0.027,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3212543,770175,"Will JD Vance visit Ukraine by December 31, 2026?",2027-01-01T04:59:00Z,21.9,150358,0.0295,0.0295,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3212544,770175,"Will Donald Trump visit Ukraine by December 31, 2026?",2027-01-01T04:59:00Z,21.9,112442,0.016,0.016,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5087228,794064,"US-Iran Hormuz Agreement by December 31, 2026?",2027-01-01T04:59:00Z,21.9,1043566,0.0205,0.0205,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553880,841086,"Will Donald Trump attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,91334,0.017,0.017,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553885,841086,"Will Pete Hegseth attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,30320,0.0065,0.0065,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553888,841086,"Will Mojtaba Khamenei attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,34358,0.014,0.014,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553889,841086,"Will Masoud Pezeshkian attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,91823,0.016,0.016,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553892,841086,"Will Ahmad Vahidi attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,44367,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553893,841086,"Will Esmail Qaani attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,22788,0.015,0.015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3553897,841086,"Will Rafael Grossi attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,94616,0.0075,0.0075,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3902310,841086,"Will Mohammed bin Salman attend a US x Iran diplomatic meeting by December 31, 2026?",2026-12-31T23:59:00Z,21.6,41025,0.0115,0.0115,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3708624,872308,"Trump renames Strait of Hormuz to ""Strait of Trump"" by December 31?",2027-01-01T04:59:00Z,21.9,155202,0.0135,0.0135,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3860600,906699,"Will Russia announce a new forced mobilization by December 31, 2026?",2027-01-01T04:59:00Z,21.9,216528,0.019,0.019,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3862800,907195,"Will Russia capture Dobropillia by December 31, 2026?",2027-01-01T04:59:00Z,21.9,132161,0.0225,0.0225,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,3914548,917892,"Will Putin meet with Zelenskyy by December 31, 2026?",2027-01-01T04:59:00Z,21.9,134429,0.0035,0.0035,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4567308,1024961,US x China agree to pace the AI frontier in 2026?,2027-01-01T04:59:00Z,21.9,76844,0.0175,0.0175,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4640849,1038588,Perim Island no longer under Houthi control by December 31?,2027-01-01T04:59:00Z,21.9,267659,0.028,0.028,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4641016,1038621,NATO troops fighting in Yemen before 2027?,2027-01-01T04:59:00Z,21.9,23854,0.021,0.021,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4713277,1045392,Greenland snap election called by December 31?,2027-01-01T04:59:00Z,21.9,30859,0.0185,0.0185,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6424797,1053896,US x Yemen ceasefire continues through December 31?,2027-01-01T04:59:00Z,21.9,26308,0.971,0.971,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4867872,1066485,"Will the next US-Iran senior diplomatic meeting take place in Switzerland by December 31, 2026?",2027-01-01T04:59:00Z,21.9,22454,0.0055,0.0055,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4867876,1066485,"Will the next US-Iran senior diplomatic meeting take place in Turkey by December 31, 2026?",2027-01-01T04:59:00Z,21.9,22231,0.003,0.003,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4867878,1066485,"Will the next US-Iran senior diplomatic meeting take place in the United States by December 31, 2026?",2027-01-01T04:59:00Z,21.9,61082,0.0065,0.0065,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4867879,1066485,"Will the next US-Iran senior diplomatic meeting take place in Egypt by December 31, 2026?",2027-01-01T04:59:00Z,21.9,22393,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4867881,1066485,"Will the next US-Iran senior diplomatic meeting take place in Italy by December 31, 2026?",2027-01-01T04:59:00Z,21.9,21612,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,4867885,1066485,"Will the next US-Iran senior diplomatic meeting take place in Pakistan by December 31, 2026?",2027-01-01T04:59:00Z,21.9,24360,0.0035,0.0035,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5104738,1100695,Will Putin and Zelenskyy meet next in Germany?,2028-01-01T04:59:00Z,386.9,59438,0.0055,0.0055,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151607,1107810,Will Naftali Bennett be the next Israeli Minister of Defense?,2027-03-01T04:59:00Z,80.9,23593,0.0025,0.0025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151637,1107810,"Will no next Israeli Minister of Defense be appointed by February 28, 2027?",2027-03-01T04:59:00Z,80.9,103404,0.025,0.025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151642,1107811,Will Avigdor Lieberman be the next Israeli Minister of Finance?,2027-03-01T04:59:00Z,80.9,23979,0.004,0.004,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151649,1107811,Will Naftali Bennett be the next Israeli Minister of Finance?,2027-03-01T04:59:00Z,80.9,41687,0.012,0.012,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151692,1107820,Will Gadi Eizenkot be the next Israeli Minister of Foreign Affairs?,2027-03-01T04:59:00Z,80.9,29958,0.0065,0.0065,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151695,1107820,Will Naftali Bennett be the next Israeli Minister of Foreign Affairs?,2027-03-01T04:59:00Z,80.9,24586,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151749,1107821,"Will no next Israeli Minister of Justice be appointed by February 28, 2027?",2027-03-01T04:59:00Z,80.9,98725,0.0285,0.0285,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151782,1107822,"Will no next Israeli Minister of National Security be appointed by February 28, 2027?",2027-03-01T04:59:00Z,80.9,66973,0.0155,0.0155,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5151815,1107823,"Will no next Israeli Minister of Interior be appointed by February 28, 2027?",2027-03-01T04:59:00Z,80.9,40953,0.0175,0.0175,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5194533,1116382,"Putin visits US by December 31, 2026?",2027-01-01T04:59:00Z,21.9,42025,0.0185,0.0185,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6424803,1143389,Will Yemeni forces enter Sanaa by December 31?,2027-01-01T04:59:00Z,21.9,21449,0.0215,0.0215,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5926149,1161680,US imports Russian diesel by December 31?,2027-01-01T04:59:00Z,21.9,363804,0.0265,0.0265,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5676701,1185922,Will the OpenAI spy be accused of working for Russia by December 31?,2027-01-01T04:59:00Z,21.9,29290,0.0245,0.0245,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5676702,1185922,Will the OpenAI spy be accused of working for China by December 31?,2027-01-01T04:59:00Z,21.9,29768,0.0225,0.0225,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,5676708,1185922,Will the OpenAI spy be accused of working for Meta by December 31?,2027-01-01T04:59:00Z,21.9,25996,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6404511,1280622,Will the next governing coalition of Israel consist of Yashar + Together + YB + Democrats?,2028-01-01T04:59:00Z,386.9,23165,0.026,0.026,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6404540,1280622,Will no Israeli government be formed after the 2026 Knesset election?,2028-01-01T04:59:00Z,386.9,51030,0.026,0.026,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6435994,1285347,Tusk out by December 31?,2027-01-01T04:59:00Z,21.9,56524,0.0145,0.0145,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6765341,1328333,Will Benjamin Netanyahu receive the second mandate to form a government after the 2026 Israeli election?,2027-01-01T04:59:00Z,21.9,39032,0.022,0.022,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6765361,1328333,Will no second mandate to form a government be given after the 2026 Israeli election?,2027-01-01T04:59:00Z,21.9,38595,0.9735,0.9735,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6831496,1337182,US x Iran Effective Ceasefire by November 30?,2026-11-30T20:29:00Z,-9.5,986004,0.928,0.928,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,6946448,1359578,"Trump meets with Kim Jong Un by December 31, 2026?",2027-01-01T04:59:00Z,21.9,68792,0.0125,0.0125,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7366995,1463102,Will Sheikh Hasina return to Bangladesh by December 17?,2026-12-18T04:59:00Z,7.9,47163,0.022,0.022,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7404202,1470179,Will Wang Huning be the next General Secretary of the Chinese Communist Party?,2028-01-01T04:59:00Z,386.9,70392,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7404203,1470179,Will Cai Qi be the next General Secretary of the Chinese Communist Party?,2028-01-01T04:59:00Z,386.9,67190,0.001,0.001,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7404204,1470179,Will Ding Xuexiang be the next General Secretary of the Chinese Communist Party?,2028-01-01T04:59:00Z,386.9,202795,0.007,0.007,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7404206,1470179,Will Chen Min’er be the next General Secretary of the Chinese Communist Party?,2028-01-01T04:59:00Z,386.9,162100,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7404208,1470179,Will Zhang Guoqing be the next General Secretary of the Chinese Communist Party?,2028-01-01T04:59:00Z,386.9,128759,0.0015,0.0015,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7404268,1470179,"Will no one be elected General Secretary of the Chinese Communist Party by December 31, 2027?",2028-01-01T04:59:00Z,386.9,208939,0.0025,0.0025,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7489691,1486517,"US x Iran effective ceasefire continues through December 7, 2026?",2026-12-07T20:29:00Z,-2.5,253826,0.962,0.962,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7503884,1486517,"US x Iran effective ceasefire continues through December 3, 2026?",2026-12-04T04:59:00Z,-6.1,296733,0.9995,0.9995,0.0,0,,,v3-horizon+emb1
+2026-12-10T08:33:19+00:00,7492178,1487278,"Kim Jong Un visits China by December 31, 2026?",2027-01-01T04:59:00Z,21.9,393282,0.024,0.024,0.0,0,,,v3-horizon+emb1

@@ -1,12 +1,12 @@
 {
- "marches_resolus": 25,
+ "marches_resolus": 26,
  "evenements": 19,
- "brier_marche": 0.12263,
- "brier_modele": 0.11614,
- "gain_pct": 5.3,
+ "brier_marche": 0.11806,
+ "brier_modele": 0.11198,
+ "gain_pct": 5.16,
  "ic95_gain_abs": [
-  -0.00234,
-  0.0194
+  -0.00245,
+  0.01853
  ],
  "par_mois_resolution": {
   "2026-11": {
@@ -14,8 +14,8 @@
    "gain_moyen": 0.00451
   },
   "2026-12": {
-   "marches": 19,
-   "gain_moyen": -0.00263
+   "marches": 20,
+   "gain_moyen": -0.00271
   },
   "2027-01": {
    "marches": 2,

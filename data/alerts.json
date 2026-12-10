@@ -285,6 +285,10 @@
 "h24": {
 "prix": 0.082,
 "gain_inverse_pts": -0.4
+},
+"h72": {
+"prix": 0.068,
+"gain_inverse_pts": -1.8
 }
 }
 },
@@ -308,6 +312,10 @@
 "h24": {
 "prix": 0.335,
 "gain_inverse_pts": 0.0
+},
+"h72": {
+"prix": 0.305,
+"gain_inverse_pts": -3.0
 }
 }
 },
@@ -331,6 +339,10 @@
 "h24": {
 "prix": 0.625,
 "gain_inverse_pts": 20.0
+},
+"h72": {
+"prix": 0.945,
+"gain_inverse_pts": -12.0
 }
 }
 },
@@ -354,6 +366,10 @@
 "h24": {
 "prix": 0.081,
 "gain_inverse_pts": 4.5
+},
+"h72": {
+"prix": 0.0225,
+"gain_inverse_pts": -1.4
 }
 }
 },
@@ -377,6 +393,10 @@
 "h24": {
 "prix": 0.835,
 "gain_inverse_pts": -1.5
+},
+"h72": {
+"prix": 0.905,
+"gain_inverse_pts": -8.5
 }
 }
 },
@@ -423,6 +443,10 @@
 "h24": {
 "prix": 0.075,
 "gain_inverse_pts": 29.0
+},
+"h72": {
+"prix": 0.08,
+"gain_inverse_pts": 28.5
 }
 }
 },
@@ -446,6 +470,10 @@
 "h24": {
 "prix": 0.085,
 "gain_inverse_pts": 3.0
+},
+"h72": {
+"prix": 0.075,
+"gain_inverse_pts": 4.0
 }
 }
 },
@@ -469,6 +497,10 @@
 "h24": {
 "prix": 0.0905,
 "gain_inverse_pts": 1.1
+},
+"h72": {
+"prix": 0.08,
+"gain_inverse_pts": 2.1
 }
 }
 },
@@ -492,6 +524,10 @@
 "h24": {
 "prix": 0.0155,
 "gain_inverse_pts": -0.8
+},
+"h72": {
+"prix": 0.017,
+"gain_inverse_pts": -0.6
 }
 }
 },
@@ -514,6 +550,10 @@
 "suivi": {
 "h24": {
 "prix": 0.017,
+"gain_inverse_pts": -1.3
+},
+"h72": {
+"prix": 0.0165,
 "gain_inverse_pts": -1.3
 }
 }
@@ -915,6 +955,96 @@
 "saut_pts": -1.5,
 "vol_ratio": 4.4,
 "vol_6h": 921,
+"suivi": {}
+},
+{
+"id": "6403136",
+"event_id": "1280274",
+"q": "Will the next Israeli government hold fewer than 58 seats?",
+"ev": "Next Israeli government # of seats?",
+"ts": 1796894601,
+"date": "2026-12-10T09:23:21+00:00",
+"echeance": "2028-01-01",
+"base": 0.85,
+"pic": 0.9645,
+"t_pic": 1796892011,
+"prix": 0.93,
+"sens": "hausse",
+"saut_pts": 11.5,
+"vol_ratio": 2.6,
+"vol_6h": 648,
+"suivi": {}
+},
+{
+"id": "4599796",
+"event_id": "1030155",
+"q": "Israeli airspace closed by December 31, 2026?",
+"ev": "Israeli airspace closed by...? (Excluding Holiday Closures)",
+"ts": 1796894601,
+"date": "2026-12-10T09:23:21+00:00",
+"echeance": "2027-01-01",
+"base": 0.11,
+"pic": 0.065,
+"t_pic": 1796888410,
+"prix": 0.075,
+"sens": "baisse",
+"saut_pts": -4.5,
+"vol_ratio": 8.9,
+"vol_6h": 1723,
+"suivi": {}
+},
+{
+"id": "4487265",
+"event_id": "1007039",
+"q": "Will the Houthis enter Saudi Arabia by December 31?",
+"ev": "Houthis enter Saudi Arabia by...?",
+"ts": 1796894601,
+"date": "2026-12-10T09:23:21+00:00",
+"echeance": "2027-01-01",
+"base": 0.1,
+"pic": 0.065,
+"t_pic": 1796889010,
+"prix": 0.065,
+"sens": "baisse",
+"saut_pts": -3.5,
+"vol_ratio": 18.0,
+"vol_6h": 1754,
+"suivi": {}
+},
+{
+"id": "2668007",
+"event_id": "629791",
+"q": "Will a US-Iran deal in 2026 include Surrender of Iranian Enriched Uranium?",
+"ev": "What will be in a US-Iran deal in 2026?",
+"ts": 1796894601,
+"date": "2026-12-10T09:23:21+00:00",
+"echeance": "2027-01-01",
+"base": 0.0355,
+"pic": 0.0175,
+"t_pic": 1796877612,
+"prix": 0.0175,
+"sens": "baisse",
+"saut_pts": -1.8,
+"vol_ratio": 58.2,
+"vol_6h": 1852,
+"suivi": {}
+},
+{
+"id": "7393476",
+"event_id": "634802",
+"q": "Iran full airspace closure by December 15, 2026?",
+"ev": "Iran full airspace closure by...?",
+"ts": 1796894601,
+"date": "2026-12-10T09:23:21+00:00",
+"echeance": "2026-12-16",
+"base": 0.0445,
+"pic": 0.0295,
+"t_pic": 1796890210,
+"prix": 0.0295,
+"sens": "baisse",
+"saut_pts": -1.5,
+"vol_ratio": 2.8,
+"vol_6h": 3474,
 "suivi": {}
 }
 ]
